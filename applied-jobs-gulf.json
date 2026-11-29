@@ -497,7 +497,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/website-developer-jobs-in-dubai-uae-in-beyond-limits-business-center-l-l-c-2-to-5-years-n-cd-368163-jid-140926000863",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "261126000143",
@@ -526,7 +526,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/product-engineer-jobs-in-dubai-uae-in-elcome-international-llc-2-to-4-years-n-cd-235629-jid-201126000080",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "071126000077",
@@ -627,7 +627,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/it-support-engineer-jobs-in-dubai-uae-in-kazamer-tax-consultant-0-to-5-years-n-cd-40000466-jid-181126501275",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "181126000080",
@@ -656,7 +656,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/it-support-engineer-jobs-in-dubai-uae-in-al-haktur-it-solutions-0-to-5-years-n-cd-40001753-jid-101126501314",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "101126000119",
@@ -666,6 +666,171 @@
     "company": "Loops Automation LLC",
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/it-specialist-jobs-in-dubai-uae-in-loops-automation-2-to-4-years-n-cd-74195-jid-101126000119",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted 1 day ago"
+  },
+  {
+    "id": "291126000029",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "071126000077",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "161026000074",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "111126000452",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "261126000314",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "231126000350",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181126000324",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301026500844",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "280926000054",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "280926000342",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "021126501012",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "271126000082",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301026500926",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "261126000143",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "241126000193",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "051026000171",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181126000080",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "121126000266",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101126000206",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "091126000050",
+    "date": "2026-11-29",
+    "time": "7:51:23 pm",
+    "title": "IT Cybersecurity Engineer",
+    "company": "Confidential Company",
+    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/it-cybersecurity-engineer-jobs-in-abu-dhabi-uae-in-confidential-1-to-6-years-n-jid-091126000050",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "061126000223",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "311026000063",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301026000097",
+    "date": "2026-11-29",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "281026000102",
+    "date": "2026-11-29",
+    "time": "7:56:48 pm",
+    "title": "IT Support Engineer",
+    "company": "YOSH HOSPITALITY LLC OPC",
+    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/it-support-engineer-jobs-in-abu-dhabi-uae-in-pom-holdings-llc-2-to-4-years-n-cd-85007-jid-281026000102",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "051026000176",
+    "date": "2026-11-29",
+    "time": "7:56:57 pm",
+    "title": "Network Engineer",
+    "company": "GTech IT Solutions LLC",
+    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/network-engineer-jobs-in-abu-dhabi-uae-in-gtech-it-solutions-llc-1-to-5-years-n-cd-376087-jid-051026000176",
     "status": "applied",
     "recruiterStatus": "Application Submitted"
   }

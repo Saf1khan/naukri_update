@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-28 3:25:23 am IST",
+  "lastSyncedAt": "2026-11-29 7:57:06 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Network Engineer",
+      "company": "GTech IT Solutions LLC",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "IT Support Engineer",
+      "company": "YOSH HOSPITALITY LLC OPC",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "IT Cybersecurity Engineer",
+      "company": "Confidential Company",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Software Engineering",
+      "company": "Oracle",
+      "location": "Casablanca - Morocco",
+      "recruiterStatus": "System Matched Today"
+    },
+    {
+      "title": "Fresher Graduate",
+      "company": "Confidential Company",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "System Matched Today"
+    },
+    {
       "title": "IT Specialist",
       "company": "Loops Automation LLC",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "IT Support Engineer",
       "company": "Al Haktur IT Solutions",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "IT Support Engineer",
       "company": "Kazamer Tax Consultant",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Product Engineer",
       "company": "Elcome International LLC",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Website Developer",
       "company": "Beyond Limits Business Center L.L.C",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched"
-    },
-    {
-      "title": "Mobile app marketer",
-      "company": "Appkasa",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "iOS and Android developer",
-      "company": "Appkasa",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "cloud & DevOps Engineer",
-      "company": "Platinus Technologies",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "Software Professional",
-      "company": "Platinus Technologies",
-      "location": "Abu Dhabi - United Arab Emirates , Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Techcarrot Fz-llc",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched 2 hours ago"
+      "recruiterStatus": "System Matched 1 day ago"
     }
   ]
 }
