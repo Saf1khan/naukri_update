@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-29 10:28:23 pm IST",
+  "lastSyncedAt": "2026-11-30 12:46:17 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,24 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Software Engineer Backend",
+      "company": "Rased",
+      "location": "Riyadh - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Team Yamama",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Assistant Professor, Artificial Intelligence",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched"
+    },
     {
       "title": "Full Professor, Artificial Intelligence",
       "company": "Prince Mohammad Bin Fahd University",
@@ -49,24 +67,6 @@
       "company": "GTech IT Solutions LLC",
       "location": "Abu Dhabi - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "IT Support Engineer",
-      "company": "YOSH HOSPITALITY LLC OPC",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "IT Cybersecurity Engineer",
-      "company": "Confidential Company",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "Software Engineering",
-      "company": "Oracle",
-      "location": "Casablanca - Morocco",
-      "recruiterStatus": "System Matched Today"
     }
   ]
 }
