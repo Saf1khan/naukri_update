@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-29 9:24:38 pm IST",
+  "lastSyncedAt": "2026-11-29 10:28:23 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,30 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Full Professor, Artificial Intelligence",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Associate Professor, Artificial Intelligence",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Network Engineer",
+      "company": "SUNDUS MANAGEMENT CONSULTANCY & STUDIES BUREAUL.L.C",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "AI Program Facilitator",
+      "company": "Orelis global",
+      "location": "Riyadh - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Junior Data Scientist",
       "company": "Databorn FZ-LLC",
@@ -39,34 +63,10 @@
       "recruiterStatus": "Application Submitted"
     },
     {
-      "title": "IT Cybersecurity Engineer",
-      "company": "Confidential Company",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
       "title": "Software Engineering",
       "company": "Oracle",
       "location": "Casablanca - Morocco",
       "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Fresher Graduate",
-      "company": "Confidential Company",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "IT Specialist",
-      "company": "Loops Automation LLC",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "IT Support Engineer",
-      "company": "Al Haktur IT Solutions",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
 }
