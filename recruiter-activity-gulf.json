@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-30 12:46:17 am IST",
+  "lastSyncedAt": "2026-11-30 2:26:13 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,12 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Associate Professor, Software Engineering",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched"
+    },
     {
       "title": "Software Engineer Backend",
       "company": "Rased",
@@ -48,25 +54,19 @@
       "title": "AI Program Facilitator",
       "company": "Orelis global",
       "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 minute ago"
     },
     {
       "title": "Junior Data Scientist",
       "company": "Databorn FZ-LLC",
       "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched 1 minute ago"
     },
     {
       "title": "Project Engineer",
       "company": "Powerlink IT & Security Solutions LLC",
       "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "Network Engineer",
-      "company": "GTech IT Solutions LLC",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 minute ago"
     }
   ]
 }

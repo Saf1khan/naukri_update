@@ -843,7 +843,7 @@
     "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/project-engineer-jobs-in-dubai-uae-in-powerlink-it-security-solutions-llc-2-to-3-years-n-cd-375631-jid-021026000070",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 minute ago"
   },
   {
     "id": "061126000116",
@@ -854,7 +854,7 @@
     "location": "Riyadh - Saudi Arabia",
     "url": "https://www.naukrigulf.com/junior-data-scientist-jobs-in-riyadh-saudi-arabia-in-databorn-fz-llc-0-to-2-years-n-cd-275728-jid-061126000116",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched 1 minute ago"
   },
   {
     "id": "041126502174",
@@ -865,7 +865,7 @@
     "location": "Riyadh - Saudi Arabia",
     "url": "https://www.naukrigulf.com/ai-program-facilitator-jobs-in-riyadh-saudi-arabia-in-orelis-global-1-to-6-years-n-cd-40006078-jid-041126502174",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 minute ago"
   },
   {
     "id": "161126000136",
@@ -1064,5 +1064,44 @@
     "url": "https://www.naukrigulf.com/software-engineer-backend-jobs-in-riyadh-saudi-arabia-in-rased-2-to-6-years-n-cd-381690-jid-011126000037",
     "status": "applied",
     "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "011126000033",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "161026500513",
+    "date": "2026-11-30",
+    "time": "2:25:50 am",
+    "title": "System Analyst",
+    "company": "Alfa Team",
+    "location": "Jeddah - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/system-analyst-jobs-in-jeddah-saudi-arabia-in-alfa-team-0-to-5-years-n-cd-40005962-jid-161026500513",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "281123500987",
+    "date": "2026-11-30",
+    "time": "2:25:58 am",
+    "title": "Full Professor, Software Engineering",
+    "company": "Prince Mohammad Bin Fahd University",
+    "location": "Eastern Province - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/full-professor-software-engineering-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500987",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "281123500166",
+    "date": "2026-11-30",
+    "time": "2:26:04 am",
+    "title": "Associate Professor, Software Engineering",
+    "company": "Prince Mohammad Bin Fahd University",
+    "location": "Eastern Province - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/associate-professor-software-engineering-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500166",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
   }
 ]
