@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-29 7:57:06 pm IST",
+  "lastSyncedAt": "2026-11-29 9:24:38 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,18 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Junior Data Scientist",
+      "company": "Databorn FZ-LLC",
+      "location": "Riyadh - Saudi Arabia",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Powerlink IT & Security Solutions LLC",
+      "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Network Engineer",
       "company": "GTech IT Solutions LLC",
@@ -17,6 +29,12 @@
     {
       "title": "IT Support Engineer",
       "company": "YOSH HOSPITALITY LLC OPC",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "IT Cybersecurity Engineer",
+      "company": "Confidential Company",
       "location": "Abu Dhabi - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted"
     },
@@ -49,24 +67,6 @@
       "company": "Al Haktur IT Solutions",
       "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "IT Support Engineer",
-      "company": "Kazamer Tax Consultant",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Product Engineer",
-      "company": "Elcome International LLC",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Website Developer",
-      "company": "Beyond Limits Business Center L.L.C",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 1 day ago"
     }
   ]
 }
