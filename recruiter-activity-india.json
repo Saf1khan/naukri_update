@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-01 1:01:19 am IST",
+  "lastSyncedAt": "2026-12-01 2:11:30 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1972
+    "totalApplies90Days": 1974
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "011226000495",
+      "title": "Specialist - Engineering",
+      "company": "Nucore Software Solutions",
+      "location": "Kozhikode",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-01 02:03:09"
+    },
+    {
+      "jobId": "011226000524",
+      "title": "Specialist - Engineering",
+      "company": "Nucore Software Solutions",
+      "location": "Kozhikode",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-01 02:02:30"
+    },
     {
       "jobId": "301126036993",
       "title": "Mechanical Engineer",
@@ -71,22 +87,6 @@
       "location": "Gurugram",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-11-30 19:34:36"
-    },
-    {
-      "jobId": "301126033480",
-      "title": "Fastify / Python Engineer",
-      "company": "Webreinvent Technologies",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 19:27:16"
-    },
-    {
-      "jobId": "301126034251",
-      "title": "Job Opportunity For Java Developer With Maplelabs (A Unit Of Xoriant)",
-      "company": "Xoriant",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 19:26:16"
     }
   ]
 }

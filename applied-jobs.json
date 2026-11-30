@@ -13383,5 +13383,28 @@
     "date": "2026-12-01",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226000377",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226000524",
+    "date": "2026-12-01",
+    "time": "2:02:33 am",
+    "title": "Specialist - Engineering",
+    "company": "Nucore Software Solutions",
+    "url": "https://www.naukri.com/job-listings-specialist-engineering-nucore-software-solutions-kozhikode-2-to-5-years-011226000524",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Kozhikode"
+  },
+  {
+    "id": "011226000495",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
