@@ -13197,5 +13197,57 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Gurugram"
+  },
+  {
+    "id": "301126036068",
+    "date": "2026-11-30",
+    "time": "9:45:39 pm",
+    "title": "Devops Engineer",
+    "company": "Bonzer Business Solutions(BBS)",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-bonzer-business-solutions-bbs-bengaluru-delhi-ncr-mumbai-all-areas-0-to-1-years-301126036068",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)"
+  },
+  {
+    "id": "301126036315",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126036141",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "190926020945",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126035396",
+    "date": "2026-11-30",
+    "time": "9:46:54 pm",
+    "title": "Artificial Intelligence Developer",
+    "company": "Cla Global Indus Value Consulting",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-developer-cla-global-indus-value-consulting-mumbai-all-areas-3-to-7-years-301126035396",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "301126035332",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126035532",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
