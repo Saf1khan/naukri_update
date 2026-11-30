@@ -1164,7 +1164,7 @@
     "location": "Salalah - Oman",
     "url": "https://www.naukrigulf.com/junior-software-developer-jobs-in-salalah-oman-in-alsafi-united-ent-2-to-5-years-n-cd-207089-jid-181026000104",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched 2 hours ago"
   },
   {
     "id": "301126501206",
@@ -1175,7 +1175,7 @@
     "location": "Muscat - Oman",
     "url": "https://www.naukrigulf.com/it-programmer-jobs-in-muscat-oman-in-national-aluminium-products-company-saog-2-to-6-years-n-cd-40003124-jid-301126501206",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 2 hours ago"
   },
   {
     "id": "290926000361",
@@ -1198,7 +1198,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/it-engineers-jobs-in-al-kuwait-kuwait-in-globus-travel-and-tours-0-to-5-years-n-cd-20010126-jid-061126500070",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 hour ago"
   },
   {
     "id": "291126000029",
@@ -1322,6 +1322,36 @@
   },
   {
     "id": "301026000097",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "011126000033",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "290926000361",
+    "date": "2026-12-01",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-01",
     "status": "skipped",
     "reason": "unconfirmed"

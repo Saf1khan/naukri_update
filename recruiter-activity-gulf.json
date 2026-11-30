@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-30 10:25:14 pm IST",
+  "lastSyncedAt": "2026-12-01 5:21:30 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Software Developer",
+      "company": "Faisal Trade Impex Corp.",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "On-Camera Tech Presenter — Software Reviews & Webinars (Paid Bahrain)",
+      "company": "2captcha",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "IT Engineers",
       "company": "Globus Travel And Tours",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 1 hour ago"
     },
     {
       "title": "IT Programmer",
       "company": "National Aluminium Products Company SAOG",
       "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 2 hours ago"
     },
     {
       "title": "Junior Software Developer",
       "company": "Alsafi United Ent",
       "location": "Salalah - Oman",
-      "recruiterStatus": "System Matched"
-    },
-    {
-      "title": "Flutter and Java Spring Developer",
-      "company": "Client of LeadingEdge HR Solutions",
-      "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Assistant Professor, Software Engineering",
-      "company": "Prince Mohammad Bin Fahd University",
-      "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Full Stack - React & Node with Automation Scripting",
-      "company": "Servion",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "System Analyst",
-      "company": "Alfa Team",
-      "location": "Jeddah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Full Professor, Software Engineering",
-      "company": "Prince Mohammad Bin Fahd University",
-      "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Associate Professor, Software Engineering",
-      "company": "Prince Mohammad Bin Fahd University",
-      "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Software Engineer Backend",
-      "company": "Rased",
-      "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "System Matched 2 hours ago"
     }
   ]
 }
