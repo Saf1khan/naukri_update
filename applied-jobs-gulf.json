@@ -898,7 +898,7 @@
     "location": "Eastern Province - Saudi Arabia",
     "url": "https://www.naukrigulf.com/full-professor-artificial-intelligence-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500984",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "291126000029",
@@ -1041,7 +1041,7 @@
     "location": "Eastern Province - Saudi Arabia",
     "url": "https://www.naukrigulf.com/assistant-professor-artificial-intelligence-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500023",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "180926500365",
@@ -1052,7 +1052,7 @@
     "location": "Eastern Province - Saudi Arabia",
     "url": "https://www.naukrigulf.com/full-stack-developer-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-team-yamama-2-to-7-years-n-cd-40004108-jid-180926500365",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "011126000037",
@@ -1063,7 +1063,7 @@
     "location": "Riyadh - Saudi Arabia",
     "url": "https://www.naukrigulf.com/software-engineer-backend-jobs-in-riyadh-saudi-arabia-in-rased-2-to-6-years-n-cd-381690-jid-011126000037",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "011126000033",
@@ -1080,7 +1080,7 @@
     "location": "Jeddah - Saudi Arabia",
     "url": "https://www.naukrigulf.com/system-analyst-jobs-in-jeddah-saudi-arabia-in-alfa-team-0-to-5-years-n-cd-40005962-jid-161026500513",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "281123500987",
@@ -1091,7 +1091,7 @@
     "location": "Eastern Province - Saudi Arabia",
     "url": "https://www.naukrigulf.com/full-professor-software-engineering-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500987",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "281123500166",
@@ -1102,6 +1102,45 @@
     "location": "Eastern Province - Saudi Arabia",
     "url": "https://www.naukrigulf.com/associate-professor-software-engineering-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500166",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
+  },
+  {
+    "id": "301126500770",
+    "date": "2026-11-30",
+    "time": "5:48:13 pm",
+    "title": "Full Stack - React & Node with Automation Scripting",
+    "company": "Servion",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/full-stack-react-node-with-automation-scripting-jobs-in-dubai-uae-in-servion-0-to-5-years-n-cd-20010126-jid-301126500770",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted Today"
+  },
+  {
+    "id": "301126000220",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "281123500021",
+    "date": "2026-11-30",
+    "time": "5:52:12 pm",
+    "title": "Assistant Professor, Software Engineering",
+    "company": "Prince Mohammad Bin Fahd University",
+    "location": "Eastern Province - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/assistant-professor-software-engineering-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-prince-mohammad-bin-fahd-university-2-to-3-years-n-cd-10000966-jid-281123500021",
+    "status": "applied",
+    "recruiterStatus": "System Matched Today"
+  },
+  {
+    "id": "231126500939",
+    "date": "2026-11-30",
+    "time": "5:52:44 pm",
+    "title": "Flutter and Java Spring Developer",
+    "company": "Client of LeadingEdge HR Solutions",
+    "location": "Eastern Province - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/flutter-and-java-spring-developer-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-leadingedge-hr-solutions-0-to-5-years-n-cd-50000455-jid-231126500939",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted Today"
   }
 ]

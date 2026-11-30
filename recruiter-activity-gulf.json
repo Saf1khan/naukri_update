@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-11-30 2:26:13 am IST",
+  "lastSyncedAt": "2026-11-30 5:52:52 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Flutter and Java Spring Developer",
+      "company": "Client of LeadingEdge HR Solutions",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Assistant Professor, Software Engineering",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched Today"
+    },
+    {
+      "title": "Full Stack - React & Node with Automation Scripting",
+      "company": "Servion",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "System Analyst",
+      "company": "Alfa Team",
+      "location": "Jeddah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Full Professor, Software Engineering",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched Today"
+    },
+    {
       "title": "Associate Professor, Software Engineering",
       "company": "Prince Mohammad Bin Fahd University",
       "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched Today"
     },
     {
       "title": "Software Engineer Backend",
       "company": "Rased",
       "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Full Stack Developer",
       "company": "Team Yamama",
       "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Assistant Professor, Artificial Intelligence",
       "company": "Prince Mohammad Bin Fahd University",
       "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched Today"
     },
     {
       "title": "Full Professor, Artificial Intelligence",
       "company": "Prince Mohammad Bin Fahd University",
       "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched"
-    },
-    {
-      "title": "Associate Professor, Artificial Intelligence",
-      "company": "Prince Mohammad Bin Fahd University",
-      "location": "Eastern Province - Saudi Arabia",
-      "recruiterStatus": "System Matched"
-    },
-    {
-      "title": "Network Engineer",
-      "company": "SUNDUS MANAGEMENT CONSULTANCY & STUDIES BUREAUL.L.C",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "AI Program Facilitator",
-      "company": "Orelis global",
-      "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted 1 minute ago"
-    },
-    {
-      "title": "Junior Data Scientist",
-      "company": "Databorn FZ-LLC",
-      "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "System Matched 1 minute ago"
-    },
-    {
-      "title": "Project Engineer",
-      "company": "Powerlink IT & Security Solutions LLC",
-      "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 minute ago"
+      "recruiterStatus": "System Matched Today"
     }
   ]
 }
