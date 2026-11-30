@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-11-28 1:19:18 am IST",
+  "lastSyncedAt": "2026-11-30 7:35:00 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1975
+    "recruiterActionsOnApplies": 307,
+    "totalApplies90Days": 1967
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "220424001220",
-      "title": "Software Test Engineer",
-      "company": "EaseMyTrip.com",
+      "jobId": "301126033314",
+      "title": "Full Stack Laravel Developer",
+      "company": "Webreinvent Technologies",
       "location": "Gurugram",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-28 01:13:23"
+      "modifiedDate": "2026-11-30 19:34:51"
     },
     {
-      "jobId": "281126000156",
-      "title": "Software Engineer (Remote)",
-      "company": "Quik Hire Staffing Solutions",
-      "location": "India",
+      "jobId": "301126034832",
+      "title": "Data Engineer 1",
+      "company": "Talentstream",
+      "location": "Pune",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-28 01:10:57"
+      "modifiedDate": "2026-11-30 19:34:42"
     },
     {
-      "jobId": "220424001785",
-      "title": "Frontend Software Developer",
-      "company": "EaseMyTrip.com",
+      "jobId": "301126034839",
+      "title": "Asst. Product Developer",
+      "company": "Deswal Sourcing Solutions",
       "location": "Gurugram",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-28 00:37:25"
+      "modifiedDate": "2026-11-30 19:34:36"
     },
     {
-      "jobId": "241126028514",
-      "title": "Databricks Data Engineer",
-      "company": "Diggibyte Technologies",
-      "location": "Ahmedabad, Bengaluru, Hosur",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-11-27 21:26:46"
-    },
-    {
-      "jobId": "271126920412",
-      "title": "Facilitator : Full Stack",
-      "company": "InUnity",
-      "location": "Mumbai, Bengaluru, Delhi / NCR",
+      "jobId": "301126033480",
+      "title": "Fastify / Python Engineer",
+      "company": "Webreinvent Technologies",
+      "location": "Gurugram",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 20:01:25"
+      "modifiedDate": "2026-11-30 19:27:16"
     },
     {
-      "jobId": "271126014346",
-      "title": "Fullstack Developer (React + Node JS)",
-      "company": "Aim Multiskills Jobs",
+      "jobId": "301126034251",
+      "title": "Job Opportunity For Java Developer With Maplelabs (A Unit Of Xoriant)",
+      "company": "Xoriant",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 20:01:19"
+      "modifiedDate": "2026-11-30 19:26:16"
     },
     {
-      "jobId": "271126918008",
-      "title": "Node.js Developer",
-      "company": "Appscrip",
-      "location": "Surat",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 20:00:52"
+      "jobId": "051126035802",
+      "title": "Seo Engineer",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-05 18:17:54"
     },
     {
-      "jobId": "081026947277",
-      "title": "Java Fullstack(Angular) Developer",
-      "company": "Infosys Limited",
-      "location": "Hyderabad, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 19:55:55"
+      "jobId": "051126035865",
+      "title": "Immediate Opening For SEO & Digital Marketing",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-05 18:17:48"
     },
     {
-      "jobId": "271126056226",
-      "title": "React 18 developer with Python Figma Aws",
-      "company": "ERM Placement Services",
-      "location": "Bengaluru, Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 19:55:48"
+      "jobId": "061126025030",
+      "title": "Seo Expert",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-06 19:52:14"
     },
     {
-      "jobId": "111126022619",
-      "title": "Freelancing - Language Specialist - Transcription Role",
-      "company": "Innodata India",
-      "location": "India",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-27 18:20:49"
+      "jobId": "061126025011",
+      "title": "Seo Writer",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-06 19:52:20"
+    },
+    {
+      "jobId": "101126012915",
+      "title": "Opening For SEO & Digital Marketing",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-10 20:29:09"
     }
   ]
 }

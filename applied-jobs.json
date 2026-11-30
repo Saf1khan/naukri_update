@@ -7851,7 +7851,9 @@
     "time": "6:17:51 pm",
     "title": "Immediate Opening For SEO & Digital Marketing",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "051126035802",
@@ -7859,7 +7861,9 @@
     "time": "6:17:56 pm",
     "title": "Seo Engineer",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "051126032941",
@@ -8107,7 +8111,9 @@
     "time": "7:52:17 pm",
     "title": "Seo Expert",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "061126025011",
@@ -8115,7 +8121,9 @@
     "time": "7:52:23 pm",
     "title": "Seo Writer",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "061126026093",
@@ -8499,7 +8507,9 @@
     "time": "8:29:12 pm",
     "title": "Opening For SEO & Digital Marketing",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "101126015105",
@@ -12988,5 +12998,204 @@
     "date": "2026-11-28",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126034251",
+    "date": "2026-11-30",
+    "time": "7:26:19 pm",
+    "title": "Job Opportunity For Java Developer With Maplelabs (A Unit Of Xoriant)",
+    "company": "Xoriant",
+    "url": "https://www.naukri.com/job-listings-opportunity-for-java-developer-with-maplelabs-a-unit-of-xoriant-xoriant-bengaluru-2-to-7-years-301126034251",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "301126030880",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "141026037291",
+    "date": "2026-11-30",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "301126034969",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126034248",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "301126033511",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126033480",
+    "date": "2026-11-30",
+    "time": "7:27:18 pm",
+    "title": "Fastify / Python Engineer",
+    "company": "Webreinvent Technologies",
+    "url": "https://www.naukri.com/job-listings-fastify-python-engineer-webreinvent-technologies-gurugram-2-to-5-years-301126033480",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
+  },
+  {
+    "id": "301126034883",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126033646",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126506191",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "190826038463",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231026033772",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091026036419",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126501392",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301126504563",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301126502951",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "190825500219",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301126501395",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171126025177",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "051026501021",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "020426502847",
+    "date": "2026-11-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "280926029610",
+    "date": "2026-11-30",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "301126034839",
+    "date": "2026-11-30",
+    "time": "7:34:39 pm",
+    "title": "Asst. Product Developer",
+    "company": "Deswal Sourcing Solutions",
+    "url": "https://www.naukri.com/job-listings-asst-product-developer-deswal-sourcing-solutions-gurugram-0-to-2-years-301126034839",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
+  },
+  {
+    "id": "301126034832",
+    "date": "2026-11-30",
+    "time": "7:34:45 pm",
+    "title": "Data Engineer 1",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/job-listings-data-engineer-1-talentstream-pune-0-to-4-years-301126034832",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "301126033314",
+    "date": "2026-11-30",
+    "time": "7:34:54 pm",
+    "title": "Full Stack Laravel Developer",
+    "company": "Webreinvent Technologies",
+    "url": "https://www.naukri.com/job-listings-full-stack-laravel-developer-webreinvent-technologies-gurugram-1-to-5-years-301126033314",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
   }
 ]
