@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-01 4:07:41 am IST",
+  "lastSyncedAt": "2026-12-02 3:00:12 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1974
+    "recruiterActionsOnApplies": 306,
+    "totalApplies90Days": 1956
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "011226000495",
-      "title": "Specialist - Engineering",
-      "company": "Nucore Software Solutions",
-      "location": "Kozhikode",
+      "jobId": "021226000036",
+      "title": "Integration Platform Engineer",
+      "company": "Pinkerton Corporate Risk Management India Private Limited",
+      "location": "Gurugram",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-01 02:03:09"
+      "modifiedDate": "2026-12-02 03:00:04"
     },
     {
-      "jobId": "011226000524",
-      "title": "Specialist - Engineering",
-      "company": "Nucore Software Solutions",
-      "location": "Kozhikode",
+      "jobId": "011226031444",
+      "title": "Support Engineer",
+      "company": "Indium Software",
+      "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-01 02:02:30"
+      "modifiedDate": "2026-12-02 02:57:50"
     },
     {
-      "jobId": "301126036993",
-      "title": "Mechanical Engineer",
-      "company": "Decent Manpower",
-      "location": "Ahmedabad, Kheda",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-01 00:54:16"
-    },
-    {
-      "jobId": "301126036521",
-      "title": "SDE 1 at A FinTech Company",
-      "company": "Talentzo Delhi",
+      "jobId": "011226031456",
+      "title": "Automation Test Engineer",
+      "company": "Talentstream",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-01 00:50:46"
+      "modifiedDate": "2026-12-02 02:57:44"
     },
     {
-      "jobId": "301126035532",
-      "title": "Hiring For software Engineer",
-      "company": "R1 RCM",
-      "location": "Noida",
+      "jobId": "011226032736",
+      "title": "Software Engineer",
+      "company": "Recruito",
+      "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 21:47:34"
+      "modifiedDate": "2026-12-02 02:57:28"
     },
     {
-      "jobId": "301126035396",
-      "title": "Artificial Intelligence Developer",
-      "company": "Cla Global Indus Value Consulting",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 21:46:52"
+      "jobId": "111126034885",
+      "title": "Private Equity Operations Strategist",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-11 23:57:31"
     },
     {
-      "jobId": "301126036068",
-      "title": "Devops Engineer",
-      "company": "Bonzer Business Solutions(BBS)",
-      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 21:45:37"
+      "jobId": "191126035869",
+      "title": "Back End Engineer",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-20 00:46:00"
     },
     {
-      "jobId": "301126033314",
-      "title": "Full Stack Laravel Developer",
-      "company": "Webreinvent Technologies",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 19:34:51"
+      "jobId": "121126026543",
+      "title": "Job Role For SEO & Digital Marketing",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-12 16:59:23"
     },
     {
-      "jobId": "301126034832",
-      "title": "Data Engineer 1",
-      "company": "Talentstream",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 19:34:42"
+      "jobId": "161126017276",
+      "title": "Seo Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-16 16:42:15"
     },
     {
-      "jobId": "301126034839",
-      "title": "Asst. Product Developer",
-      "company": "Deswal Sourcing Solutions",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-11-30 19:34:36"
+      "jobId": "201126027294",
+      "title": "Junior SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:30"
+    },
+    {
+      "jobId": "201126027229",
+      "title": "Digital Marketing & SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:36"
     }
   ]
 }

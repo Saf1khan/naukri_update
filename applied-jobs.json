@@ -9149,7 +9149,9 @@
     "time": "4:42:18 pm",
     "title": "Seo Executive",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "301026027497",
@@ -13412,5 +13414,125 @@
     "date": "2026-12-01",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226019658",
+    "date": "2026-12-02",
+    "time": "2:57:25 am",
+    "title": "Data Science Engineer",
+    "company": "Cloudbyz",
+    "url": "https://www.naukri.com/job-listings-data-science-engineer-cloudbyz-bengaluru-1-to-5-years-011226019658",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "011226032736",
+    "date": "2026-12-02",
+    "time": "2:57:31 am",
+    "title": "Software Engineer",
+    "company": "Recruito",
+    "url": "https://www.naukri.com/job-listings-software-engineer-recruito-bengaluru-0-to-4-years-011226032736",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "020726026402",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226031456",
+    "date": "2026-12-02",
+    "time": "2:57:47 am",
+    "title": "Automation Test Engineer",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/job-listings-automation-test-engineer-talentstream-bengaluru-2-to-5-years-011226031456",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "011226031444",
+    "date": "2026-12-02",
+    "time": "2:57:52 am",
+    "title": "Support Engineer",
+    "company": "Indium Software",
+    "url": "https://www.naukri.com/job-listings-support-engineer-indium-software-hyderabad-chennai-bengaluru-3-to-6-years-011226031444",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "011226030921",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226030787",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033646",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226000276",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226000202",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "301126000918",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226000104",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "251126012149",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "011226019255",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226000069",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226000036",
+    "date": "2026-12-02",
+    "time": "3:00:06 am",
+    "title": "Integration Platform Engineer",
+    "company": "Pinkerton",
+    "url": "https://www.naukri.com/job-listings-integration-platform-engineer-pinkerton-corporate-risk-management-india-private-limited-gurugram-3-to-6-years-021226000036",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
   }
 ]
