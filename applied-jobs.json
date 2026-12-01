@@ -13534,5 +13534,176 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Gurugram"
+  },
+  {
+    "id": "011226034199",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033979",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033536",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "011226033507",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033073",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033426",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "011226033064",
+    "date": "2026-12-02",
+    "time": "4:46:08 am",
+    "title": "ADAS Developer",
+    "company": "Spark Minda",
+    "url": "https://www.naukri.com/job-listings-adas-developer-spark-minda-bengaluru-3-to-5-years-011226033064",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226000234",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226033363",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226500432",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "011226024183",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "190826038463",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231026033772",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226027176",
+    "date": "2026-12-02",
+    "time": "4:49:54 am",
+    "title": "React.js Developer | FINJO I1137",
+    "company": "Finjo",
+    "url": "https://www.naukri.com/job-listings-react-js-developer-finjo-i1137-omni-recruit-bengaluru-3-to-8-years-011226027176",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091026036419",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226500431",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "011226500430",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "011226500429",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "011226000688",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171126014857",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226032834",
+    "date": "2026-12-02",
+    "time": "4:53:03 am",
+    "title": "Software Development Engineer",
+    "company": "Recruito",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-recruito-pune-0-to-2-years-011226032834",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "220626026135",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
