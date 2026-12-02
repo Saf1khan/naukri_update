@@ -1389,7 +1389,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/software-engineer-jobs-in-dubai-uae-in-curragh-commodities-0-to-5-years-n-cd-40005996-jid-011226501230",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 hour ago"
+    "recruiterStatus": "System Matched 3 hours ago"
   },
   {
     "id": "261126000314",
@@ -1522,5 +1522,38 @@
     "date": "2026-12-02",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "021226500419",
+    "date": "2026-12-02",
+    "time": "1:43:56 pm",
+    "title": "Artificial Intelligence Engineer",
+    "company": "Hindco Recruitment Consultants",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/artificial-intelligence-engineer-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-5-years-n-cd-20010126-jid-021226500419",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "021226500007",
+    "date": "2026-12-02",
+    "time": "1:44:01 pm",
+    "title": "Data Scientist",
+    "company": "Hindco Recruitment Consultants",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-5-years-n-cd-20010126-jid-021226500007",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "021226500009",
+    "date": "2026-12-02",
+    "time": "1:44:11 pm",
+    "title": "AI Prompt Engineer",
+    "company": "Hindco Recruitment Consultants",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/ai-prompt-engineer-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-3-years-n-cd-20010126-jid-021226500009",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
