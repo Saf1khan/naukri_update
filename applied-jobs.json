@@ -13717,5 +13717,74 @@
     "date": "2026-12-02",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "021226011579",
+    "date": "2026-12-02",
+    "time": "10:32:00 am",
+    "title": "Angular Developer",
+    "company": "Docmachine Technologies",
+    "url": "https://www.naukri.com/job-listings-angular-developer-docmachine-technologies-bengaluru-1-to-3-years-021226011579",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226011513",
+    "date": "2026-12-02",
+    "time": "10:32:07 am",
+    "title": "PHP Web Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-php-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-021226011513",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "021226010095",
+    "date": "2026-12-02",
+    "time": "10:32:17 am",
+    "title": "AI Backend Engineer",
+    "company": "Optshift.ai",
+    "url": "https://www.naukri.com/job-listings-ai-backend-engineer-optshift-ai-bengaluru-3-to-7-years-021226010095",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226012102",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "261026007592",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226011432",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226011243",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226010298",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226012428",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
