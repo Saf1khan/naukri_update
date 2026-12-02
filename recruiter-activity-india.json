@@ -1,13 +1,77 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-02 12:26:56 pm IST",
+  "lastSyncedAt": "2026-12-02 1:53:56 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1969
+    "totalApplies90Days": 1973
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "021226019572",
+      "title": ".Net Core Developer",
+      "company": "Emsyne Muthoot Systems Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:53:47"
+    },
+    {
+      "jobId": "021226019362",
+      "title": "Software Engineer",
+      "company": "Healthcare Informatics",
+      "location": "Vadodara",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:53:05"
+    },
+    {
+      "jobId": "021226020071",
+      "title": "Program Analyst - Developer",
+      "company": "Indusind Bank",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:52:02"
+    },
+    {
+      "jobId": "021226020152",
+      "title": "Information Technology Engineer",
+      "company": "Neujin Solutions",
+      "location": "Vadodara",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:51:57"
+    },
+    {
+      "jobId": "261026016153",
+      "title": "Java Back End Developer",
+      "company": "Smart Ims",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:51:32"
+    },
+    {
+      "jobId": "021226019603",
+      "title": "Software Engineer",
+      "company": "Aim Multiskills Jobs",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 13:51:09"
+    },
+    {
+      "jobId": "261026028670",
+      "title": "Data Analyst",
+      "company": "Talentstream",
+      "location": "Gurugram",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-02 13:07:30"
+    },
+    {
+      "jobId": "121026916097",
+      "title": "Webinar & Workshop Coordinator",
+      "company": "HappinessCue",
+      "location": "Mumbai, Delhi / NCR, Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-21 19:16:03"
+    },
     {
       "jobId": "021226016642",
       "title": "Installation Engineer @ Pan Location on contract",
@@ -23,70 +87,6 @@
       "location": "Hyderabad, Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-02 12:25:49"
-    },
-    {
-      "jobId": "021226016410",
-      "title": "Devops Support Engineer",
-      "company": "Kiya.ai",
-      "location": "Chennai, Thane, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 12:23:26"
-    },
-    {
-      "jobId": "021226016489",
-      "title": "Dot Net Developer",
-      "company": "JNET ",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 12:22:21"
-    },
-    {
-      "jobId": "021226016049",
-      "title": "Python Developer",
-      "company": "Pratyin Infotech",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 12:21:18"
-    },
-    {
-      "jobId": "281026032750",
-      "title": "Executive Assistant",
-      "company": "Talentstream",
-      "location": "Hyderabad",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-30 03:06:36"
-    },
-    {
-      "jobId": "301126036521",
-      "title": "SDE 1 at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-02 11:30:05"
-    },
-    {
-      "jobId": "021226010095",
-      "title": "AI Backend Engineer",
-      "company": "Optshift Ai",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 10:32:14"
-    },
-    {
-      "jobId": "021226011513",
-      "title": "PHP Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 10:32:04"
-    },
-    {
-      "jobId": "021226011579",
-      "title": "Angular Developer",
-      "company": "Docmachine Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 10:31:57"
     }
   ]
 }

@@ -4341,7 +4341,9 @@
     "time": "4:32:15 pm",
     "title": "Webinar & Workshop Coordinator",
     "company": "Happinesscue",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Mumbai, Delhi / NCR, Bengaluru"
   },
   {
     "id": "121026915009",
@@ -6457,7 +6459,9 @@
     "time": "8:11:56 pm",
     "title": "Data Analyst",
     "company": "Talentstream",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Gurugram"
   },
   {
     "id": "210926019496",
@@ -13932,5 +13936,114 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Amritsar"
+  },
+  {
+    "id": "021226019967",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "221026028395",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226019603",
+    "date": "2026-12-02",
+    "time": "1:51:11 pm",
+    "title": "Software Engineer",
+    "company": "Capgemini Technology Services India Limited",
+    "url": "https://www.naukri.com/job-listings-software-engineer-aim-multiskills-jobs-bengaluru-3-to-7-years-021226019603",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226019393",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226019266",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "261026016153",
+    "date": "2026-12-02",
+    "time": "1:51:35 pm",
+    "title": "Java Back End Developer",
+    "company": "Smart Ims",
+    "url": "https://www.naukri.com/job-listings-java-back-end-developer-smart-ims-bengaluru-3-to-5-years-261026016153",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "250326019319",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226020152",
+    "date": "2026-12-02",
+    "time": "1:51:59 pm",
+    "title": "Information Technology Engineer",
+    "company": "Neujin Solutions",
+    "url": "https://www.naukri.com/job-listings-information-technology-engineer-neujin-solutions-vadodara-0-to-1-years-021226020152",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Vadodara"
+  },
+  {
+    "id": "021226020071",
+    "date": "2026-12-02",
+    "time": "1:52:04 pm",
+    "title": "Program Analyst - Developer",
+    "company": "Indusind Bank",
+    "url": "https://www.naukri.com/job-listings-program-analyst-developer-indusind-bank-mumbai-all-areas-3-to-5-years-021226020071",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "021226019652",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226019091",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226019035",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226019362",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226019572",
+    "date": "2026-12-02",
+    "time": "1:53:50 pm",
+    "title": ".Net Core Developer",
+    "company": "Emsyne Muthoot Systems Technologies",
+    "url": "https://www.naukri.com/job-listings-net-core-developer-emsyne-muthoot-systems-technologies-bengaluru-1-to-3-years-021226019572",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
