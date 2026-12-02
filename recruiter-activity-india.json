@@ -1,13 +1,69 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-02 10:40:59 am IST",
+  "lastSyncedAt": "2026-12-02 12:26:56 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1964
+    "recruiterActionsOnApplies": 307,
+    "totalApplies90Days": 1969
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "021226016642",
+      "title": "Installation Engineer @ Pan Location on contract",
+      "company": "MMK ",
+      "location": "Amritsar",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 12:26:48"
+    },
+    {
+      "jobId": "021226014426",
+      "title": "PSE Engineer  LEAP PSE",
+      "company": "Quest Global",
+      "location": "Hyderabad, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 12:25:49"
+    },
+    {
+      "jobId": "021226016410",
+      "title": "Devops Support Engineer",
+      "company": "Kiya.ai",
+      "location": "Chennai, Thane, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 12:23:26"
+    },
+    {
+      "jobId": "021226016489",
+      "title": "Dot Net Developer",
+      "company": "JNET ",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 12:22:21"
+    },
+    {
+      "jobId": "021226016049",
+      "title": "Python Developer",
+      "company": "Pratyin Infotech",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-02 12:21:18"
+    },
+    {
+      "jobId": "281026032750",
+      "title": "Executive Assistant",
+      "company": "Talentstream",
+      "location": "Hyderabad",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-30 03:06:36"
+    },
+    {
+      "jobId": "301126036521",
+      "title": "SDE 1 at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-02 11:30:05"
+    },
     {
       "jobId": "021226010095",
       "title": "AI Backend Engineer",
@@ -31,62 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-02 10:31:57"
-    },
-    {
-      "jobId": "011226032834",
-      "title": "Software Development Engineer",
-      "company": "Recruito",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 04:53:01"
-    },
-    {
-      "jobId": "011226027176",
-      "title": "React.js Developer | FINJO I1137",
-      "company": "Omni Recruit",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 04:49:51"
-    },
-    {
-      "jobId": "011226024183",
-      "title": "Node Js Developer",
-      "company": "Docmachine Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 04:49:34"
-    },
-    {
-      "jobId": "011226033064",
-      "title": "ADAS Developer",
-      "company": "Spark Minda",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 04:46:05"
-    },
-    {
-      "jobId": "011226034199",
-      "title": "Software Engineer",
-      "company": "Surender Singh",
-      "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 04:45:19"
-    },
-    {
-      "jobId": "021226000036",
-      "title": "Integration Platform Engineer",
-      "company": "Pinkerton Corporate Risk Management India Private Limited",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 03:00:04"
-    },
-    {
-      "jobId": "011226031444",
-      "title": "Support Engineer",
-      "company": "Indium Software",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 02:57:50"
     }
   ]
 }

@@ -6859,7 +6859,9 @@
     "time": "8:04:56 pm",
     "title": "Executive Assistant",
     "company": "Talentstream",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Hyderabad"
   },
   {
     "id": "281026034032",
@@ -13270,7 +13272,7 @@
     "company": "Talentzo Delhi",
     "url": "https://www.naukri.com/job-listings-sde-1-at-a-fintech-company-talentzo-delhi-bengaluru-0-to-3-years-301126036521",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -13786,5 +13788,149 @@
     "date": "2026-12-02",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016376",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016049",
+    "date": "2026-12-02",
+    "time": "12:21:19 pm",
+    "title": "Python Developer",
+    "company": "Pratyin Infotech",
+    "url": "https://www.naukri.com/job-listings-python-developer-pratyin-infotech-bengaluru-3-to-8-years-021226016049",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226015756",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226015754",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021126011877",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226016906",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016489",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226015764",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "191126032864",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091026028394",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016410",
+    "date": "2026-12-02",
+    "time": "12:23:28 pm",
+    "title": "Devops Support Engineer",
+    "company": "Kiya.ai",
+    "url": "https://www.naukri.com/job-listings-devops-support-engineer-kiya-ai-thane-chennai-mumbai-all-areas-2-to-7-years-021226016410",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai, Thane, Mumbai (All Areas)"
+  },
+  {
+    "id": "021226016331",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011026023285",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016073",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226016490",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016222",
+    "date": "2026-12-02",
+    "time": "12:24:25 pm",
+    "title": "Hiring For .Net Developer For Govt Department (Third Party Payroll)",
+    "company": "Ethos HR",
+    "url": "https://www.naukri.com/job-listings-hiring-for-net-developer-for-govt-department-third-party-payroll-ethos-hr-gandhinagar-ahmedabad-3-to-6-years-021226016222",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "021226014426",
+    "date": "2026-12-02",
+    "time": "12:25:51 pm",
+    "title": "PSE Engineer  LEAP PSE",
+    "company": "Quest Global",
+    "url": "https://www.naukri.com/job-listings-pse-engineer-leap-pse-quest-global-hyderabad-bengaluru-1-to-6-years-021226014426",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru"
+  },
+  {
+    "id": "211126014509",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226016642",
+    "date": "2026-12-02",
+    "time": "12:26:50 pm",
+    "title": "Installation Engineer @ Pan Location on contract",
+    "company": "MMK",
+    "url": "https://www.naukri.com/job-listings-installation-engineer-pan-location-on-contract-mmk-amritsar-3-to-8-years-021226016642",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Amritsar"
   }
 ]
