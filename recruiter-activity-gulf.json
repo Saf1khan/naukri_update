@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-01 8:43:01 am IST",
+  "lastSyncedAt": "2026-12-02 9:19:10 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,34 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Software Engineer",
+      "company": "CURRAGH COMMODITIES",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "System Matched"
+    },
+    {
       "title": "Software Developer",
       "company": "Faisal Trade Impex Corp.",
       "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched 42 minutes ago"
+      "recruiterStatus": "System Matched 1 day ago"
     },
     {
       "title": "On-Camera Tech Presenter — Software Reviews & Webinars (Paid Bahrain)",
       "company": "2captcha",
       "location": "Manama - Bahrain",
-      "recruiterStatus": "Application Submitted 43 minutes ago"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "IT Engineers",
       "company": "Globus Travel And Tours",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "IT Programmer",
       "company": "National Aluminium Products Company SAOG",
       "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Junior Software Developer",
       "company": "Alsafi United Ent",
       "location": "Salalah - Oman",
-      "recruiterStatus": "System Matched Today"
+      "recruiterStatus": "System Matched 1 day ago"
+    },
+    {
+      "title": "Flutter and Java Spring Developer",
+      "company": "Client of LeadingEdge HR Solutions",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "Assistant Professor, Software Engineering",
+      "company": "Prince Mohammad Bin Fahd University",
+      "location": "Eastern Province - Saudi Arabia",
+      "recruiterStatus": "System Matched 1 day ago"
+    },
+    {
+      "title": "Full Stack - React & Node with Automation Scripting",
+      "company": "Servion",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "System Analyst",
+      "company": "Alfa Team",
+      "location": "Jeddah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted 2 days ago"
     }
   ]
 }
