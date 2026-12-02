@@ -13705,5 +13705,17 @@
     "date": "2026-12-02",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "291026020547",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171126505396",
+    "date": "2026-12-02",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]
