@@ -6582,7 +6582,7 @@
     "title": "Data Science Engineer(Jr)",
     "company": "Nexacore",
     "status": "applied",
-    "recruiterStatus": "Resume Viewed",
+    "recruiterStatus": "Shortlisted",
     "location": "Hyderabad, Bengaluru, Noida"
   },
   {
@@ -13703,7 +13703,7 @@
     "company": "Recruito",
     "url": "https://www.naukri.com/job-listings-software-development-engineer-recruito-pune-0-to-2-years-011226032834",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Pune"
   },
   {
@@ -14288,5 +14288,102 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "240726016902",
+    "date": "2026-12-03",
+    "time": "2:59:09 pm",
+    "title": "Java And Groovy Developer (PriceFx) - Associate",
+    "company": "PwC Acceleration Center India",
+    "url": "https://www.naukri.com/job-listings-java-and-groovy-developer-pricefx-associate-pwc-acceleration-center-india-bangalore-rural-bengaluru-2-to-5-years-240726016902",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Bangalore Rural"
+  },
+  {
+    "id": "031226026161",
+    "date": "2026-12-03",
+    "time": "2:59:18 pm",
+    "title": "Web, Mobile & IoT Developer",
+    "company": "Bharathaap Technologies",
+    "url": "https://www.naukri.com/job-listings-web-mobile-iot-developer-bharathaap-technologies-hyderabad-1-to-3-years-031226026161",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Sangareddy"
+  },
+  {
+    "id": "031226024658",
+    "date": "2026-12-03",
+    "time": "2:59:23 pm",
+    "title": "Devops Engineer - II",
+    "company": "MBS GLOBAL",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-ii-modern-ballistic-hyderabad-1-to-6-years-031226024658",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "031226023656",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226025959",
+    "date": "2026-12-03",
+    "time": "2:59:44 pm",
+    "title": "Python Full Stack Developer (Django)",
+    "company": "India Filings Pvt Ltd",
+    "url": "https://www.naukri.com/job-listings-python-full-stack-developer-django-india-filings-pvt-ltd-chennai-1-to-3-years-031226025959",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "031226025096",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226025057",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226023987",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226026409",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226024747",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226025398",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226925329",
+    "date": "2026-12-03",
+    "time": "3:03:55 pm",
+    "title": "Backend Developer -Python",
+    "company": "Capgemini",
+    "url": "https://www.naukri.com/job-listings-backend-developer-python-capgemini-technology-services-india-limited-hyderabad-2-to-6-years-031226925329",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
   }
 ]

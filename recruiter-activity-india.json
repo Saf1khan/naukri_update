@@ -1,13 +1,85 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-03 1:03:10 pm IST",
+  "lastSyncedAt": "2026-12-03 3:04:01 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 308,
-    "totalApplies90Days": 1974
+    "recruiterActionsOnApplies": 309,
+    "totalApplies90Days": 1981
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "031226925329",
+      "title": "Backend Developer -Python",
+      "company": "Capgemini Technology Services India Limited",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 15:03:53"
+    },
+    {
+      "jobId": "031226025398",
+      "title": "Software Developer",
+      "company": "Coditas Technologies",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 15:03:49"
+    },
+    {
+      "jobId": "031226024747",
+      "title": "Machine Learning Engineer",
+      "company": "Delta System And Software",
+      "location": "Hyderabad, Bengaluru, Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 15:03:22"
+    },
+    {
+      "jobId": "031226025959",
+      "title": "Python Full Stack Developer (Django)",
+      "company": "India Filings Pvt Ltd",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 14:59:42"
+    },
+    {
+      "jobId": "031226024658",
+      "title": "Devops Engineer - II",
+      "company": "Modern Ballistic",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 14:59:21"
+    },
+    {
+      "jobId": "031226026161",
+      "title": "Web, Mobile & IoT Developer",
+      "company": "Bharathaap Technologies",
+      "location": "Sangareddy",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 14:59:15"
+    },
+    {
+      "jobId": "240726016902",
+      "title": "Pricing Configuration Developer (Groovy/PriceFx) - Senior Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru, Bangalore Rural",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 14:59:07"
+    },
+    {
+      "jobId": "271026021740",
+      "title": "Data Science Engineer(Jr)",
+      "company": "Nexacore",
+      "location": "Hyderabad, Bengaluru, Noida",
+      "recruiterStatus": "Shortlisted",
+      "modifiedDate": "2026-12-03 14:42:15"
+    },
+    {
+      "jobId": "011226032834",
+      "title": "Software Development Engineer",
+      "company": "Recruito",
+      "location": "Pune",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-03 13:34:35"
+    },
     {
       "jobId": "031226018189",
       "title": "Embedded Firmware Developer",
@@ -15,78 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-03 13:03:02"
-    },
-    {
-      "jobId": "031226019364",
-      "title": "Snowflake Data Engineer",
-      "company": "KPI PARTNERS INDIA PRIVATE LIMITED  ",
-      "location": "Hyderabad, Pune, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 13:02:52"
-    },
-    {
-      "jobId": "031226019793",
-      "title": "Palantir Foundry Engineer",
-      "company": "KPI PARTNERS INDIA PRIVATE LIMITED  ",
-      "location": "Hyderabad, Pune, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 13:02:45"
-    },
-    {
-      "jobId": "031226020025",
-      "title": "Snowflake AI/ML Engineer (Cortex)",
-      "company": "KPI PARTNERS INDIA PRIVATE LIMITED  ",
-      "location": "Hyderabad, Pune, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 13:02:38"
-    },
-    {
-      "jobId": "031226020499",
-      "title": "Jr ML Engineer",
-      "company": "IntelliaTech",
-      "location": "Hyderabad, Gurugram, Bengaluru, Bhopal, Pune, Jaipur, Chennai, Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 13:02:21"
-    },
-    {
-      "jobId": "031226009297",
-      "title": "Mern Stack Developer",
-      "company": "Godrej Infotech",
-      "location": "Navi Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 09:56:26"
-    },
-    {
-      "jobId": "031226011087",
-      "title": "AI CSV/CSA Validation Analyst",
-      "company": "Global It Family",
-      "location": "India",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 09:54:50"
-    },
-    {
-      "jobId": "121126026543",
-      "title": "Job Role For SEO & Digital Marketing",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-12 16:59:23"
-    },
-    {
-      "jobId": "201126027294",
-      "title": "Junior SEO Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-20 19:09:30"
-    },
-    {
-      "jobId": "261126043174",
-      "title": "Ai Ml Engineer",
-      "company": "Cross Domain Solutions (CDS)",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-26 20:01:43"
     }
   ]
 }
