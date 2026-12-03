@@ -14147,5 +14147,73 @@
     "date": "2026-12-03",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "260826027163",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226011170",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "261126010173",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226011216",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226011146",
+    "date": "2026-12-03",
+    "time": "9:54:10 am",
+    "title": "Backend Developer Intern-Nodejs, Python",
+    "company": "Abym Technology",
+    "url": "https://www.naukri.com/job-listings-backend-developer-intern-nodejs-python-abym-technology-noida-0-to-1-years-031226011146",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "231124009688",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226011087",
+    "date": "2026-12-03",
+    "time": "9:54:54 am",
+    "title": "AI CSV/CSA Validation Analyst",
+    "company": "Global It Family",
+    "url": "https://www.naukri.com/job-listings-ai-csv-csa-validation-analyst-global-it-family-india-2-to-7-years-031226011087",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "India"
+  },
+  {
+    "id": "031226010619",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226009297",
+    "date": "2026-12-03",
+    "time": "9:56:28 am",
+    "title": "Mern Stack Developer",
+    "company": "Godrej Infotech",
+    "url": "https://www.naukri.com/job-listings-mern-stack-developer-godrej-infotech-navi-mumbai-3-to-7-years-031226009297",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Navi Mumbai"
   }
 ]
