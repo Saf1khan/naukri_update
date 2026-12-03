@@ -1,6 +1,6 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-02 1:53:56 pm IST",
+  "lastSyncedAt": "2026-12-03 8:16:01 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
@@ -8,6 +8,30 @@
     "totalApplies90Days": 1973
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "121126026543",
+      "title": "Job Role For SEO & Digital Marketing",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-12 16:59:23"
+    },
+    {
+      "jobId": "201126027294",
+      "title": "Junior SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:30"
+    },
+    {
+      "jobId": "261126043174",
+      "title": "Ai Ml Engineer",
+      "company": "Cross Domain Solutions (CDS)",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-26 20:01:43"
+    },
     {
       "jobId": "021226019572",
       "title": ".Net Core Developer",
@@ -63,30 +87,6 @@
       "location": "Gurugram",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-02 13:07:30"
-    },
-    {
-      "jobId": "121026916097",
-      "title": "Webinar & Workshop Coordinator",
-      "company": "HappinessCue",
-      "location": "Mumbai, Delhi / NCR, Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-21 19:16:03"
-    },
-    {
-      "jobId": "021226016642",
-      "title": "Installation Engineer @ Pan Location on contract",
-      "company": "MMK ",
-      "location": "Amritsar",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 12:26:48"
-    },
-    {
-      "jobId": "021226014426",
-      "title": "PSE Engineer  LEAP PSE",
-      "company": "Quest Global",
-      "location": "Hyderabad, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-02 12:25:49"
     }
   ]
 }

@@ -12076,7 +12076,7 @@
     "company": "Cross Domain Solutions (CDS)",
     "url": "https://www.naukri.com/job-listings-ai-ml-engineer-cross-domain-solutions-cds-bengaluru-3-to-4-years-261126043174",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -14045,5 +14045,107 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "040926019235",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121126023378",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "190826038463",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231026033772",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "140926503838",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226502840",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226501454",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226501028",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226500541",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "011226000688",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "230626503374",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "220926503117",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
