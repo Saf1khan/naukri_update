@@ -14215,5 +14215,78 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Navi Mumbai"
+  },
+  {
+    "id": "031226020682",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226020618",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "031226020499",
+    "date": "2026-12-03",
+    "time": "1:02:24 pm",
+    "title": "Jr ML Engineer",
+    "company": "IntelliaTech",
+    "url": "https://www.naukri.com/job-listings-jr-ml-engineer-intelliatech-noida-bhopal-hyderabad-pune-gurugram-chennai-jaipur-bengaluru-3-to-4-years-031226020499",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Gurugram, Bengaluru, Bhopal, Pune, Jaipur, Chennai, Noida"
+  },
+  {
+    "id": "031226020183",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "031226020025",
+    "date": "2026-12-03",
+    "time": "1:02:41 pm",
+    "title": "Snowflake AI/ML Engineer (Cortex)",
+    "company": "KPI Partners",
+    "url": "https://www.naukri.com/job-listings-snowflake-ai-ml-engineer-cortex-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-3-to-7-years-031226020025",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Pune, Bengaluru"
+  },
+  {
+    "id": "031226019793",
+    "date": "2026-12-03",
+    "time": "1:02:48 pm",
+    "title": "Palantir Foundry Engineer",
+    "company": "KPI Partners",
+    "url": "https://www.naukri.com/job-listings-palantir-foundry-engineer-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-2-to-7-years-031226019793",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Pune, Bengaluru"
+  },
+  {
+    "id": "031226019364",
+    "date": "2026-12-03",
+    "time": "1:02:55 pm",
+    "title": "Snowflake Data Engineer",
+    "company": "KPI Partners",
+    "url": "https://www.naukri.com/job-listings-snowflake-data-engineer-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-2-to-6-years-031226019364",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Pune, Bengaluru"
+  },
+  {
+    "id": "031226018189",
+    "date": "2026-12-03",
+    "time": "1:03:04 pm",
+    "title": "Embedded Firmware Developer",
+    "company": "ITC",
+    "url": "https://www.naukri.com/job-listings-embedded-firmware-developer-itc-bengaluru-0-to-2-years-031226018189",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
