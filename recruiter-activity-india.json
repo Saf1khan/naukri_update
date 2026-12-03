@@ -1,13 +1,69 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-03 3:04:01 pm IST",
+  "lastSyncedAt": "2026-12-03 5:01:15 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 309,
-    "totalApplies90Days": 1981
+    "totalApplies90Days": 1985
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "031226032390",
+      "title": "Java Developer",
+      "company": "Snap on Business Solutions (SBS)",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 17:00:37"
+    },
+    {
+      "jobId": "031226033074",
+      "title": "System Engineer - Fresher",
+      "company": "Independent Recruitment Consultant (freelancer)",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 16:59:44"
+    },
+    {
+      "jobId": "031226033438",
+      "title": "Apriso Developer",
+      "company": "Onzestt Services",
+      "location": "Pune, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 16:59:38"
+    },
+    {
+      "jobId": "031226929348",
+      "title": "Python Developer",
+      "company": "Appscrip",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-03 16:59:15"
+    },
+    {
+      "jobId": "161126017276",
+      "title": "Seo Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-16 16:42:15"
+    },
+    {
+      "jobId": "201126027294",
+      "title": "Junior SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:30"
+    },
+    {
+      "jobId": "201126027229",
+      "title": "Digital Marketing & SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:36"
+    },
     {
       "jobId": "031226925329",
       "title": "Backend Developer -Python",
@@ -31,62 +87,6 @@
       "location": "Hyderabad, Bengaluru, Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-03 15:03:22"
-    },
-    {
-      "jobId": "031226025959",
-      "title": "Python Full Stack Developer (Django)",
-      "company": "India Filings Pvt Ltd",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 14:59:42"
-    },
-    {
-      "jobId": "031226024658",
-      "title": "Devops Engineer - II",
-      "company": "Modern Ballistic",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 14:59:21"
-    },
-    {
-      "jobId": "031226026161",
-      "title": "Web, Mobile & IoT Developer",
-      "company": "Bharathaap Technologies",
-      "location": "Sangareddy",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 14:59:15"
-    },
-    {
-      "jobId": "240726016902",
-      "title": "Pricing Configuration Developer (Groovy/PriceFx) - Senior Associate",
-      "company": "PwC Acceleration Center India",
-      "location": "Bengaluru, Bangalore Rural",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 14:59:07"
-    },
-    {
-      "jobId": "271026021740",
-      "title": "Data Science Engineer(Jr)",
-      "company": "Nexacore",
-      "location": "Hyderabad, Bengaluru, Noida",
-      "recruiterStatus": "Shortlisted",
-      "modifiedDate": "2026-12-03 14:42:15"
-    },
-    {
-      "jobId": "011226032834",
-      "title": "Software Development Engineer",
-      "company": "Recruito",
-      "location": "Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-03 13:34:35"
-    },
-    {
-      "jobId": "031226018189",
-      "title": "Embedded Firmware Developer",
-      "company": "ITC",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 13:03:02"
     }
   ]
 }

@@ -14385,5 +14385,119 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad"
+  },
+  {
+    "id": "200125001559",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226032463",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226032003",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226031812",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226030391",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226929348",
+    "date": "2026-12-03",
+    "time": "4:59:18 pm",
+    "title": "Python Developer",
+    "company": "Appscrip",
+    "url": "https://www.naukri.com/job-listings-python-developer-appscrip-bengaluru-1-to-6-years-031226929348",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "031226033438",
+    "date": "2026-12-03",
+    "time": "4:59:41 pm",
+    "title": "Apriso Developer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-apriso-developer-onzestt-services-pune-chennai-3-to-8-years-031226033438",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Chennai"
+  },
+  {
+    "id": "031226033074",
+    "date": "2026-12-03",
+    "time": "4:59:47 pm",
+    "title": "System Engineer - Fresher",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "url": "https://www.naukri.com/job-listings-system-engineer-fresher-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-031226033074",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "031226033006",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226032859",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226032764",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226032390",
+    "date": "2026-12-03",
+    "time": "5:00:40 pm",
+    "title": "Java Developer",
+    "company": "Snap on Business Solutions (SBS)",
+    "url": "https://www.naukri.com/job-listings-java-developer-snap-on-business-solutions-sbs-noida-2-to-3-years-031226032390",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Noida"
+  },
+  {
+    "id": "031226031971",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226031654",
+    "date": "2026-12-03",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226033201",
+    "date": "2026-12-03",
+    "time": "5:01:09 pm",
+    "title": "Frontier Engineer",
+    "company": "Cognizant",
+    "url": "https://www.naukri.com/job-listings-frontier-engineer-cognizant-hyderabad-chennai-bengaluru-3-to-9-years-031226033201",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
