@@ -14787,5 +14787,96 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "041226931252",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "041226931251",
+    "date": "2026-12-04",
+    "time": "11:25:26 pm",
+    "title": "React Full Stack Engineer - .NET, AWS, CI/CD & Docker",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-react-full-stack-engineer-net-aws-ci-cd-docker-synechron-technologies-pvt-ltd-pune-bengaluru-1-to-2-years-041226931251",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Bengaluru"
+  },
+  {
+    "id": "041226931249",
+    "date": "2026-12-04",
+    "time": "11:25:32 pm",
+    "title": "Data Engineer - Python, PySpark, SQL & ETL",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-data-engineer-python-pyspark-sql-etl-synechron-technologies-pvt-ltd-chennai-bengaluru-3-to-8-years-041226931249",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai, Bengaluru"
+  },
+  {
+    "id": "041226032509",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "041226032298",
+    "date": "2026-12-04",
+    "time": "11:25:48 pm",
+    "title": "IBM BAW Developer",
+    "company": "Mavinq's Tech Systems",
+    "url": "https://www.naukri.com/job-listings-ibm-baw-developer-mavinq-s-tech-systems-hyderabad-1-to-2-years-041226032298",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "041226033048",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "041226033025",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226032450",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226931585",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "041226931292",
+    "date": "2026-12-04",
+    "time": "11:27:15 pm",
+    "title": "Job Description: Genesys iWD Developer",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-description-genesys-iwd-developer-synechron-technologies-pvt-ltd-bengaluru-1-to-6-years-041226931292",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226032670",
+    "date": "2026-12-04",
+    "time": "11:27:36 pm",
+    "title": "Mobile Application Developer",
+    "company": "Nilam Kumari",
+    "url": "https://www.naukri.com/job-listings-mobile-application-developer-nilam-kumari-pune-0-to-1-years-041226032670",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
   }
 ]
