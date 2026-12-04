@@ -14499,5 +14499,71 @@
     "url": "https://www.naukri.com/job-listings-frontier-engineer-cognizant-hyderabad-chennai-bengaluru-3-to-9-years-031226033201",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226010487",
+    "date": "2026-12-04",
+    "time": "10:22:43 am",
+    "title": "Software-Java Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-software-java-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-041226010487",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "041226010479",
+    "date": "2026-12-04",
+    "time": "10:22:48 am",
+    "title": "Junior Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-junior-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-041226010479",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "041226009944",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121126029736",
+    "date": "2026-12-04",
+    "time": "10:23:05 am",
+    "title": "Devops Support Engineer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226010630",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226910374",
+    "date": "2026-12-04",
+    "time": "10:23:33 am",
+    "title": "PHP Developer",
+    "company": "Leading Client",
+    "url": "https://www.naukri.com/job-listings-php-developer-shree-hr-consultancy-services-ranchi-0-to-1-years-041226910374",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ranchi"
+  },
+  {
+    "id": "190626024061",
+    "date": "2026-12-04",
+    "time": "10:23:43 am",
+    "title": "Web Developer - Mumbai - Immediate joiners only",
+    "company": "Trigent Professional Services",
+    "url": "https://www.naukri.com/job-listings-web-developer-mumbai-immediate-joiners-only-trigent-software-mumbai-all-areas-1-to-3-years-190626024061",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
   }
 ]
