@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-04 10:23:49 am IST",
+  "lastSyncedAt": "2026-12-04 11:10:19 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1978
+    "totalApplies90Days": 1980
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "250826019057",
+      "title": "Forward Deployed AI Engineer",
+      "company": "Moolchand",
+      "location": "New Delhi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-04 11:09:33"
+    },
+    {
+      "jobId": "041226912222",
+      "title": "Immediate Joiners_ Android Platform Developer",
+      "company": "BharatHire.Com Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-04 11:07:01"
+    },
     {
       "jobId": "190626024061",
       "title": "Web Developer - Mumbai - Immediate joiners only",
@@ -71,22 +87,6 @@
       "location": "Noida",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-03 17:00:37"
-    },
-    {
-      "jobId": "031226033074",
-      "title": "System Engineer - Fresher",
-      "company": "Independent Recruitment Consultant (freelancer)",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 16:59:44"
-    },
-    {
-      "jobId": "031226033438",
-      "title": "Apriso Developer",
-      "company": "Onzestt Services",
-      "location": "Pune, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 16:59:38"
     }
   ]
 }

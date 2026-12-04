@@ -14565,5 +14565,99 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "041226912222",
+    "date": "2026-12-04",
+    "time": "11:07:04 am",
+    "title": "Immediate Joiners_ Android Platform Developer",
+    "company": "One of BharatHire.Com Pvt Ltd Client",
+    "url": "https://www.naukri.com/job-listings-immediate-joiners-android-platform-developer-bharathire-com-private-limited-bengaluru-1-to-5-years-041226912222",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226012038",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "041226011830",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "041226011690",
+    "date": "2026-12-04",
+    "time": "11:07:22 am",
+    "title": "Artificial Intelligence Engineer",
+    "company": "Workfall",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-workfall-india-bengaluru-3-to-7-years-041226011690",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226011621",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226011401",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226010984",
+    "date": "2026-12-04",
+    "time": "11:07:43 am",
+    "title": "Java Back End Developer",
+    "company": "Nexucon Consultancy Pvt Ltd",
+    "url": "https://www.naukri.com/job-listings-java-back-end-developer-nexucon-consultancy-services-bengaluru-3-to-6-years-041226010984",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226012084",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226011056",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "041226011620",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "250826019057",
+    "date": "2026-12-04",
+    "time": "11:09:35 am",
+    "title": "Forward Deployed AI Engineer",
+    "company": "Moolchand",
+    "url": "https://www.naukri.com/job-listings-forward-deployed-ai-engineer-moolchand-new-delhi-2-to-3-years-250826019057",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "New Delhi"
+  },
+  {
+    "id": "041226012427",
+    "date": "2026-12-04",
+    "time": "11:10:12 am",
+    "title": "AI Infrastructure Engineer",
+    "company": "Korn Ferry",
+    "url": "https://www.naukri.com/job-listings-ai-infrastructure-engineer-kornferry-bengaluru-2-to-6-years-041226012427",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
