@@ -14878,5 +14878,173 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226018843",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226032509",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "041226032446",
+    "date": "2026-12-05",
+    "time": "12:59:29 am",
+    "title": "Devops Engineer",
+    "company": "ADP Private Limited",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-adp-private-limited-hyderabad-3-to-8-years-041226032446",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "220424003255",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "201126029905",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226032450",
+    "date": "2026-12-05",
+    "time": "1:00:43 am",
+    "title": "Software Engineer",
+    "company": "Micro1",
+    "url": "https://www.naukri.com/job-listings-software-engineer-micro1-united-states-usa-3-to-8-years-041226032450",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226033048",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226033025",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226931343",
+    "date": "2026-12-05",
+    "time": "1:04:17 am",
+    "title": "ABAP Developer with AI",
+    "company": "SAP",
+    "url": "https://www.naukri.com/job-listings-abap-developer-with-ai-sap-india-pvt-ltd-bengaluru-2-to-6-years-041226931343",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "190826038463",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231026033772",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "130625501340",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "031226504977",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "031226502689",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "031226500650",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226000688",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226028937",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "041226030355",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "220424003639",
+    "date": "2026-12-05",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226032839",
+    "date": "2026-12-05",
+    "time": "1:11:48 am",
+    "title": "Contract Software Developer",
+    "company": "Pan Gulf Technologies",
+    "url": "https://www.naukri.com/job-listings-contract-software-developer-pan-gulf-technologies-pune-2-to-3-years-041226032839",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
   }
 ]

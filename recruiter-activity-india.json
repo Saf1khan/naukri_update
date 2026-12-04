@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-04 11:27:42 pm IST",
+  "lastSyncedAt": "2026-12-05 1:12:41 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 309,
-    "totalApplies90Days": 1966
+    "totalApplies90Days": 1968
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "041226032839",
+      "title": "Contract Software Developer",
+      "company": "Pan Gulf Technologies",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-05 01:11:45"
+    },
+    {
+      "jobId": "041226931343",
+      "title": "ABAP Developer with AI",
+      "company": "SAP India Pvt.Ltd",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-05 01:04:14"
+    },
     {
       "jobId": "041226032670",
       "title": "Mobile Application Developer",
@@ -71,22 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-04 21:58:06"
-    },
-    {
-      "jobId": "041226931555",
-      "title": "Platform Engineer - AWS Cloud Foundations, Terraform, Python",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 21:57:56"
-    },
-    {
-      "jobId": "041226931556",
-      "title": "AI / Generative AI Engineer - Python, LLMs, RAG, AI Agents",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 21:57:49"
     }
   ]
 }
