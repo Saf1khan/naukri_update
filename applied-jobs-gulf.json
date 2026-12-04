@@ -1175,7 +1175,7 @@
     "location": "Muscat - Oman",
     "url": "https://www.naukrigulf.com/it-programmer-jobs-in-muscat-oman-in-national-aluminium-products-company-saog-2-to-6-years-n-cd-40003124-jid-301126501206",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 3 days ago"
   },
   {
     "id": "290926000361",
@@ -1198,7 +1198,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/it-engineers-jobs-in-al-kuwait-kuwait-in-globus-travel-and-tours-0-to-5-years-n-cd-20010126-jid-061126500070",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 3 days ago"
   },
   {
     "id": "291126000029",
@@ -1389,7 +1389,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/software-engineer-jobs-in-dubai-uae-in-curragh-commodities-0-to-5-years-n-cd-40005996-jid-011226501230",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 day ago"
+    "recruiterStatus": "System Matched 2 days ago"
   },
   {
     "id": "261126000314",
@@ -1532,7 +1532,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/artificial-intelligence-engineer-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-5-years-n-cd-20010126-jid-021226500419",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "021226500007",
@@ -1543,7 +1543,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-5-years-n-cd-20010126-jid-021226500007",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "021226500009",
@@ -1554,7 +1554,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/ai-prompt-engineer-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-3-years-n-cd-20010126-jid-021226500009",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "291126000029",
@@ -1843,5 +1843,57 @@
     "date": "2026-12-04",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "041226000206",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "041226500061",
+    "date": "2026-12-04",
+    "time": "8:52:18 pm",
+    "title": "Android Developer",
+    "company": "Servion",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/android-developer-jobs-in-dubai-uae-in-servion-0-to-5-years-n-cd-20010126-jid-041226500061",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "011126000033",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "261126500614",
+    "date": "2026-12-04",
+    "time": "9:02:50 pm",
+    "title": "Software Developer",
+    "company": "Faisal Trade Impex Corp.",
+    "location": "Manama - Bahrain",
+    "url": "https://www.naukrigulf.com/software-developer-jobs-in-manama-bahrain-in-faisal-trade-impex-corp-0-to-5-years-n-cd-20010126-jid-261126500614",
+    "status": "applied",
+    "recruiterStatus": "System Matched 3 days ago"
   }
 ]
