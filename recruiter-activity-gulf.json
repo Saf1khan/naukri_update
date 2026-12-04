@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-04 9:03:02 pm IST",
+  "lastSyncedAt": "2026-12-04 10:29:53 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,18 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Business Developer",
+      "company": "Mdares Ai",
+      "location": "Doha - Qatar",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "Valuelabs",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Software Developer",
       "company": "Faisal Trade Impex Corp.",
@@ -54,18 +66,6 @@
       "title": "On-Camera Tech Presenter — Software Reviews & Webinars (Paid Bahrain)",
       "company": "2captcha",
       "location": "Manama - Bahrain",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "IT Engineers",
-      "company": "Globus Travel And Tours",
-      "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "IT Programmer",
-      "company": "National Aluminium Products Company SAOG",
-      "location": "Muscat - Oman",
       "recruiterStatus": "Application Submitted 3 days ago"
     }
   ]
