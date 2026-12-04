@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-04 11:10:19 am IST",
+  "lastSyncedAt": "2026-12-04 8:27:10 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1980
+    "recruiterActionsOnApplies": 309,
+    "totalApplies90Days": 1976
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "250826019057",
-      "title": "Forward Deployed AI Engineer",
-      "company": "Moolchand",
-      "location": "New Delhi",
+      "jobId": "021226048443",
+      "title": "Aws Data Engineer",
+      "company": "HCLTech",
+      "location": "Hyderabad",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 11:09:33"
+      "modifiedDate": "2026-12-04 20:27:01"
     },
     {
-      "jobId": "041226912222",
-      "title": "Immediate Joiners_ Android Platform Developer",
-      "company": "BharatHire.Com Private Limited",
+      "jobId": "021226050292",
+      "title": "Snowflake Developer",
+      "company": "HCLTech",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-04 20:26:22"
+    },
+    {
+      "jobId": "021226054114",
+      "title": "Site Reliability Engineer",
+      "company": "HCLTech",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-04 20:26:14"
+    },
+    {
+      "jobId": "021226048058",
+      "title": "Aws Data Engineer",
+      "company": "HCLTech",
+      "location": "Hyderabad, Bengaluru, Nagpur",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-04 20:26:08"
+    },
+    {
+      "jobId": "111126034885",
+      "title": "Private Equity Operations Strategist",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-11 23:57:31"
+    },
+    {
+      "jobId": "191126035869",
+      "title": "Back End Engineer",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-20 00:46:00"
+    },
+    {
+      "jobId": "070926001315",
+      "title": "Software Developer (Full-Stack / AI-Augmented)",
+      "company": "Hiringant",
       "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 11:07:01"
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-09-07 14:03:39"
     },
     {
-      "jobId": "190626024061",
-      "title": "Web Developer - Mumbai - Immediate joiners only",
-      "company": "Trigent Software",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 10:23:41"
-    },
-    {
-      "jobId": "041226910374",
-      "title": "PHP Developer",
-      "company": "Shree HR Consultancy Services",
-      "location": "Ranchi",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 10:23:30"
+      "jobId": "061026024300",
+      "title": "Fullstack Developer",
+      "company": "Modern Signal Services",
+      "location": "Hyderabad",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-06 17:05:47"
     },
     {
       "jobId": "041226010479",
       "title": "Junior Developer",
       "company": "Creative Hands HR",
       "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 10:22:46"
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-04 11:15:07"
     },
     {
-      "jobId": "041226010487",
-      "title": "Software-Java Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 10:22:40"
-    },
-    {
-      "jobId": "031226042756",
-      "title": "AI FULL STACK",
-      "company": "Careernet",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 18:28:06"
-    },
-    {
-      "jobId": "031226037678",
+      "jobId": "041226012427",
       "title": "AI Infrastructure Engineer",
       "company": "Kornferry",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 18:27:10"
-    },
-    {
-      "jobId": "031226037750",
-      "title": "Junior Ignition Developer",
-      "company": "Onzestt Services",
-      "location": "Bengaluru, Pune, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 18:27:03"
-    },
-    {
-      "jobId": "031226032390",
-      "title": "Java Developer",
-      "company": "Snap on Business Solutions (SBS)",
-      "location": "Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-03 17:00:37"
+      "modifiedDate": "2026-12-04 11:10:10"
     }
   ]
 }

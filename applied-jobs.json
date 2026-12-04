@@ -14519,7 +14519,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-junior-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-041226010479",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -14658,6 +14658,79 @@
     "company": "Korn Ferry",
     "url": "https://www.naukri.com/job-listings-ai-infrastructure-engineer-kornferry-bengaluru-2-to-6-years-041226012427",
     "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "021226048058",
+    "date": "2026-12-04",
+    "time": "8:26:10 pm",
+    "title": "Aws Data Engineer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-aws-data-engineer-hcltech-nagpur-hyderabad-bengaluru-3-to-7-years-021226048058",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Nagpur"
+  },
+  {
+    "id": "021226054114",
+    "date": "2026-12-04",
+    "time": "8:26:17 pm",
+    "title": "Site Reliability Engineer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-site-reliability-engineer-hcltech-hyderabad-chennai-bengaluru-3-to-8-years-021226054114",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "021226050292",
+    "date": "2026-12-04",
+    "time": "8:26:25 pm",
+    "title": "Snowflake Developer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-snowflake-developer-hcltech-hyderabad-chennai-bengaluru-3-to-7-years-021226050292",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "041226030789",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226030355",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "041226030255",
+    "date": "2026-12-04",
+    "time": "8:26:48 pm",
+    "title": "Eng/Sr, Engineer, Application Development (JAVA | Telecom OSS)",
+    "company": "Colt Technology Services",
+    "url": "https://www.naukri.com/job-listings-eng-sr-engineer-application-development-java-telecom-oss-colt-technology-services-gurugram-bengaluru-2-to-7-years-041226030255",
+    "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "041226032446",
+    "date": "2026-12-04",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048443",
+    "date": "2026-12-04",
+    "time": "8:27:04 pm",
+    "title": "Aws Data Engineer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-aws-data-engineer-hcltech-hyderabad-3-to-7-years-021226048443",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
   }
 ]
