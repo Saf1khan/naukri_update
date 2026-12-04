@@ -14732,5 +14732,60 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad"
+  },
+  {
+    "id": "041226931565",
+    "date": "2026-12-04",
+    "time": "9:57:45 pm",
+    "title": "IT Full Stack Developer",
+    "company": "Orient Exchange And Financial Services",
+    "url": "https://www.naukri.com/job-listings-it-full-stack-developer-orient-exchange-financial-services-p-ltd-bengaluru-1-to-3-years-041226931565",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226931556",
+    "date": "2026-12-04",
+    "time": "9:57:52 pm",
+    "title": "AI / Generative AI Engineer - Python, LLMs, RAG, AI Agents",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-ai-generative-ai-engineer-python-llms-rag-ai-agents-synechron-technologies-pvt-ltd-bengaluru-2-to-5-years-041226931556",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226931555",
+    "date": "2026-12-04",
+    "time": "9:57:59 pm",
+    "title": "Platform Engineer - AWS Cloud Foundations, Terraform, Python",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-platform-engineer-aws-cloud-foundations-terraform-python-synechron-technologies-pvt-ltd-bengaluru-3-to-8-years-041226931555",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226931268",
+    "date": "2026-12-04",
+    "time": "9:58:08 pm",
+    "title": "Power Curve Developer",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-power-curve-developer-synechron-technologies-pvt-ltd-bengaluru-1-to-6-years-041226931268",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226931257",
+    "date": "2026-12-04",
+    "time": "9:58:15 pm",
+    "title": "Java GenAI Developer - Spring Boot, Microservices, RAG & LLMs",
+    "company": "Synechron",
+    "url": "https://www.naukri.com/job-listings-java-genai-developer-spring-boot-microservices-rag-llms-synechron-technologies-pvt-ltd-bengaluru-2-to-7-years-041226931257",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
