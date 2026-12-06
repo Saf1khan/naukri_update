@@ -1543,7 +1543,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-5-years-n-cd-20010126-jid-021226500007",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 4 days ago"
   },
   {
     "id": "021226500009",
@@ -1554,7 +1554,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/ai-prompt-engineer-jobs-in-dubai-uae-in-hindco-recruitment-consultants-0-to-3-years-n-cd-20010126-jid-021226500009",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 4 days ago"
   },
   {
     "id": "291126000029",
@@ -1859,7 +1859,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/android-developer-jobs-in-dubai-uae-in-servion-0-to-5-years-n-cd-20010126-jid-041226500061",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "011126000033",
@@ -1894,7 +1894,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/software-developer-jobs-in-manama-bahrain-in-faisal-trade-impex-corp-0-to-5-years-n-cd-20010126-jid-261126500614",
     "status": "applied",
-    "recruiterStatus": "System Matched 3 days ago"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "031226500397",
@@ -1905,7 +1905,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/fullstack-developer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-031226500397",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "221126000041",
@@ -1916,7 +1916,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/business-developer-jobs-in-doha-qatar-in-mdares-ai-1-to-3-years-n-cd-383150-jid-221126000041",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "171126500056",
@@ -1927,7 +1927,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/crowdstrike-falcon-next-gen-siem-engineer-jobs-in-doha-qatar-in-wipro-2-to-8-years-n-cd-20010126-jid-171126500056",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "291126000029",
@@ -2192,5 +2192,38 @@
     "date": "2026-12-06",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "021126501865",
+    "date": "2026-12-06",
+    "time": "9:29:04 pm",
+    "title": "CRM Administrator",
+    "company": "Slicit",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/crm-administrator-jobs-in-dubai-uae-in-slicit-0-to-5-years-n-cd-40006066-jid-021126501865",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "031226500205",
+    "date": "2026-12-06",
+    "time": "9:29:26 pm",
+    "title": "Oracle Database Administrator",
+    "company": "Kishvi Consulting Services",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/oracle-database-administrator-jobs-in-dubai-uae-in-kishvi-consulting-services-0-to-5-years-n-cd-20010126-jid-031226500205",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "021226500685",
+    "date": "2026-12-06",
+    "time": "9:29:34 pm",
+    "title": "Database Administrator",
+    "company": "Coforge",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/database-administrator-jobs-in-dubai-uae-in-coforge-0-to-5-years-n-cd-20010126-jid-021226500685",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
