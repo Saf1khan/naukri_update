@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-06 10:42:57 pm IST",
+  "lastSyncedAt": "2026-12-07 2:36:46 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "AI Automation Manager",
+      "company": "B2Broker",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "AI Engineer (LLM & Data Applications)",
+      "company": "Dicetek LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Data Analyst - No Experience Required",
+      "company": "Peroptyx",
+      "location": "Jeddah , Riyadh , Shaybah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Trainee AI Engineer",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "Database Administrator",
       "company": "Coforge",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "Oracle Database Administrator",
-      "company": "Kishvi Consulting Services",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "CRM Administrator",
-      "company": "Slicit",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "CrowdStrike Falcon Next-Gen SIEM Engineer",
-      "company": "Wipro",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Business Developer",
-      "company": "Mdares Ai",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Fullstack Developer",
-      "company": "Valuelabs",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Software Developer",
-      "company": "Faisal Trade Impex Corp.",
-      "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched 1 day ago"
-    },
-    {
-      "title": "Android Developer",
-      "company": "Servion",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "AI Prompt Engineer",
-      "company": "Hindco Recruitment Consultants",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 4 days ago"
-    },
-    {
-      "title": "Data Scientist",
-      "company": "Hindco Recruitment Consultants",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 4 days ago"
+      "recruiterStatus": "Application Submitted 7 minutes ago"
     }
   ]
 }
