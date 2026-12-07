@@ -1,20 +1,84 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-07 7:18:01 pm IST",
+  "lastSyncedAt": "2026-12-07 9:56:18 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 296,
-    "totalApplies90Days": 1872
+    "recruiterActionsOnApplies": 299,
+    "totalApplies90Days": 1878
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "071226032968",
+      "title": "Junior Developer",
+      "company": "SBU & CO",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:56:09"
+    },
+    {
+      "jobId": "071226032989",
+      "title": "Proposal Engineer",
+      "company": "Talent Corner Hr Services",
+      "location": "Ahmedabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:56:02"
+    },
+    {
+      "jobId": "151026016607",
+      "title": "AI Data Scientist",
+      "company": "Xpertdox",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:55:48"
+    },
+    {
+      "jobId": "071226033976",
+      "title": "AIML Developer",
+      "company": "Mckinsol Consulting",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:55:38"
+    },
+    {
+      "jobId": "071226032982",
+      "title": "Software Engineer",
+      "company": "Aionex Outsourcing",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:55:15"
+    },
+    {
+      "jobId": "071226033148",
+      "title": "SDE 1 at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 21:54:37"
+    },
     {
       "jobId": "071226031892",
       "title": "Infrastructure Engineer, Cloud Platforms",
       "company": "Net Connect",
       "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-07 19:17:53"
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-07 19:30:29"
+    },
+    {
+      "jobId": "071226031934",
+      "title": "Performance Test Engineer",
+      "company": "Net Connect",
+      "location": "Hyderabad, Chennai, Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-07 19:30:18"
+    },
+    {
+      "jobId": "071226031962",
+      "title": "Quality Engineer - Performance",
+      "company": "Net Connect",
+      "location": "Hyderabad, Chennai, Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-07 19:30:16"
     },
     {
       "jobId": "071226028792",
@@ -23,70 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-07 19:17:17"
-    },
-    {
-      "jobId": "071226031934",
-      "title": "Performance Test Engineer",
-      "company": "Net Connect",
-      "location": "Hyderabad, Chennai, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-07 19:16:57"
-    },
-    {
-      "jobId": "071226031962",
-      "title": "Quality Engineer - Performance",
-      "company": "Net Connect",
-      "location": "Hyderabad, Chennai, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-07 19:16:50"
-    },
-    {
-      "jobId": "071226032149",
-      "title": "SAP HANA XSA Developer",
-      "company": "PwC India",
-      "location": "Hyderabad, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-07 19:16:43"
-    },
-    {
-      "jobId": "041226931565",
-      "title": "IT Full Stack Developer",
-      "company": "Orient Exchange & Financial Services (P) Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-04 21:57:41"
-    },
-    {
-      "jobId": "281026007354",
-      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
-      "company": "Gratitude India",
-      "location": "Bengaluru, Thane, Mumbai (All Areas)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-13 20:11:28"
-    },
-    {
-      "jobId": "021226026986",
-      "title": "Oracle Database Administrator",
-      "company": "Kishvi Consulting Services",
-      "location": "Dubai",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-06 21:30:38"
-    },
-    {
-      "jobId": "011226010997",
-      "title": "Database Administrator",
-      "company": "Coforge",
-      "location": "Dubai, United Arab Emirates",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-06 21:30:37"
-    },
-    {
-      "jobId": "161126017276",
-      "title": "Seo Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-16 16:42:15"
     }
   ]
 }

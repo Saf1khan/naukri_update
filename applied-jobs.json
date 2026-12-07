@@ -15066,7 +15066,7 @@
     "company": "Net Connect",
     "url": "https://www.naukri.com/job-listings-quality-engineer-performance-net-connect-hyderabad-chennai-bengaluru-1-to-2-years-071226031962",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Chennai, Bengaluru"
   },
   {
@@ -15077,7 +15077,7 @@
     "company": "Net Connect",
     "url": "https://www.naukri.com/job-listings-performance-test-engineer-net-connect-hyderabad-chennai-bengaluru-3-to-6-years-071226031934",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Chennai, Bengaluru"
   },
   {
@@ -15123,7 +15123,74 @@
     "company": "Net Connect",
     "url": "https://www.naukri.com/job-listings-infrastructure-engineer-cloud-platforms-net-connect-gurugram-0-to-0-years-071226031892",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Gurugram"
+  },
+  {
+    "id": "071226033148",
+    "date": "2026-12-07",
+    "time": "9:54:40 pm",
+    "title": "SDE 1 at A FinTech Company",
+    "company": "Talentzo Delhi",
+    "url": "https://www.naukri.com/job-listings-sde-1-at-a-fintech-company-talentzo-delhi-bengaluru-0-to-3-years-071226033148",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "071226032982",
+    "date": "2026-12-07",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226033976",
+    "date": "2026-12-07",
+    "time": "9:55:40 pm",
+    "title": "AIML Developer",
+    "company": "Mckinsol Consulting",
+    "url": "https://www.naukri.com/job-listings-aiml-developer-mckinsol-consulting-mumbai-all-areas-3-to-6-years-071226033976",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "071226033775",
+    "date": "2026-12-07",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151026016607",
+    "date": "2026-12-07",
+    "time": "9:55:51 pm",
+    "title": "AI Data Scientist",
+    "company": "Xpertdox",
+    "url": "https://www.naukri.com/job-listings-ai-data-scientist-xpertdox-noida-1-to-6-years-151026016607",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Noida"
+  },
+  {
+    "id": "071226032989",
+    "date": "2026-12-07",
+    "time": "9:56:05 pm",
+    "title": "Proposal Engineer",
+    "company": "Talent Corner HR Services",
+    "url": "https://www.naukri.com/job-listings-proposal-engineer-talent-corner-hr-services-ahmedabad-2-to-4-years-071226032989",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": "071226032968",
+    "date": "2026-12-07",
+    "time": "9:56:12 pm",
+    "title": "Junior Developer",
+    "company": "SBU & CO",
+    "url": "https://www.naukri.com/job-listings-junior-developer-sbu-co-mumbai-0-to-2-years-071226032968",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]
