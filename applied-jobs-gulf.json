@@ -2202,7 +2202,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/crm-administrator-jobs-in-dubai-uae-in-slicit-0-to-5-years-n-cd-40006066-jid-021126501865",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "031226500205",
@@ -2213,7 +2213,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/oracle-database-administrator-jobs-in-dubai-uae-in-kishvi-consulting-services-0-to-5-years-n-cd-20010126-jid-031226500205",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "021226500685",
@@ -2224,7 +2224,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/database-administrator-jobs-in-dubai-uae-in-coforge-0-to-5-years-n-cd-20010126-jid-021226500685",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 7 minutes ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "311026000063",
@@ -2429,5 +2429,38 @@
     "date": "2026-12-07",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "071226500572",
+    "date": "2026-12-07",
+    "time": "10:19:12 pm",
+    "title": "Software Engineer- Developer",
+    "company": "Madugai Info Tech",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/software-engineer-developer-jobs-in-dubai-uae-in-madugai-info-tech-0-to-5-years-n-cd-20010126-jid-071226500572",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
+  },
+  {
+    "id": "071226500280",
+    "date": "2026-12-07",
+    "time": "10:19:50 pm",
+    "title": "iOS Developer",
+    "company": "Servion",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/ios-developer-jobs-in-dubai-uae-in-servion-1-to-6-years-n-cd-20010126-jid-071226500280",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "071226000348",
+    "date": "2026-12-07",
+    "time": "10:23:50 pm",
+    "title": "IT Operations Engineer",
+    "company": "ARITA Solutions W.L.L",
+    "location": "Doha - Qatar",
+    "url": "https://www.naukrigulf.com/it-operations-engineer-jobs-in-doha-qatar-in-arita-solutions-w-l-l-2-to-6-years-n-cd-91275-jid-071226000348",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
