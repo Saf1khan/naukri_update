@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-05 1:12:41 am IST",
+  "lastSyncedAt": "2026-12-07 7:18:01 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 309,
-    "totalApplies90Days": 1968
+    "recruiterActionsOnApplies": 296,
+    "totalApplies90Days": 1872
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "041226032839",
-      "title": "Contract Software Developer",
-      "company": "Pan Gulf Technologies",
-      "location": "Pune",
+      "jobId": "071226031892",
+      "title": "Infrastructure Engineer, Cloud Platforms",
+      "company": "Net Connect",
+      "location": "Gurugram",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-05 01:11:45"
+      "modifiedDate": "2026-12-07 19:17:53"
     },
     {
-      "jobId": "041226931343",
-      "title": "ABAP Developer with AI",
-      "company": "SAP India Pvt.Ltd",
+      "jobId": "071226028792",
+      "title": "Data Engineer",
+      "company": "Net Connect",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-05 01:04:14"
+      "modifiedDate": "2026-12-07 19:17:17"
     },
     {
-      "jobId": "041226032670",
-      "title": "Mobile Application Developer",
-      "company": "Nilam Kumari",
-      "location": "Pune",
+      "jobId": "071226031934",
+      "title": "Performance Test Engineer",
+      "company": "Net Connect",
+      "location": "Hyderabad, Chennai, Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 23:27:34"
+      "modifiedDate": "2026-12-07 19:16:57"
     },
     {
-      "jobId": "041226931292",
-      "title": "Job Description: Genesys iWD Developer",
-      "company": "Synechron Technologies Pvt Ltd",
+      "jobId": "071226031962",
+      "title": "Quality Engineer - Performance",
+      "company": "Net Connect",
+      "location": "Hyderabad, Chennai, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 19:16:50"
+    },
+    {
+      "jobId": "071226032149",
+      "title": "SAP HANA XSA Developer",
+      "company": "PwC India",
+      "location": "Hyderabad, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-07 19:16:43"
+    },
+    {
+      "jobId": "041226931565",
+      "title": "IT Full Stack Developer",
+      "company": "Orient Exchange & Financial Services (P) Ltd",
       "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 23:27:12"
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-04 21:57:41"
     },
     {
-      "jobId": "041226032298",
-      "title": "IBM BAW Developer",
-      "company": "Mavinq's Tech Systems",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 23:25:46"
+      "jobId": "281026007354",
+      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
+      "company": "Gratitude India",
+      "location": "Bengaluru, Thane, Mumbai (All Areas)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-13 20:11:28"
     },
     {
-      "jobId": "041226931249",
-      "title": "Data Engineer - Python, PySpark, SQL & ETL",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Chennai, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 23:25:29"
-    },
-    {
-      "jobId": "041226931251",
-      "title": "React Full Stack Engineer - .NET, AWS, CI/CD & Docker",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Pune, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 23:25:23"
-    },
-    {
-      "jobId": "161126003132",
-      "title": "CrowdStrike Falcon Next-Gen SIEM Engineer",
-      "company": "Wipro",
-      "location": "Qatar",
+      "jobId": "021226026986",
+      "title": "Oracle Database Administrator",
+      "company": "Kishvi Consulting Services",
+      "location": "Dubai",
       "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-04 22:30:41"
+      "modifiedDate": "2026-12-06 21:30:38"
     },
     {
-      "jobId": "041226931257",
-      "title": "Java GenAI Developer - Spring Boot, Microservices, RAG & LLMs",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 21:58:12"
+      "jobId": "011226010997",
+      "title": "Database Administrator",
+      "company": "Coforge",
+      "location": "Dubai, United Arab Emirates",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-06 21:30:37"
     },
     {
-      "jobId": "041226931268",
-      "title": "Power Curve Developer",
-      "company": "Synechron Technologies Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-04 21:58:06"
+      "jobId": "161126017276",
+      "title": "Seo Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-16 16:42:15"
     }
   ]
 }

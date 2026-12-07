@@ -14741,7 +14741,7 @@
     "company": "Orient Exchange And Financial Services",
     "url": "https://www.naukri.com/job-listings-it-full-stack-developer-orient-exchange-financial-services-p-ltd-bengaluru-1-to-3-years-041226931565",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -15046,5 +15046,84 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune"
+  },
+  {
+    "id": "071226032149",
+    "date": "2026-12-07",
+    "time": "7:16:46 pm",
+    "title": "SAP HANA XSA Developer",
+    "company": "PwC India",
+    "url": "https://www.naukri.com/job-listings-sap-hana-xsa-developer-pwc-india-hyderabad-bengaluru-2-to-5-years-071226032149",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru"
+  },
+  {
+    "id": "071226031962",
+    "date": "2026-12-07",
+    "time": "7:16:53 pm",
+    "title": "Quality Engineer - Performance",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-quality-engineer-performance-net-connect-hyderabad-chennai-bengaluru-1-to-2-years-071226031962",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Chennai, Bengaluru"
+  },
+  {
+    "id": "071226031934",
+    "date": "2026-12-07",
+    "time": "7:17:00 pm",
+    "title": "Performance Test Engineer",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-performance-test-engineer-net-connect-hyderabad-chennai-bengaluru-3-to-6-years-071226031934",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Chennai, Bengaluru"
+  },
+  {
+    "id": "071226029933",
+    "date": "2026-12-07",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "071226028792",
+    "date": "2026-12-07",
+    "time": "7:17:20 pm",
+    "title": "Data Engineer",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-data-engineer-net-connect-bengaluru-3-to-6-years-071226028792",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "240926036267",
+    "date": "2026-12-07",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "071226030695",
+    "date": "2026-12-07",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226032182",
+    "date": "2026-12-07",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "071226031892",
+    "date": "2026-12-07",
+    "time": "7:17:55 pm",
+    "title": "Infrastructure Engineer, Cloud Platforms",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-infrastructure-engineer-cloud-platforms-net-connect-gurugram-0-to-0-years-071226031892",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
   }
 ]
