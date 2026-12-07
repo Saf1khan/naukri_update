@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-07 10:23:59 pm IST",
+  "lastSyncedAt": "2026-12-08 3:29:12 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,62 +9,32 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Dot Net Developer",
+      "company": "Multiverse Solutions",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "IT Operations Engineer",
       "company": "ARITA Solutions W.L.L",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 5 minutes ago"
     },
     {
       "title": "iOS Developer",
       "company": "Servion",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 9 minutes ago"
     },
     {
       "title": "Software Engineer- Developer",
       "company": "Madugai Info Tech",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched 9 minutes ago"
     },
     {
       "title": "AI Automation Manager",
       "company": "B2Broker",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "AI Engineer (LLM & Data Applications)",
-      "company": "Dicetek LLC",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Data Analyst - No Experience Required",
-      "company": "Peroptyx",
-      "location": "Jeddah , Riyadh , Shaybah - Saudi Arabia",
-      "recruiterStatus": "Marked Not Suitable Today"
-    },
-    {
-      "title": "Trainee AI Engineer",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Database Administrator",
-      "company": "Coforge",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Oracle Database Administrator",
-      "company": "Kishvi Consulting Services",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "CRM Administrator",
-      "company": "Slicit",
       "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted Today"
     }
