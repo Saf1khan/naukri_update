@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-07 9:56:18 pm IST",
+  "lastSyncedAt": "2026-12-08 1:25:02 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 299,
-    "totalApplies90Days": 1878
+    "totalApplies90Days": 1880
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "051226009485",
+      "title": "React JS Developer (Immediate Joiner)",
+      "company": "KDK Software",
+      "location": "Jaipur",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 01:19:37"
+    },
+    {
+      "jobId": "071226034922",
+      "title": ".NET Developer",
+      "company": "Maxnet Technologies",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 01:16:05"
+    },
     {
       "jobId": "071226032968",
       "title": "Junior Developer",
@@ -71,22 +87,6 @@
       "location": "Hyderabad, Chennai, Bengaluru",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-07 19:30:18"
-    },
-    {
-      "jobId": "071226031962",
-      "title": "Quality Engineer - Performance",
-      "company": "Net Connect",
-      "location": "Hyderabad, Chennai, Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-07 19:30:16"
-    },
-    {
-      "jobId": "071226028792",
-      "title": "Data Engineer",
-      "company": "Net Connect",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-07 19:17:17"
     }
   ]
 }

@@ -15192,5 +15192,185 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "071226034607",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226034022",
+    "date": "2026-12-08",
+    "time": "1:13:40 am",
+    "title": "Embedded Developer",
+    "company": "Infovision Labs",
+    "url": "https://www.naukri.com/job-listings-embedded-developer-infovision-labs-bengaluru-3-to-8-years-071226034022",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "071226034933",
+    "date": "2026-12-08",
+    "time": "1:13:55 am",
+    "title": "Site Reliability Engineer",
+    "company": "Valuelabs",
+    "url": "https://www.naukri.com/job-listings-site-reliability-engineer-valuelabs-hyderabad-3-to-6-years-071226034933",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "081226000422",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226034926",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226033775",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226000487",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226034922",
+    "date": "2026-12-08",
+    "time": "1:16:08 am",
+    "title": ".NET Developer",
+    "company": "Maxnet Technologies",
+    "url": "https://www.naukri.com/job-listings-net-developer-maxnet-technologies-pune-3-to-6-years-071226034922",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091026036419",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226505770",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "071226506171",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "071226502846",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "051226009485",
+    "date": "2026-12-08",
+    "time": "1:19:40 am",
+    "title": "React JS Developer (Immediate Joiner)",
+    "company": "KDK Software",
+    "url": "https://www.naukri.com/job-listings-react-js-developer-immediate-joiner-kdk-software-jaipur-2-to-7-years-051226009485",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Jaipur"
+  },
+  {
+    "id": "071226503742",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "150726503291",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "280426502482",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "210426501233",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "010724500879",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226000688",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161026019268",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071226033435",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
