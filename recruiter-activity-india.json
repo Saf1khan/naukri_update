@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-08 8:11:42 pm IST",
+  "lastSyncedAt": "2026-12-08 9:36:05 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 300,
-    "totalApplies90Days": 1885
+    "totalApplies90Days": 1889
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "081226002534",
+      "title": "Fullstack Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 21:35:56"
+    },
+    {
+      "jobId": "081226003673",
+      "title": "Node Js Developer",
+      "company": "Seacross Recruitment Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 21:35:01"
+    },
+    {
+      "jobId": "081226057293",
+      "title": "Software Engineer 2 at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 21:31:36"
+    },
+    {
+      "jobId": "081226057131",
+      "title": "AI FULL STACK Developer",
+      "company": "Aspire & Succeed HR",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-08 21:31:04"
+    },
     {
       "jobId": "081226055805",
       "title": "Java Developer",
@@ -55,38 +87,6 @@
       "location": "India",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-11-24 13:11:39"
-    },
-    {
-      "jobId": "201126027294",
-      "title": "Junior SEO Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-20 19:09:30"
-    },
-    {
-      "jobId": "201126027229",
-      "title": "Digital Marketing & SEO Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-20 19:09:36"
-    },
-    {
-      "jobId": "051226009485",
-      "title": "React JS Developer (Immediate Joiner)",
-      "company": "KDK Software",
-      "location": "Jaipur",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 01:19:37"
-    },
-    {
-      "jobId": "071226034922",
-      "title": ".NET Developer",
-      "company": "Maxnet Technologies",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 01:16:05"
     }
   ]
 }

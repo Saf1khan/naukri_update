@@ -15462,5 +15462,95 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "081226057516",
+    "date": "2026-12-08",
+    "time": "9:30:27 pm",
+    "title": "Devops Engineer",
+    "company": "Quest Global",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-quest-global-bengaluru-3-to-8-years-081226057516",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "081226057194",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057190",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057171",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057131",
+    "date": "2026-12-08",
+    "time": "9:31:06 pm",
+    "title": "AI FULL STACK Developer",
+    "company": "Aspire & Succeed HR",
+    "url": "https://www.naukri.com/job-listings-ai-full-stack-developer-aspire-succeed-hr-pune-3-to-8-years-081226057131",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "081226056972",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226057293",
+    "date": "2026-12-08",
+    "time": "9:31:38 pm",
+    "title": "Software Engineer 2 at A FinTech Company",
+    "company": "Talentzo Delhi",
+    "url": "https://www.naukri.com/job-listings-software-engineer-2-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-081226057293",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "081226003673",
+    "date": "2026-12-08",
+    "time": "9:35:04 pm",
+    "title": "Node Js Developer",
+    "company": "SeaCross Recruitment Services",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-seacross-recruitment-services-bengaluru-3-to-8-years-081226003673",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "290224501904",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "081226504075",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "081226002534",
+    "date": "2026-12-08",
+    "time": "9:35:59 pm",
+    "title": "Fullstack Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-081226002534",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
   }
 ]
