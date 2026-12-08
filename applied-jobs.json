@@ -15751,5 +15751,27 @@
     "date": "2026-12-09",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226000412",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226000272",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226000061",
+    "date": "2026-12-09",
+    "time": "2:53:38 am",
+    "title": "IAM Engineer (Fresher)",
+    "company": "Offshore It Mitra",
+    "url": "https://www.naukri.com/job-listings-iam-engineer-fresher-offshore-it-mitra-pune-0-to-1-years-091226000061",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]

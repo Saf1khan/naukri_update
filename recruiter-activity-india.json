@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-09 1:28:17 am IST",
+  "lastSyncedAt": "2026-12-09 2:59:53 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 302,
-    "totalApplies90Days": 1902
+    "totalApplies90Days": 1905
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "091226000272",
+      "title": "Software Engineer/Support Engineer",
+      "company": "Infinite",
+      "location": "Hyderabad, Bengaluru, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 02:52:28"
+    },
+    {
+      "jobId": "091226000412",
+      "title": "Full Stack Developer (.NET Core / Angular / API Integration/Claude)",
+      "company": "Stellarserve Business Solution",
+      "location": "Greater Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 02:50:19"
+    },
+    {
+      "jobId": "071226001300",
+      "title": "Full Stack Developer",
+      "company": "Tenacious Hr Solution",
+      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 02:46:34"
+    },
     {
       "jobId": "091226000062",
       "title": "Software Developer",
@@ -63,30 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-09 00:35:03"
-    },
-    {
-      "jobId": "071226002092",
-      "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:35:00"
-    },
-    {
-      "jobId": "081226503806",
-      "title": "Associate Software Engineer",
-      "company": "SS&C Technologies",
-      "location": "",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-09 00:32:26"
-    },
-    {
-      "jobId": "041226500004",
-      "title": "React Native Developer Intern",
-      "company": "Thalenor",
-      "location": "",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-09 00:31:27"
     }
   ]
 }
