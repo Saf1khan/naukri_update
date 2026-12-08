@@ -2439,7 +2439,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/software-engineer-developer-jobs-in-dubai-uae-in-madugai-info-tech-0-to-5-years-n-cd-20010126-jid-071226500572",
     "status": "applied",
-    "recruiterStatus": "System Matched 9 minutes ago"
+    "recruiterStatus": "System Matched 2 hours ago"
   },
   {
     "id": "071226500280",
@@ -2450,7 +2450,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/ios-developer-jobs-in-dubai-uae-in-servion-1-to-6-years-n-cd-20010126-jid-071226500280",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 9 minutes ago"
+    "recruiterStatus": "Application Submitted 2 hours ago"
   },
   {
     "id": "071226000348",
@@ -2461,7 +2461,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/it-operations-engineer-jobs-in-doha-qatar-in-arita-solutions-w-l-l-2-to-6-years-n-cd-91275-jid-071226000348",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 5 minutes ago"
+    "recruiterStatus": "Application Submitted 2 hours ago"
   },
   {
     "id": "291126000029",
@@ -2635,5 +2635,11 @@
     "url": "https://www.naukrigulf.com/dot-net-developer-jobs-in-manama-bahrain-in-multiverse-solutions-0-to-5-years-n-cd-20010126-jid-051126500370",
     "status": "applied",
     "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "301026000097",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "unconfirmed"
   }
 ]
