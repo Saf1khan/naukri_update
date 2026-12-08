@@ -2634,12 +2634,40 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/dot-net-developer-jobs-in-manama-bahrain-in-multiverse-solutions-0-to-5-years-n-cd-20010126-jid-051126500370",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "301026000097",
     "date": "2026-12-08",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "081226000260",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "081226500902",
+    "date": "2026-12-08",
+    "time": "10:00:41 pm",
+    "title": "IT Engineer",
+    "company": "Al Haktur IT Solutions",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/it-engineer-jobs-in-dubai-uae-in-al-haktur-it-solutions-0-to-5-years-n-cd-40001753-jid-081226500902",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
+  },
+  {
+    "id": "081226000004",
+    "date": "2026-12-08",
+    "time": "10:00:47 pm",
+    "title": "ICT Support Engineer (Academics/School)",
+    "company": "Techsource Solutions LLC",
+    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/ict-support-engineer-jobs-in-abu-dhabi-uae-in-techsource-solutions-llc-2-to-7-years-n-cd-118117-jid-081226000004",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
