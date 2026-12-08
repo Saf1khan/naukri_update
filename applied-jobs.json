@@ -15372,5 +15372,95 @@
     "date": "2026-12-08",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226056564",
+    "date": "2026-12-08",
+    "time": "8:08:31 pm",
+    "title": "Java Developer",
+    "company": "Sunbrilo Technology",
+    "url": "https://www.naukri.com/job-listings-java-developer-sunbrilo-technology-bengaluru-0-to-1-years-081226056564",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "081226056177",
+    "date": "2026-12-08",
+    "time": "8:08:37 pm",
+    "title": "React JS Developer",
+    "company": "Excelvana",
+    "url": "https://www.naukri.com/job-listings-react-js-developer-excelvana-bengaluru-3-to-5-years-081226056177",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "081226055984",
+    "date": "2026-12-08",
+    "time": "8:08:45 pm",
+    "title": "Applied AI Engineer",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/job-listings-applied-ai-engineer-talentstream-bengaluru-1-to-5-years-081226055984",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "081226055374",
+    "date": "2026-12-08",
+    "time": "8:08:53 pm",
+    "title": "Open Source Application Developer",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-open-source-application-developer-net-connect-bengaluru-3-to-5-years-081226055374",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "081226054192",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226055810",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226056794",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226056769",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226056192",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "051226014512",
+    "date": "2026-12-08",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226055805",
+    "date": "2026-12-08",
+    "time": "8:11:36 pm",
+    "title": "Java Developer",
+    "company": "Clover Infotech",
+    "url": "https://www.naukri.com/job-listings-java-developer-clover-infotech-mumbai-all-areas-2-to-4-years-081226055805",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
   }
 ]
