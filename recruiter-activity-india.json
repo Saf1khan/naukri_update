@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-09 12:17:56 am IST",
+  "lastSyncedAt": "2026-12-09 1:28:17 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 302,
-    "totalApplies90Days": 1892
+    "totalApplies90Days": 1902
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "081226057625",
-      "title": "developer",
-      "company": "temp",
-      "location": "Ahmedabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:08:34"
-    },
-    {
-      "jobId": "081226057874",
-      "title": "Software Developer Java with Python knowledge",
-      "company": "Ignitefortune Tech",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:07:41"
-    },
-    {
-      "jobId": "081226057948",
-      "title": "Matlab and dSpace Developer",
-      "company": "Neemus Software",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:07:32"
-    },
-    {
-      "jobId": "231126025425",
-      "title": "Senior Full stack AI Engineer",
-      "company": "Zeeplework Technologies",
+      "jobId": "091226000062",
+      "title": "Software Developer",
+      "company": "Vitsense",
       "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-23 23:53:15"
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 01:18:39"
     },
     {
-      "jobId": "011226034199",
-      "title": "Software Engineer",
-      "company": "Surender Singh",
-      "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-08 22:20:03"
+      "jobId": "081226057190",
+      "title": "Fullstack AI Engineer",
+      "company": "Smallday IT Services Pvt Ltd",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:37:22"
     },
     {
-      "jobId": "081226002534",
+      "jobId": "071226016779",
+      "title": "Software Engineer - Full stack",
+      "company": "Utthunga Technologies Pvt Ltd",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:36:43"
+    },
+    {
+      "jobId": "081226021176",
       "title": "Fullstack Developer",
+      "company": "Myraid",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:36:17"
+    },
+    {
+      "jobId": "081226005446",
+      "title": "Developer",
+      "company": "L&T Technology Services(Intelliswift )",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:35:32"
+    },
+    {
+      "jobId": "071226002636",
+      "title": "Data Analyst (Fresher)",
+      "company": "Jobaaj Com",
+      "location": "Bengaluru, Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:35:06"
+    },
+    {
+      "jobId": "071226021626",
+      "title": "Software Engineer",
+      "company": "Ibrowsejobs Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:35:03"
+    },
+    {
+      "jobId": "071226002092",
+      "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
       "company": "Creative Hands HR",
       "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 21:35:56"
+      "modifiedDate": "2026-12-09 00:35:00"
     },
     {
-      "jobId": "081226003673",
-      "title": "Node Js Developer",
-      "company": "Seacross Recruitment Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 21:35:01"
+      "jobId": "081226503806",
+      "title": "Associate Software Engineer",
+      "company": "SS&C Technologies",
+      "location": "",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-09 00:32:26"
     },
     {
-      "jobId": "081226057293",
-      "title": "Software Engineer 2 at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 21:31:36"
-    },
-    {
-      "jobId": "081226057131",
-      "title": "AI FULL STACK Developer",
-      "company": "Aspire & Succeed HR",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 21:31:04"
-    },
-    {
-      "jobId": "081226055805",
-      "title": "Java Developer",
-      "company": "Clover Infotech",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 20:11:33"
+      "jobId": "041226500004",
+      "title": "React Native Developer Intern",
+      "company": "Thalenor",
+      "location": "",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-09 00:31:27"
     }
   ]
 }
