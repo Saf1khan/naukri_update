@@ -15552,5 +15552,175 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "081226058605",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226058588",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057194",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057190",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226058827",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226055810",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226058626",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226058539",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226058456",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226058237",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226057948",
+    "date": "2026-12-09",
+    "time": "12:07:35 am",
+    "title": "Matlab and dSpace Developer",
+    "company": "Neemus Software",
+    "url": "https://www.naukri.com/job-listings-matlab-and-dspace-developer-neemus-software-chennai-1-to-3-years-081226057948",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "081226057874",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226057171",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "081226056972",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "081226057625",
+    "date": "2026-12-09",
+    "time": "12:08:36 am",
+    "title": "developer",
+    "company": "temp",
+    "url": "https://www.naukri.com/job-listings-developer-temp-ahmedabad-1-to-4-years-081226057625",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226000688",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161026019268",
+    "date": "2026-12-09",
+    "time": "12:13:08 am",
+    "title": "React, MEAN/MERN,Vue.js, Next & Node.js Developers - Freshers(Chennai)",
+    "company": "TVM Infotech Private Limited",
+    "url": "https://www.naukri.com/job-listings-react-mean-mern-vue-js-next-node-js-developers-freshers-chennai-tvm-infotech-chennai-0-to-1-years-161026019268",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "310824004181",
+    "date": "2026-12-09",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "040824001512",
+    "date": "2026-12-09",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "081226056769",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]

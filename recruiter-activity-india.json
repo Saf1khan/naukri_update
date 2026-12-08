@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-08 9:36:05 pm IST",
+  "lastSyncedAt": "2026-12-09 12:17:56 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 300,
-    "totalApplies90Days": 1889
+    "recruiterActionsOnApplies": 302,
+    "totalApplies90Days": 1892
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "081226057625",
+      "title": "developer",
+      "company": "temp",
+      "location": "Ahmedabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:08:34"
+    },
+    {
+      "jobId": "081226057874",
+      "title": "Software Developer Java with Python knowledge",
+      "company": "Ignitefortune Tech",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:07:41"
+    },
+    {
+      "jobId": "081226057948",
+      "title": "Matlab and dSpace Developer",
+      "company": "Neemus Software",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 00:07:32"
+    },
+    {
+      "jobId": "231126025425",
+      "title": "Senior Full stack AI Engineer",
+      "company": "Zeeplework Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-23 23:53:15"
+    },
+    {
+      "jobId": "011226034199",
+      "title": "Software Engineer",
+      "company": "Surender Singh",
+      "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-08 22:20:03"
+    },
     {
       "jobId": "081226002534",
       "title": "Fullstack Developer",
@@ -47,46 +87,6 @@
       "location": "Mumbai (All Areas)",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-08 20:11:33"
-    },
-    {
-      "jobId": "081226054192",
-      "title": "Automation Engineer",
-      "company": "Zensar",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 20:09:32"
-    },
-    {
-      "jobId": "081226055374",
-      "title": "Open Source Application Developer",
-      "company": "Net Connect",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 20:08:50"
-    },
-    {
-      "jobId": "081226055984",
-      "title": "Applied AI Engineer",
-      "company": "Talentstream",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 20:08:41"
-    },
-    {
-      "jobId": "081226056177",
-      "title": "React JS Developer",
-      "company": "Excelvana",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-08 20:08:34"
-    },
-    {
-      "jobId": "231126004781",
-      "title": "Software Engineer",
-      "company": "Naineet Tech",
-      "location": "India",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-24 13:11:39"
     }
   ]
 }
