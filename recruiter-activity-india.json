@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-10 12:05:26 am IST",
+  "lastSyncedAt": "2026-12-10 2:48:56 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1896
+    "totalApplies90Days": 1898
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "091226008666",
+      "title": "Junior Engineer Trainee",
+      "company": "Envision MEP Consultants LLP",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 02:40:21"
+    },
+    {
+      "jobId": "021226052651",
+      "title": "Atlassian Jira Support Engineer (Third party payroll)",
+      "company": "Maharashtra Information Technology Corporation",
+      "location": "Mumbai, Mumbai Suburban",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 02:39:42"
+    },
     {
       "jobId": "091226058768",
       "title": "AI Developer (US Healthcare / Revenue Cycle Management)",
@@ -71,22 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-09 22:33:17"
-    },
-    {
-      "jobId": "171126026982",
-      "title": "SEO Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-17 17:32:25"
-    },
-    {
-      "jobId": "171126027063",
-      "title": "Seo Associate",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-17 17:32:18"
     }
   ]
 }

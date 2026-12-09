@@ -16070,5 +16070,64 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "021226052651",
+    "date": "2026-12-10",
+    "time": "2:39:45 am",
+    "title": "Atlassian Jira Support Engineer (Third party payroll)",
+    "company": "Maharashtra Information Technology Corporation",
+    "url": "https://www.naukri.com/job-listings-atlassian-jira-support-engineer-third-party-payroll-maharashtra-information-technology-corporation-mumbai-mumbai-suburban-5-to-7-years-021226052651",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai, Mumbai Suburban"
+  },
+  {
+    "id": "091226008666",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251126033106",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
