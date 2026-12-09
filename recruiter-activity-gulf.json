@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-09 5:21:58 am IST",
+  "lastSyncedAt": "2026-12-10 5:05:11 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,34 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Data Engineer",
+      "company": "Midis Group",
+      "location": "Doha - Qatar",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Management Trainee - AI & Operations (Fresh Engineering Graduates)",
+      "company": "Zein Italia Marble LLC",
+      "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "ICT Support Engineer (Academics/School)",
       "company": "Techsource Solutions LLC",
       "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 hours ago"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "IT Engineer",
       "company": "Al Haktur IT Solutions",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched 2 hours ago"
+      "recruiterStatus": "System Matched 1 day ago"
     },
     {
       "title": "Business Development Executive – IT, Cybersecurity, Cloud & Agentic AI",
       "company": "SecuBlu Information technology LLC",
       "location": "Abu Dhabi , Dubai , Sharjah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Summary Viewed Today"
-    },
-    {
-      "title": "Fresher Graduate",
-      "company": "Confidential Company",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Dot Net Developer",
-      "company": "Multiverse Solutions",
-      "location": "Manama - Bahrain",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Summary Viewed 1 day ago"
     }
   ]
 }
