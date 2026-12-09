@@ -15950,5 +15950,125 @@
     "date": "2026-12-09",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226057820",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226054330",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226053781",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226052666",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226052242",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226057514",
+    "date": "2026-12-10",
+    "time": "12:01:39 am",
+    "title": "Bluetooth Developer",
+    "company": "G.t.d Technologies",
+    "url": "https://www.naukri.com/job-listings-bluetooth-developer-g-t-d-technologies-hyderabad-3-to-8-years-091226057514",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "091226057430",
+    "date": "2026-12-10",
+    "time": "12:01:45 am",
+    "title": "Internship Program - Machine Learning and Deep Learning",
+    "company": "Thompsonandgeorge",
+    "url": "https://www.naukri.com/job-listings-internship-program-machine-learning-and-deep-learning-thompsonandgeorge-hyderabad-0-to-1-years-091226057430",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "091226058644",
+    "date": "2026-12-10",
+    "time": "12:02:02 am",
+    "title": "Software Developer",
+    "company": "Jags Consulting Services Chennai",
+    "url": "https://www.naukri.com/job-listings-software-developer-jags-consulting-services-chennai-chennai-0-to-0-years-091226058644",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "091226058031",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226057826",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226057814",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226057617",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226046712",
+    "date": "2026-12-10",
+    "time": "12:04:26 am",
+    "title": "Software Development Instructor",
+    "company": "Nxtwave Disruptive Technologies",
+    "url": "https://www.naukri.com/job-listings-software-development-instructor-nxtwave-disruptive-technologies-bengaluru-0-to-5-years-091226046712",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "091226057744",
+    "date": "2026-12-10",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226058768",
+    "date": "2026-12-10",
+    "time": "12:05:20 am",
+    "title": "AI Developer (US Healthcare / Revenue Cycle Management)",
+    "company": "Medmecs Billing Services",
+    "url": "https://www.naukri.com/job-listings-ai-developer-us-healthcare-revenue-cycle-management-medmecs-billing-services-mumbai-2-to-5-years-091226058768",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]

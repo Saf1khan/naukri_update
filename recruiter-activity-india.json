@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-09 10:39:51 pm IST",
+  "lastSyncedAt": "2026-12-10 12:05:26 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1892
+    "totalApplies90Days": 1896
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "091226058768",
+      "title": "AI Developer (US Healthcare / Revenue Cycle Management)",
+      "company": "Medmecs Billing Services",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 00:05:17"
+    },
+    {
+      "jobId": "091226046712",
+      "title": "Software Development Instructor",
+      "company": "Nxtwave Disruptive Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 00:04:23"
+    },
+    {
+      "jobId": "091226058644",
+      "title": "Software Developer",
+      "company": "Jags Consulting Services Chennai",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 00:01:58"
+    },
+    {
+      "jobId": "091226057430",
+      "title": "Internship Program - Machine Learning and Deep Learning",
+      "company": "Thompsonandgeorge",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 00:01:43"
+    },
+    {
+      "jobId": "091226056741",
+      "title": "Remote Work - NICE CXOne developer at Miratech",
+      "company": "Miratech",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 23:02:08"
+    },
     {
       "jobId": "091226042658",
       "title": "Software Engineer",
@@ -33,14 +73,6 @@
       "modifiedDate": "2026-12-09 22:33:17"
     },
     {
-      "jobId": "091226056741",
-      "title": "Remote Work - NICE CXOne developer at Miratech",
-      "company": "Miratech",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 22:31:50"
-    },
-    {
       "jobId": "171126026982",
       "title": "SEO Executive",
       "company": "Synmac Consultants Pvt. Ltd.",
@@ -55,38 +87,6 @@
       "location": "Bengaluru, Chennai",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-11-17 17:32:18"
-    },
-    {
-      "jobId": "201126027229",
-      "title": "Digital Marketing & SEO Executive",
-      "company": "Synmac Consultants Pvt. Ltd.",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-20 19:09:36"
-    },
-    {
-      "jobId": "071226021626",
-      "title": "Software Engineer",
-      "company": "Ibrowsejobs Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Shortlisted",
-      "modifiedDate": "2026-12-09 13:38:49"
-    },
-    {
-      "jobId": "081226057293",
-      "title": "Software Engineer 2 at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-08 21:31:35"
-    },
-    {
-      "jobId": "071226033148",
-      "title": "SDE 1 at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-09 10:43:14"
     }
   ]
 }
