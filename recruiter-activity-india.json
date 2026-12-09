@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-10 2:48:56 am IST",
+  "lastSyncedAt": "2026-12-10 4:25:14 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1898
+    "totalApplies90Days": 1899
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "101226003396",
+      "title": "Healthcare Software Engineer",
+      "company": "Just Software",
+      "location": "Chandigarh",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-10 04:17:57"
+    },
+    {
+      "jobId": "061026024300",
+      "title": "Fullstack Developer",
+      "company": "Modern Signal Services",
+      "location": "Hyderabad",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-06 17:05:47"
+    },
     {
       "jobId": "091226008666",
       "title": "Junior Engineer Trainee",
@@ -71,22 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-09 22:37:05"
-    },
-    {
-      "jobId": "091126005335",
-      "title": "React JS Developer",
-      "company": "Clover Infotech",
-      "location": "Thane",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 22:35:06"
-    },
-    {
-      "jobId": "091226056453",
-      "title": "F2F Hiring Drive | Embedded Software Engineers | DO178B/C",
-      "company": "Capgemini",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 22:33:17"
     }
   ]
 }
