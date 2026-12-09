@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-09 2:59:53 am IST",
+  "lastSyncedAt": "2026-12-09 10:39:51 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 302,
-    "totalApplies90Days": 1905
+    "recruiterActionsOnApplies": 305,
+    "totalApplies90Days": 1892
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "091226000272",
-      "title": "Software Engineer/Support Engineer",
-      "company": "Infinite",
-      "location": "Hyderabad, Bengaluru, Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 02:52:28"
-    },
-    {
-      "jobId": "091226000412",
-      "title": "Full Stack Developer (.NET Core / Angular / API Integration/Claude)",
-      "company": "Stellarserve Business Solution",
-      "location": "Greater Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 02:50:19"
-    },
-    {
-      "jobId": "071226001300",
-      "title": "Full Stack Developer",
-      "company": "Tenacious Hr Solution",
-      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 02:46:34"
-    },
-    {
-      "jobId": "091226000062",
-      "title": "Software Developer",
-      "company": "Vitsense",
+      "jobId": "091226042658",
+      "title": "Software Engineer",
+      "company": "Kotak Mahindra Bank",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 01:18:39"
+      "modifiedDate": "2026-12-09 22:37:05"
     },
     {
-      "jobId": "081226057190",
-      "title": "Fullstack AI Engineer",
-      "company": "Smallday IT Services Pvt Ltd",
+      "jobId": "091126005335",
+      "title": "React JS Developer",
+      "company": "Clover Infotech",
+      "location": "Thane",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-09 22:35:06"
+    },
+    {
+      "jobId": "091226056453",
+      "title": "F2F Hiring Drive | Embedded Software Engineers | DO178B/C",
+      "company": "Capgemini",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:37:22"
+      "modifiedDate": "2026-12-09 22:33:17"
     },
     {
-      "jobId": "071226016779",
-      "title": "Software Engineer - Full stack",
-      "company": "Utthunga Technologies Pvt Ltd",
+      "jobId": "091226056741",
+      "title": "Remote Work - NICE CXOne developer at Miratech",
+      "company": "Miratech",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:36:43"
+      "modifiedDate": "2026-12-09 22:31:50"
     },
     {
-      "jobId": "081226021176",
-      "title": "Fullstack Developer",
-      "company": "Myraid",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:36:17"
+      "jobId": "171126026982",
+      "title": "SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-17 17:32:25"
     },
     {
-      "jobId": "081226005446",
-      "title": "Developer",
-      "company": "L&T Technology Services(Intelliswift )",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:35:32"
+      "jobId": "171126027063",
+      "title": "Seo Associate",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-17 17:32:18"
     },
     {
-      "jobId": "071226002636",
-      "title": "Data Analyst (Fresher)",
-      "company": "Jobaaj Com",
-      "location": "Bengaluru, Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:35:06"
+      "jobId": "201126027229",
+      "title": "Digital Marketing & SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:36"
     },
     {
       "jobId": "071226021626",
       "title": "Software Engineer",
       "company": "Ibrowsejobs Technologies",
       "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 00:35:03"
+      "recruiterStatus": "Shortlisted",
+      "modifiedDate": "2026-12-09 13:38:49"
+    },
+    {
+      "jobId": "081226057293",
+      "title": "Software Engineer 2 at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-08 21:31:35"
+    },
+    {
+      "jobId": "071226033148",
+      "title": "SDE 1 at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-09 10:43:14"
     }
   ]
 }

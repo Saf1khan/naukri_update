@@ -9413,7 +9413,9 @@
     "time": "5:32:22 pm",
     "title": "Seo Associate",
     "company": "Synmac Consultants Pvt. Ltd.",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Chennai"
   },
   {
     "id": "171126026982",
@@ -15134,7 +15136,7 @@
     "company": "Talentzo Delhi",
     "url": "https://www.naukri.com/job-listings-sde-1-at-a-fintech-company-talentzo-delhi-bengaluru-0-to-3-years-071226033148",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -15516,7 +15518,7 @@
     "company": "Talentzo Delhi",
     "url": "https://www.naukri.com/job-listings-software-engineer-2-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-081226057293",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -15773,5 +15775,180 @@
     "url": "https://www.naukri.com/job-listings-iam-engineer-fresher-offshore-it-mitra-pune-0-to-1-years-091226000061",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "091226057820",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226054330",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226053781",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226052666",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226052242",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226048969",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226048954",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226042415",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226057514",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226057430",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226058031",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226057826",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226057814",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226057617",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226056741",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "121126012323",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226056453",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226046712",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "091226057744",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "120925026404",
+    "date": "2026-12-09",
+    "time": "10:34:39 pm",
+    "title": "Angular Js Developer - Bengaluru",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-angular-js-developer-bengaluru-infosys-hyderabad-chennai-bengaluru-3-to-8-years-120925026404",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091126005335",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226043619",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226042658",
+    "date": "2026-12-09",
+    "time": "10:37:08 pm",
+    "title": "Software Engineer",
+    "company": "Kotak Mahindra Bank",
+    "url": "https://www.naukri.com/job-listings-software-engineer-kotak-mahindra-bank-bengaluru-3-to-7-years-091226042658",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "050223002604",
+    "date": "2026-12-09",
+    "time": "10:37:14 pm",
+    "title": "Automation Engineer",
+    "company": "SGK Consultant",
+    "url": "https://www.naukri.com/job-listings-automation-engineer-sgk-consultant-bengaluru-2-to-7-years-050223002604",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "091226056274",
+    "date": "2026-12-09",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
