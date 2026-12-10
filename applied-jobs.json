@@ -16359,5 +16359,60 @@
     "date": "2026-12-11",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226935603",
+    "date": "2026-12-11",
+    "time": "4:24:01 am",
+    "title": "L3 Support Engineer",
+    "company": "IT Software company",
+    "url": "https://www.naukri.com/job-listings-l3-support-engineer-f-f-consulting-services-bengaluru-3-to-6-years-101226935603",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226935573",
+    "date": "2026-12-11",
+    "time": "4:24:07 am",
+    "title": "Production Support Engineer - Mumbai (Turbhe)",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-support-engineer-mumbai-turbhe-f-f-consulting-services-bengaluru-3-to-4-years-101226935573",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226935472",
+    "date": "2026-12-11",
+    "time": "4:24:16 am",
+    "title": "Front End Developer",
+    "company": "Travel Agency",
+    "url": "https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-bengaluru-2-to-3-years-101226935472",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226935187",
+    "date": "2026-12-11",
+    "time": "4:24:23 am",
+    "title": "Android Developer",
+    "company": "GIS company Software",
+    "url": "https://www.naukri.com/job-listings-android-developer-f-f-consulting-services-bengaluru-1-to-2-years-101226935187",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226934463",
+    "date": "2026-12-11",
+    "time": "4:30:08 am",
+    "title": "Web Developer",
+    "company": "Marketing Services",
+    "url": "https://www.naukri.com/job-listings-web-developer-f-f-consulting-services-bengaluru-1-to-2-years-101226934463",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]

@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-11 1:58:55 am IST",
+  "lastSyncedAt": "2026-12-11 4:30:14 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 304,
-    "totalApplies90Days": 1880
+    "totalApplies90Days": 1885
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "101226934463",
+      "title": "Web Developer",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 04:30:05"
+    },
+    {
+      "jobId": "101226935187",
+      "title": "Android Developer",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 04:24:20"
+    },
+    {
+      "jobId": "101226935472",
+      "title": "Front End Developer",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 04:24:14"
+    },
+    {
+      "jobId": "101226935573",
+      "title": "Production Support Engineer - Mumbai (Turbhe)",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 04:24:04"
+    },
+    {
+      "jobId": "101226935603",
+      "title": "L3 Support Engineer",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 04:23:58"
+    },
     {
       "jobId": "101226032997",
       "title": "Application Developer",
@@ -47,46 +87,6 @@
       "location": "India",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-11 01:50:13"
-    },
-    {
-      "jobId": "101226038823",
-      "title": "Front-End Application Developer",
-      "company": "Net Connect",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-11 00:30:15"
-    },
-    {
-      "jobId": "101226040376",
-      "title": "Software Developer",
-      "company": "Global Payments",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 00:01:44"
-    },
-    {
-      "jobId": "101226040706",
-      "title": "Data Engineer",
-      "company": "Precise Softech India",
-      "location": "Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 00:01:34"
-    },
-    {
-      "jobId": "101226034107",
-      "title": "Full-Stack Engineer",
-      "company": "Net Connect",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 00:01:04"
-    },
-    {
-      "jobId": "081226057190",
-      "title": "Fullstack AI Engineer",
-      "company": "Smallday IT Services Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-09 00:37:21"
     }
   ]
 }
