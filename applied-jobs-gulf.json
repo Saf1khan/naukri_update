@@ -2634,7 +2634,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/dot-net-developer-jobs-in-manama-bahrain-in-multiverse-solutions-0-to-5-years-n-cd-20010126-jid-051126500370",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "301026000097",
@@ -2657,7 +2657,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/it-engineer-jobs-in-dubai-uae-in-al-haktur-it-solutions-0-to-5-years-n-cd-40001753-jid-081226500902",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 day ago"
+    "recruiterStatus": "System Matched 2 days ago"
   },
   {
     "id": "081226000004",
@@ -2668,7 +2668,7 @@
     "location": "Abu Dhabi - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/ict-support-engineer-jobs-in-abu-dhabi-uae-in-techsource-solutions-llc-2-to-7-years-n-cd-118117-jid-081226000004",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "291126000029",
@@ -2847,7 +2847,7 @@
     "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/management-trainee-ai-operations-jobs-in-ras-al-khaimah-uae-in-zein-italia-marble-llc-1-to-3-years-n-cd-381004-jid-081226000465",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 3 hours ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "071126000077",
@@ -2990,7 +2990,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/data-engineer-jobs-in-doha-qatar-in-midis-group-1-to-3-years-n-cd-10001626-jid-091226500622",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "181026000193",
@@ -3120,6 +3120,36 @@
   },
   {
     "id": "011126000033",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500321",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-11",
     "status": "skipped",
     "reason": "unconfirmed"
