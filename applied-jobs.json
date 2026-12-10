@@ -16176,7 +16176,7 @@
     "company": "Net Connect",
     "url": "https://www.naukri.com/job-listings-front-end-application-developer-net-connect-bengaluru-3-to-5-years-101226038823",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -16238,5 +16238,126 @@
     "url": "https://www.naukri.com/job-listings-full-stack-web-developer-mern-react-native-elytedu-tirupati-0-to-1-years-101226040263",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "120626008685",
+    "date": "2026-12-11",
+    "time": "1:49:41 am",
+    "title": "Fullstack Developer",
+    "company": "Deloitte Shared Services India",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "031226048212",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226039885",
+    "date": "2026-12-11",
+    "time": "1:50:15 am",
+    "title": "IAM Identity Security Engineer (Saviynt)",
+    "company": "Pronoesis Services India",
+    "url": "https://www.naukri.com/job-listings-iam-identity-security-engineer-saviynt-pronoesis-services-india-india-1-to-4-years-101226039885",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "India"
+  },
+  {
+    "id": "101226033169",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226024373",
+    "date": "2026-12-11",
+    "time": "1:52:10 am",
+    "title": "1D Engineer",
+    "company": "Onward Technologies",
+    "url": "https://www.naukri.com/job-listings-1d-engineer-onward-technologies-bengaluru-2-to-6-years-101226024373",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226021816",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226500063",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "101226501926",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226033462",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021225021467",
+    "date": "2026-12-11",
+    "time": "1:56:17 am",
+    "title": "Java React FullStack Developer",
+    "company": "Deloitte US-India Offices",
+    "url": "https://www.naukri.com/job-listings-java-react-fullstack-developer-deloitte-us-india-offices-hyderabad-chennai-bengaluru-3-to-8-years-021225021467",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "101226032997",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]

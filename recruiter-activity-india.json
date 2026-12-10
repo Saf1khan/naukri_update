@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-11 12:01:55 am IST",
+  "lastSyncedAt": "2026-12-11 1:58:55 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 303,
-    "totalApplies90Days": 1875
+    "recruiterActionsOnApplies": 304,
+    "totalApplies90Days": 1880
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "101226032997",
+      "title": "Application Developer",
+      "company": "Systechcorp Inc",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 01:56:21"
+    },
+    {
+      "jobId": "021225021467",
+      "title": "Java React FullStack Developer",
+      "company": "Deloitte US-India Offices",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 01:56:13"
+    },
+    {
+      "jobId": "101226033462",
+      "title": "Software Engineer",
+      "company": "Everforth Quinnox",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 01:54:38"
+    },
+    {
+      "jobId": "101226024373",
+      "title": "1D Engineer",
+      "company": "Onward Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 01:52:06"
+    },
+    {
+      "jobId": "101226039885",
+      "title": "IAM Identity Security Engineer (Saviynt)",
+      "company": "Pronoesis Services India",
+      "location": "India",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 01:50:13"
+    },
+    {
+      "jobId": "101226038823",
+      "title": "Front-End Application Developer",
+      "company": "Net Connect",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-11 00:30:15"
+    },
     {
       "jobId": "101226040376",
       "title": "Software Developer",
@@ -33,60 +81,12 @@
       "modifiedDate": "2026-12-11 00:01:04"
     },
     {
-      "jobId": "101226038823",
-      "title": "Front-End Application Developer",
-      "company": "Net Connect",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 00:00:46"
-    },
-    {
       "jobId": "081226057190",
       "title": "Fullstack AI Engineer",
       "company": "Smallday IT Services Pvt Ltd",
       "location": "Bengaluru",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-09 00:37:21"
-    },
-    {
-      "jobId": "191126036385",
-      "title": "Software Development Engineer",
-      "company": "Coox Online",
-      "location": "Noida",
-      "recruiterStatus": "Shortlisted",
-      "modifiedDate": "2026-12-10 17:43:09"
-    },
-    {
-      "jobId": "231126024218",
-      "title": "Gen AI & B Agentic AI / Python Developer /",
-      "company": "Kwality Recruitments Mumbai",
-      "location": "Hyderabad, Bengaluru, Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-23 20:56:46"
-    },
-    {
-      "jobId": "021126014802",
-      "title": "Python Developer Blore Chennai & Pune 4+ Yrs",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru, Pune, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-02 16:53:37"
-    },
-    {
-      "jobId": "021126014308",
-      "title": "React JS Developer with Python and AI exposure Blore 2+ Yrs",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-02 16:53:58"
-    },
-    {
-      "jobId": "021126014121",
-      "title": "JAVA FULL STACK Developer (Angular / REACT) Blore 2+ Yrs",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-02 16:54:09"
     }
   ]
 }
