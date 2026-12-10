@@ -7329,7 +7329,9 @@
     "time": "4:53:40 pm",
     "title": "Python Developer Blore Chennai & Pune 4+ Yrs",
     "company": "White Horse Technologies",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Pune, Chennai"
   },
   {
     "id": "021126014308",
@@ -7337,7 +7339,9 @@
     "time": "4:54:01 pm",
     "title": "React JS Developer with Python and AI exposure Blore 2+ Yrs",
     "company": "White Horse Technologies",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru"
   },
   {
     "id": "021126014121",
@@ -7345,7 +7349,9 @@
     "time": "4:54:16 pm",
     "title": "JAVA FULL STACK Developer (Angular / REACT) Blore 2+ Yrs",
     "company": "White Horse Technologies",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru"
   },
   {
     "id": "021126019117",
@@ -9905,7 +9911,9 @@
     "time": "11:47:19 pm",
     "title": "Software Development Engineer",
     "company": "Coox Online",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Shortlisted",
+    "location": "Noida"
   },
   {
     "id": "181126016691",
@@ -10240,7 +10248,7 @@
     "title": "Gen AI & B Agentic AI / Python Developer /",
     "company": "IT Giant (Multi National)  Pan India",
     "status": "applied",
-    "recruiterStatus": "Contacted By Email",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru, Pune"
   },
   {
@@ -16135,5 +16143,100 @@
     "date": "2026-12-10",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226035085",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226039260",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226039091",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226038823",
+    "date": "2026-12-11",
+    "time": "12:00:49 am",
+    "title": "Front-End Application Developer",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-front-end-application-developer-net-connect-bengaluru-3-to-5-years-101226038823",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226026609",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "101226034107",
+    "date": "2026-12-11",
+    "time": "12:01:07 am",
+    "title": "Full-Stack Engineer",
+    "company": "Net Connect",
+    "url": "https://www.naukri.com/job-listings-full-stack-engineer-net-connect-bengaluru-3-to-6-years-101226034107",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "101226040736",
+    "date": "2026-12-11",
+    "time": "12:01:16 am",
+    "title": "AI Python Engineer / AI Engineer - Immediate Joiners are required",
+    "company": "Techolution",
+    "url": "https://www.naukri.com/job-listings-ai-python-engineer-ai-engineer-immediate-joiners-are-required-techolution-hyderabad-2-to-5-years-101226040736",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "101226040660",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "101226040706",
+    "date": "2026-12-11",
+    "time": "12:01:36 am",
+    "title": "Data Engineer",
+    "company": "Precise Softech India",
+    "url": "https://www.naukri.com/job-listings-data-engineer-precise-softech-india-delhi-ncr-3-to-5-years-101226040706",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
+  },
+  {
+    "id": "101226040376",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226040263",
+    "date": "2026-12-11",
+    "time": "12:01:49 am",
+    "title": "Full Stack Web Developer - MERN + React Native",
+    "company": "Elytedu",
+    "url": "https://www.naukri.com/job-listings-full-stack-web-developer-mern-react-native-elytedu-tirupati-0-to-1-years-101226040263",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]

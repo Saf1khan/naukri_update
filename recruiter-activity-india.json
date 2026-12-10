@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-10 5:41:19 am IST",
+  "lastSyncedAt": "2026-12-11 12:01:55 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1899
+    "recruiterActionsOnApplies": 303,
+    "totalApplies90Days": 1875
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "101226003396",
-      "title": "Healthcare Software Engineer",
-      "company": "Just Software",
-      "location": "Chandigarh",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 04:17:57"
-    },
-    {
-      "jobId": "061026024300",
-      "title": "Fullstack Developer",
-      "company": "Modern Signal Services",
-      "location": "Hyderabad",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-06 17:05:47"
-    },
-    {
-      "jobId": "091226008666",
-      "title": "Junior Engineer Trainee",
-      "company": "Envision MEP Consultants LLP",
+      "jobId": "101226040376",
+      "title": "Software Developer",
+      "company": "Global Payments",
       "location": "Pune",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 02:40:21"
+      "modifiedDate": "2026-12-11 00:01:44"
     },
     {
-      "jobId": "021226052651",
-      "title": "Atlassian Jira Support Engineer (Third party payroll)",
-      "company": "Maharashtra Information Technology Corporation",
-      "location": "Mumbai, Mumbai Suburban",
+      "jobId": "101226040706",
+      "title": "Data Engineer",
+      "company": "Precise Softech India",
+      "location": "Delhi / NCR",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 02:39:42"
+      "modifiedDate": "2026-12-11 00:01:34"
     },
     {
-      "jobId": "091226058768",
-      "title": "AI Developer (US Healthcare / Revenue Cycle Management)",
-      "company": "Medmecs Billing Services",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 00:05:17"
-    },
-    {
-      "jobId": "091226046712",
-      "title": "Software Development Instructor",
-      "company": "Nxtwave Disruptive Technologies",
+      "jobId": "101226034107",
+      "title": "Full-Stack Engineer",
+      "company": "Net Connect",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 00:04:23"
+      "modifiedDate": "2026-12-11 00:01:04"
     },
     {
-      "jobId": "091226058644",
-      "title": "Software Developer",
-      "company": "Jags Consulting Services Chennai",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 00:01:58"
-    },
-    {
-      "jobId": "091226057430",
-      "title": "Internship Program - Machine Learning and Deep Learning",
-      "company": "Thompsonandgeorge",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-10 00:01:43"
-    },
-    {
-      "jobId": "091226056741",
-      "title": "Remote Work - NICE CXOne developer at Miratech",
-      "company": "Miratech",
+      "jobId": "101226038823",
+      "title": "Front-End Application Developer",
+      "company": "Net Connect",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 23:02:08"
+      "modifiedDate": "2026-12-11 00:00:46"
     },
     {
-      "jobId": "091226042658",
-      "title": "Software Engineer",
-      "company": "Kotak Mahindra Bank",
+      "jobId": "081226057190",
+      "title": "Fullstack AI Engineer",
+      "company": "Smallday IT Services Pvt Ltd",
       "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-09 22:37:05"
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-09 00:37:21"
+    },
+    {
+      "jobId": "191126036385",
+      "title": "Software Development Engineer",
+      "company": "Coox Online",
+      "location": "Noida",
+      "recruiterStatus": "Shortlisted",
+      "modifiedDate": "2026-12-10 17:43:09"
+    },
+    {
+      "jobId": "231126024218",
+      "title": "Gen AI & B Agentic AI / Python Developer /",
+      "company": "Kwality Recruitments Mumbai",
+      "location": "Hyderabad, Bengaluru, Pune",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-23 20:56:46"
+    },
+    {
+      "jobId": "021126014802",
+      "title": "Python Developer Blore Chennai & Pune 4+ Yrs",
+      "company": "White Horse Manpower Consultancy",
+      "location": "Bengaluru, Pune, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-02 16:53:37"
+    },
+    {
+      "jobId": "021126014308",
+      "title": "React JS Developer with Python and AI exposure Blore 2+ Yrs",
+      "company": "White Horse Manpower Consultancy",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-02 16:53:58"
+    },
+    {
+      "jobId": "021126014121",
+      "title": "JAVA FULL STACK Developer (Angular / REACT) Blore 2+ Yrs",
+      "company": "White Horse Manpower Consultancy",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-02 16:54:09"
     }
   ]
 }
