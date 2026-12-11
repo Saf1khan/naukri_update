@@ -16644,5 +16644,17 @@
     "date": "2026-12-12",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231026502073",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]
