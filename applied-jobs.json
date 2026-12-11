@@ -10119,7 +10119,9 @@
     "time": "10:02:50 pm",
     "title": "Production Scheduling Assistant(Male)",
     "company": "ID Technologies",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Pune"
   },
   {
     "id": "201126029223",
@@ -16087,7 +16089,7 @@
     "company": "Maharashtra Information Technology Corporation",
     "url": "https://www.naukri.com/job-listings-atlassian-jira-support-engineer-third-party-payroll-maharashtra-information-technology-corporation-mumbai-mumbai-suburban-5-to-7-years-021226052651",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Mumbai, Mumbai Suburban"
   },
   {
@@ -16452,6 +16454,194 @@
   {
     "id": "111226008829",
     "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "260226906918",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226039091",
+    "date": "2026-12-12",
+    "time": "1:17:50 am",
+    "title": "Salesforce AI Engineer",
+    "company": "Bandhan Technologies Private Limited",
+    "url": "https://www.naukri.com/job-listings-salesforce-ai-engineer-bandhan-technologies-private-limited-bengaluru-3-to-8-years-111226039091",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "111226035503",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226031410",
+    "date": "2026-12-12",
+    "time": "1:18:08 am",
+    "title": "Hiring CAE Automation Analyst | ANSA / HyperMesh / Python",
+    "company": "Satven",
+    "url": "https://www.naukri.com/job-listings-hiring-cae-automation-analyst-ansa-hypermesh-python-satven-hyderabad-chennai-0-to-5-years-111226031410",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Chennai"
+  },
+  {
+    "id": "220424003255",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226024534",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "201126029905",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226023463",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121226000024",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226040539",
+    "date": "2026-12-12",
+    "time": "1:18:51 am",
+    "title": "Artificial Intelligence Engineer",
+    "company": "EveriAi",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-everiai-pune-3-to-6-years-111226040539",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "241126016236",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "210926026375",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "240926028146",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226036288",
+    "date": "2026-12-12",
+    "time": "1:19:30 am",
+    "title": "Software Engineer",
+    "company": "Unisys",
+    "url": "https://www.naukri.com/job-listings-software-engineer-unisys-bengaluru-3-to-5-years-111226036288",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "010826000146",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226040149",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226040186",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "111226032654",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226503973",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "111226032022",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "190523500078",
+    "date": "2026-12-12",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "220424003639",
+    "date": "2026-12-12",
     "status": "skipped",
     "reason": "no_submit_btn"
   }

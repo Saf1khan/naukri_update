@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-11 8:12:19 am IST",
+  "lastSyncedAt": "2026-12-12 1:28:11 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1885
+    "recruiterActionsOnApplies": 308,
+    "totalApplies90Days": 1890
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "101226039885",
-      "title": "IAM Identity Security Engineer (Saviynt)",
-      "company": "Pronoesis Services India",
-      "location": "India",
-      "recruiterStatus": "Application Viewed",
-      "modifiedDate": "2026-12-11 01:50:12"
-    },
-    {
-      "jobId": "101226934463",
-      "title": "Web Developer",
-      "company": "F&F Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 04:30:05"
-    },
-    {
-      "jobId": "101226935187",
-      "title": "Android Developer",
-      "company": "F&F Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 04:24:20"
-    },
-    {
-      "jobId": "101226935472",
-      "title": "Front End Developer",
-      "company": "F&F Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 04:24:14"
-    },
-    {
-      "jobId": "101226935573",
-      "title": "Production Support Engineer - Mumbai (Turbhe)",
-      "company": "F&F Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 04:24:04"
-    },
-    {
-      "jobId": "101226935603",
-      "title": "L3 Support Engineer",
-      "company": "F&F Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 04:23:58"
-    },
-    {
-      "jobId": "101226032997",
-      "title": "Application Developer",
-      "company": "Systechcorp Inc",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 01:56:21"
-    },
-    {
-      "jobId": "021225021467",
-      "title": "Java React FullStack Developer",
-      "company": "Deloitte US-India Offices",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 01:56:13"
-    },
-    {
-      "jobId": "101226033462",
+      "jobId": "111226036288",
       "title": "Software Engineer",
-      "company": "Everforth Quinnox",
+      "company": "Unisys",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 01:54:38"
+      "modifiedDate": "2026-12-12 01:19:28"
     },
     {
-      "jobId": "101226024373",
-      "title": "1D Engineer",
-      "company": "Onward Technologies",
+      "jobId": "111226040539",
+      "title": "Artificial Intelligence Engineer",
+      "company": "EveriAi ",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-12 01:18:48"
+    },
+    {
+      "jobId": "111226031410",
+      "title": "Hiring CAE Automation Analyst | ANSA / HyperMesh / Python",
+      "company": "Satven",
+      "location": "Hyderabad, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-12 01:18:04"
+    },
+    {
+      "jobId": "111226039091",
+      "title": "Salesforce AI Engineer",
+      "company": "Bandhan Technologies Private Limited",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 01:52:06"
+      "modifiedDate": "2026-12-12 01:17:47"
+    },
+    {
+      "jobId": "201126929376",
+      "title": "Production Coordinator",
+      "company": "ID Technologies",
+      "location": "Pune",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 22:02:48"
+    },
+    {
+      "jobId": "011026033699",
+      "title": "Robotic Trainer",
+      "company": "Metabook Xr",
+      "location": "Udupi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-11 17:34:49"
+    },
+    {
+      "jobId": "201126027294",
+      "title": "Junior SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:30"
+    },
+    {
+      "jobId": "201126027229",
+      "title": "Digital Marketing & SEO Executive",
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 19:09:36"
+    },
+    {
+      "jobId": "021226052651",
+      "title": "Atlassian Jira Support Engineer (Third party payroll)",
+      "company": "Maharashtra Information Technology Corporation",
+      "location": "Mumbai, Mumbai Suburban",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-10 02:39:42"
+    },
+    {
+      "jobId": "241126029244",
+      "title": "Full-Stack Developer -TypeScript- Next-js-React-NestJS-PostgreSQL",
+      "company": "CargoForce ",
+      "location": "Mumbai Suburban",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-05 18:09:10"
     }
   ]
 }
