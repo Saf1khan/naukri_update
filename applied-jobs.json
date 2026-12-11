@@ -16263,7 +16263,7 @@
     "company": "Pronoesis Services India",
     "url": "https://www.naukri.com/job-listings-iam-identity-security-engineer-saviynt-pronoesis-services-india-india-1-to-4-years-101226039885",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Application Viewed",
     "location": "India"
   },
   {
@@ -16414,5 +16414,23 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "061126026183",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121126023378",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226008335",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]

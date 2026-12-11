@@ -1,13 +1,21 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-11 4:30:14 am IST",
+  "lastSyncedAt": "2026-12-11 6:23:19 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 304,
+    "recruiterActionsOnApplies": 305,
     "totalApplies90Days": 1885
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "101226039885",
+      "title": "IAM Identity Security Engineer (Saviynt)",
+      "company": "Pronoesis Services India",
+      "location": "India",
+      "recruiterStatus": "Application Viewed",
+      "modifiedDate": "2026-12-11 01:50:12"
+    },
     {
       "jobId": "101226934463",
       "title": "Web Developer",
@@ -79,14 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-11 01:52:06"
-    },
-    {
-      "jobId": "101226039885",
-      "title": "IAM Identity Security Engineer (Saviynt)",
-      "company": "Pronoesis Services India",
-      "location": "India",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-11 01:50:13"
     }
   ]
 }
