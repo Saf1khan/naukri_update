@@ -16432,5 +16432,27 @@
     "date": "2026-12-11",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226009999",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226008913",
+    "date": "2026-12-11",
+    "time": "8:04:46 am",
+    "title": "Software Engineer (IBM WebSphere portal & Java/J2ee)",
+    "company": "Adecco Group",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ibm-websphere-portal-java-j2ee-adecco-india-malaysia-3-to-6-years-111226008913",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "111226008829",
+    "date": "2026-12-11",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
