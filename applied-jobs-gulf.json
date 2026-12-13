@@ -2847,7 +2847,7 @@
     "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/management-trainee-ai-operations-jobs-in-ras-al-khaimah-uae-in-zein-italia-marble-llc-1-to-3-years-n-cd-381004-jid-081226000465",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 3 days ago"
   },
   {
     "id": "071126000077",
@@ -2990,7 +2990,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/data-engineer-jobs-in-doha-qatar-in-midis-group-1-to-3-years-n-cd-10001626-jid-091226500622",
     "status": "applied",
-    "recruiterStatus": "System Matched 2 days ago"
+    "recruiterStatus": "System Matched 3 days ago"
   },
   {
     "id": "181026000193",
@@ -3169,7 +3169,7 @@
     "location": "Abu Dhabi - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/ai-engineer-jobs-in-abu-dhabi-uae-in-sundus-consultancy-2-to-6-years-m-cd-31713-jid-111226000079",
     "status": "applied",
-    "recruiterStatus": "System Matched 3 hours ago"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "071126000077",
@@ -3442,6 +3442,36 @@
   },
   {
     "id": "011126000033",
+    "date": "2026-12-14",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500321",
+    "date": "2026-12-14",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-14",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-14",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-14",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-14",
     "status": "skipped",
     "reason": "unconfirmed"

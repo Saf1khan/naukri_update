@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-12 11:44:41 am IST",
+  "lastSyncedAt": "2026-12-14 3:54:57 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Cyber Security – Network Security Consultant",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Full Stack Developer (C#, React, SQL Server, SSRS)",
+      "company": "Al Shola Transport Company (LLC)",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Ashiqsalama Packaging",
+      "location": "Ajman - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Frontend Engineer (Mid-Senior) — Forex CRM Platform",
+      "company": "MHMarkets",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
       "title": "AI Engineer",
       "company": "SUNDUS MANAGEMENT CONSULTANCY & STUDIES BUREAUL.L.C",
       "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 3 hours ago"
+      "recruiterStatus": "System Matched 1 day ago"
     },
     {
       "title": "Software Developer",
       "company": "Infoedge India Ltd",
       "location": "Abu Dhabi , Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 1 day ago"
+      "recruiterStatus": "System Matched 3 days ago"
     },
     {
       "title": "Backend Engineer (Go/JS) DEX & Web Services",
       "company": "Mintlayer",
       "location": "Abu Dhabi - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
+      "recruiterStatus": "Application Submitted 3 days ago"
     },
     {
       "title": "Full Stack Programmer",
       "company": "Confidential Company",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
+      "recruiterStatus": "Application Submitted 3 days ago"
     },
     {
       "title": "Data Engineer",
       "company": "Midis Group",
       "location": "Doha - Qatar",
-      "recruiterStatus": "System Matched 2 days ago"
+      "recruiterStatus": "System Matched 3 days ago"
     },
     {
       "title": "Management Trainee - AI & Operations (Fresh Engineering Graduates)",
       "company": "Zein Italia Marble LLC",
       "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "ICT Support Engineer (Academics/School)",
-      "company": "Techsource Solutions LLC",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "IT Engineer",
-      "company": "Al Haktur IT Solutions",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched 3 days ago"
-    },
-    {
-      "title": "Business Development Executive – IT, Cybersecurity, Cloud & Agentic AI",
-      "company": "SecuBlu Information technology LLC",
-      "location": "Abu Dhabi , Dubai , Sharjah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Summary Viewed 1 day ago"
-    },
-    {
-      "title": "Fresher Graduate",
-      "company": "Confidential Company",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 3 days ago"
     }
   ]
 }
