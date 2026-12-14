@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-15 1:05:31 am IST",
+  "lastSyncedAt": "2026-12-15 3:18:52 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1832
+    "totalApplies90Days": 1837
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "141226027447",
+      "title": "Artificial Intelligence Expert",
+      "company": "Agson Industries",
+      "location": "New Delhi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 03:18:11"
+    },
+    {
+      "jobId": "141226026576",
+      "title": "Engineer",
+      "company": "Quest Global",
+      "location": "Bengaluru, Belagavi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 03:17:01"
+    },
+    {
+      "jobId": "141226025675",
+      "title": "Software Development Engineer 1",
+      "company": "Talentstream",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 03:14:10"
+    },
+    {
+      "jobId": "010425018272",
+      "title": "Java Developer",
+      "company": "Boost Tech",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 03:14:07"
+    },
+    {
+      "jobId": "120326038238",
+      "title": "Front End Developer",
+      "company": "Boost Tech",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 03:14:03"
+    },
     {
       "jobId": "141226026372",
       "title": "Core Java Developer",
@@ -47,46 +87,6 @@
       "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
       "recruiterStatus": "Shortlisted",
       "modifiedDate": "2026-12-14 17:53:18"
-    },
-    {
-      "jobId": "081026028482",
-      "title": "PHP + JavaScript + Node.js Developer 2+ Years Pune & Blore",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru, Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-08 16:14:00"
-    },
-    {
-      "jobId": "260626015670",
-      "title": "Medical Document Reviewer",
-      "company": "Tenet Health Edutech",
-      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-07 16:53:47"
-    },
-    {
-      "jobId": "031226026161",
-      "title": "Web, Mobile & IoT Developer",
-      "company": "Bharathaap Technologies",
-      "location": "Sangareddy",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-03 14:59:15"
-    },
-    {
-      "jobId": "170926030015",
-      "title": "IT Consultant - BOAT WR",
-      "company": "National Institute for Smart Government (NISG)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-09-17 17:20:19"
-    },
-    {
-      "jobId": "151026022446",
-      "title": "Data Analyst",
-      "company": "Golden Management Services",
-      "location": "Hyderabad, Bengaluru, Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-14 13:12:47"
     }
   ]
 }

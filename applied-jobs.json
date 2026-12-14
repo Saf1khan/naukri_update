@@ -16736,5 +16736,130 @@
     "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-bengaluru-3-to-8-years-011226025840",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "120326038238",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "010425018272",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226025675",
+    "date": "2026-12-15",
+    "time": "3:14:12 am",
+    "title": "Software Development Engineer 1",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-1-talentstream-bengaluru-2-to-5-years-141226025675",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "141226025294",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "141226024645",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226028653",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "151226000145",
+    "date": "2026-12-15",
+    "time": "3:14:50 am",
+    "title": "Java Developer",
+    "company": "EY",
+    "url": "https://www.naukri.com/job-listings-java-developer-ey-daman-diu-3-to-7-years-151226000145",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "141226027000",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226026916",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "030626019495",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "141226026576",
+    "date": "2026-12-15",
+    "time": "3:17:04 am",
+    "title": "Engineer",
+    "company": "Quest Global",
+    "url": "https://www.naukri.com/job-listings-engineer-quest-global-bengaluru-belagavi-2-to-4-years-141226026576",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Belagavi"
+  },
+  {
+    "id": "140926019832",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226020686",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226027447",
+    "date": "2026-12-15",
+    "time": "3:18:14 am",
+    "title": "Artificial Intelligence Expert",
+    "company": "Agson Industries",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-expert-agson-industries-new-delhi-1-to-3-years-141226027447",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "New Delhi"
+  },
+  {
+    "id": "141226011358",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "020726025027",
+    "date": "2026-12-15",
+    "time": "3:18:46 am",
+    "title": "React JS + Node JS Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-react-js-node-js-developer-infosys-hyderabad-chennai-bengaluru-3-to-5-years-020726025027",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
