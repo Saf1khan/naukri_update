@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-14 7:45:24 am IST",
+  "lastSyncedAt": "2026-12-14 9:35:22 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -12,7 +12,7 @@
       "title": "Cyber Security – Network Security Consultant",
       "company": "Confidential Company",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 hour ago"
+      "recruiterStatus": "Application Submitted 3 hours ago"
     },
     {
       "title": "Full Stack Developer (C#, React, SQL Server, SSRS)",
@@ -36,37 +36,7 @@
       "title": "AI Engineer",
       "company": "SUNDUS MANAGEMENT CONSULTANCY & STUDIES BUREAUL.L.C",
       "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 1 day ago"
-    },
-    {
-      "title": "Software Developer",
-      "company": "Infoedge India Ltd",
-      "location": "Abu Dhabi , Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 3 days ago"
-    },
-    {
-      "title": "Backend Engineer (Go/JS) DEX & Web Services",
-      "company": "Mintlayer",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "Full Stack Programmer",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Midis Group",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "System Matched 3 days ago"
-    },
-    {
-      "title": "Management Trainee - AI & Operations (Fresh Engineering Graduates)",
-      "company": "Zein Italia Marble LLC",
-      "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 4 days ago"
+      "recruiterStatus": "System Matched 2 days ago"
     }
   ]
 }
