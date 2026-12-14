@@ -1041,7 +1041,9 @@
     "time": "5:20:21 pm",
     "title": "IT Consultant - BOAT WR",
     "company": "National Institute for Smart Government (NISG)",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Mumbai (All Areas)"
   },
   {
     "id": "170926029849",
@@ -3797,7 +3799,9 @@
     "time": "4:53:48 pm",
     "title": "Clinical Data Analyst",
     "company": "Tenet Health Edutech",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)"
   },
   {
     "id": "071026030224",
@@ -3941,7 +3945,9 @@
     "time": "4:14:03 pm",
     "title": "PHP + JavaScript + Node.js Developer 2+ Years Pune & Blore",
     "company": "White Horse Technologies",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru, Pune"
   },
   {
     "id": "081026028199",
@@ -4953,7 +4959,9 @@
     "time": "2:58:38 pm",
     "title": "Data Analyst",
     "company": "Golden Management Services",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Hyderabad, Bengaluru, Pune"
   },
   {
     "id": "110225005324",
@@ -14320,7 +14328,7 @@
     "company": "Bharathaap Technologies",
     "url": "https://www.naukri.com/job-listings-web-mobile-iot-developer-bharathaap-technologies-hyderabad-1-to-3-years-031226026161",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Sangareddy"
   },
   {
@@ -16656,5 +16664,77 @@
     "date": "2026-12-12",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "151226000187",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "141226028664",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226027103",
+    "date": "2026-12-15",
+    "time": "1:04:52 am",
+    "title": "Software Developer",
+    "company": "Datamatics",
+    "url": "https://www.naukri.com/job-listings-software-developer-datamatics-bengaluru-mumbai-all-areas-1-to-6-years-141226027103",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Mumbai (All Areas)"
+  },
+  {
+    "id": "141226026602",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226026528",
+    "date": "2026-12-15",
+    "time": "1:05:05 am",
+    "title": "Devops Engineer",
+    "company": "One of our Leading Software MNC",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-godswill-management-consultants-chennai-coimbatore-bengaluru-3-to-5-years-141226026528",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Chennai, Coimbatore"
+  },
+  {
+    "id": "141226026446",
+    "date": "2026-12-15",
+    "time": "1:05:12 am",
+    "title": "Node Js Developer",
+    "company": "Looking  for one of our Leading Software Client",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-godswill-management-consultants-chennai-coimbatore-bengaluru-2-to-5-years-141226026446",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Chennai, Coimbatore"
+  },
+  {
+    "id": "141226026372",
+    "date": "2026-12-15",
+    "time": "1:05:18 am",
+    "title": "Core Java Developer",
+    "company": "Looking  for one of our Leading Software Client",
+    "url": "https://www.naukri.com/job-listings-core-java-developer-godswill-management-consultants-chennai-coimbatore-bengaluru-2-to-5-years-141226026372",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Chennai, Coimbatore"
+  },
+  {
+    "id": "011226025840",
+    "date": "2026-12-15",
+    "time": "1:05:25 am",
+    "title": "Automation Test Engineer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-bengaluru-3-to-8-years-011226025840",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
