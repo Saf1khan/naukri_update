@@ -3539,7 +3539,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/junior-data-center-design-engineer-jobs-in-dubai-uae-in-blue-rock-management-2-to-5-years-n-cd-20010126-jid-141226500742",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 hour ago"
+    "recruiterStatus": "Application Submitted 4 hours ago"
   },
   {
     "id": "011226000045",
@@ -3640,7 +3640,7 @@
     "location": "Muscat - Oman",
     "url": "https://www.naukrigulf.com/forward-deployed-engineer-jobs-in-muscat-oman-in-fluid-ai-1-to-3-years-n-cd-385755-jid-141226000247",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 12 minutes ago"
   },
   {
     "id": "141226500123",
@@ -3651,12 +3651,51 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/developer-data-scientist-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500123",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched 12 minutes ago"
   },
   {
     "id": "301126000178",
     "date": "2026-12-15",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "151226000014",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226500507",
+    "date": "2026-12-15",
+    "time": "1:29:38 pm",
+    "title": "Sap Fico Consultant",
+    "company": "Itmc Systems",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/sap-fico-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500507",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "101226500497",
+    "date": "2026-12-15",
+    "time": "1:29:43 pm",
+    "title": "Sap Ewm Consultant",
+    "company": "Itmc Systems",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/sap-ewm-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500497",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "101226500027",
+    "date": "2026-12-15",
+    "time": "1:29:49 pm",
+    "title": "Sap Ps Consultant",
+    "company": "Itmc Systems",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/sap-ps-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500027",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]

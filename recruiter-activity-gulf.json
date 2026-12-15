@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-15 10:34:45 am IST",
+  "lastSyncedAt": "2026-12-15 1:29:57 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Sap Ewm Consultant",
+      "company": "Itmc Systems",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Sap Fico Consultant",
+      "company": "Itmc Systems",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "Developer / Data Scientist",
       "company": "Hema's Enterprises",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched 12 minutes ago"
     },
     {
       "title": "Forward Deployed Engineer",
       "company": "Fluid AI",
       "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 12 minutes ago"
     },
     {
       "title": "Junior Data Center Design Engineer",
       "company": "Blue Rock Management",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 hour ago"
-    },
-    {
-      "title": "Cyber Security – Network Security Consultant",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Full Stack Developer (C#, React, SQL Server, SSRS)",
-      "company": "Al Shola Transport Company (LLC)",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "Ashiqsalama Packaging",
-      "location": "Ajman - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Frontend Engineer (Mid-Senior) — Forex CRM Platform",
-      "company": "MHMarkets",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "SUNDUS MANAGEMENT CONSULTANCY & STUDIES BUREAUL.L.C",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 3 days ago"
-    },
-    {
-      "title": "Software Developer",
-      "company": "Infoedge India Ltd",
-      "location": "Abu Dhabi , Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "System Matched 4 days ago"
-    },
-    {
-      "title": "Backend Engineer (Go/JS) DEX & Web Services",
-      "company": "Mintlayer",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 4 days ago"
+      "recruiterStatus": "Application Submitted 4 hours ago"
     }
   ]
 }
