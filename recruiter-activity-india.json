@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-15 12:05:00 pm IST",
+  "lastSyncedAt": "2026-12-15 1:34:37 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 308,
-    "totalApplies90Days": 1843
+    "totalApplies90Days": 1848
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "151226917263",
+      "title": "Software Engineer 2",
+      "company": "Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 13:34:29"
+    },
+    {
+      "jobId": "090426024157",
+      "title": "Hiring: Programmer - For Canada, Australia, & Europe",
+      "company": "Elite Overseas",
+      "location": "Australia, Canada",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 13:33:06"
+    },
+    {
+      "jobId": "151226018316",
+      "title": "Software Developer",
+      "company": "Pinnacle Human Resource",
+      "location": "Bhubaneswar",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 13:32:26"
+    },
+    {
+      "jobId": "220426000193",
+      "title": "Urgent Opening - Software Engineers - For Canada, Australia, & Europe",
+      "company": "Elite Overseas Consulting",
+      "location": "Australia, Canada",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 13:32:19"
+    },
+    {
+      "jobId": "220426000104",
+      "title": "Urgent Opening - Computer Engineers - For Canada, Australia, & Europe",
+      "company": "Elite Overseas",
+      "location": "Australia, Canada",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 13:32:14"
+    },
     {
       "jobId": "151226911602",
       "title": "Flutter Developer (iOS / Android)",
@@ -47,46 +87,6 @@
       "location": "Hyderabad, Pune, Mumbai (All Areas)",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-10-05 13:02:26"
-    },
-    {
-      "jobId": "071226001300",
-      "title": "Full Stack Developer",
-      "company": "Tenacious Hr Solution",
-      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-14 17:53:18"
-    },
-    {
-      "jobId": "141226002472",
-      "title": "Fullstack Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-15 08:23:49"
-    },
-    {
-      "jobId": "111226014839",
-      "title": "Developer / Data Scientist",
-      "company": "Hema's Enterprises",
-      "location": "Kuwait",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-15 08:18:18"
-    },
-    {
-      "jobId": "141226502599",
-      "title": "Node.js Developer",
-      "company": "Webkype Info Services Pvt. Ltd.",
-      "location": "Noida",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-15 07:30:04"
-    },
-    {
-      "jobId": "141226027447",
-      "title": "Artificial Intelligence Expert",
-      "company": "Agson Industries",
-      "location": "New Delhi",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 03:18:11"
     }
   ]
 }

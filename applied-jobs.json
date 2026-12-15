@@ -17076,5 +17076,90 @@
     "url": "https://www.naukri.com/job-listings-conversational-voice-ai-engineer-yupptv-hyderabad-3-to-6-years-201126020537",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "151226018591",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226917610",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "151226018697",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "151226018820",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "220426000104",
+    "date": "2026-12-15",
+    "time": "1:32:16 pm",
+    "title": "Urgent Opening - Computer Engineers - For Canada, Australia, & Europe",
+    "company": "Elite Overseas",
+    "url": "https://www.naukri.com/job-listings-urgent-opening-computer-engineers-for-canada-australia-europe-elite-overseas-australia-canada-other-international-3-to-8-years-220426000104",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Australia, Canada"
+  },
+  {
+    "id": "220426000193",
+    "date": "2026-12-15",
+    "time": "1:32:22 pm",
+    "title": "Urgent Opening - Software Engineers - For Canada, Australia, & Europe",
+    "company": "Elite Overseas Consulting",
+    "url": "https://www.naukri.com/job-listings-urgent-opening-software-engineers-for-canada-australia-europe-elite-overseas-consulting-australia-canada-other-international-3-to-8-years-220426000193",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Australia, Canada"
+  },
+  {
+    "id": "151226018316",
+    "date": "2026-12-15",
+    "time": "1:32:28 pm",
+    "title": "Software Developer",
+    "company": "Pinnacle Human Resource",
+    "url": "https://www.naukri.com/job-listings-software-developer-pinnacle-human-resource-bhubaneswar-2-to-5-years-151226018316",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bhubaneswar"
+  },
+  {
+    "id": "131126032507",
+    "date": "2026-12-15",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "090426024157",
+    "date": "2026-12-15",
+    "time": "1:33:07 pm",
+    "title": "Hiring: Programmer - For Canada, Australia, & Europe",
+    "company": "Elite Overseas",
+    "url": "https://www.naukri.com/job-listings-hiring-programmer-for-canada-australia-europe-elite-overseas-australia-canada-other-international-3-to-8-years-090426024157",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Australia, Canada"
+  },
+  {
+    "id": "151226917263",
+    "date": "2026-12-15",
+    "time": "1:34:31 pm",
+    "title": "Software Engineer 2",
+    "company": "Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+    "url": "https://www.naukri.com/job-listings-software-engineer-2-jones-lang-lasalle-property-consultants-india-pv-t-ltd-bengaluru-3-to-8-years-151226917263",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
