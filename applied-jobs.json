@@ -16942,7 +16942,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-141226002472",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -16979,5 +16979,33 @@
     "date": "2026-12-15",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "060826015527",
+    "date": "2026-12-15",
+    "time": "9:35:11 am",
+    "title": "AI/ML & Generative AI Engineer",
+    "company": "smartData Enterprises",
+    "url": "https://www.naukri.com/job-listings-ai-ml-generative-ai-engineer-smartdata-enterprises-nagpur-3-to-7-years-060826015527",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "151226009352",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111226022153",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226009424",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]
