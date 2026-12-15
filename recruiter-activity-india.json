@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-15 3:18:52 am IST",
+  "lastSyncedAt": "2026-12-15 7:34:07 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1837
+    "totalApplies90Days": 1839
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "141226502599",
+      "title": "Node.js Developer",
+      "company": "Webkype Info Services Pvt. Ltd.",
+      "location": "Noida",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-15 07:30:04"
+    },
+    {
+      "jobId": "141226002472",
+      "title": "Fullstack Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 07:29:45"
+    },
     {
       "jobId": "141226027447",
       "title": "Artificial Intelligence Expert",
@@ -71,22 +87,6 @@
       "location": "Bengaluru, Chennai, Coimbatore",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-15 01:05:02"
-    },
-    {
-      "jobId": "141226027103",
-      "title": "Software Developer",
-      "company": "Datamatics",
-      "location": "Bengaluru, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 01:04:50"
-    },
-    {
-      "jobId": "071226001300",
-      "title": "Full Stack Developer",
-      "company": "Tenacious Hr Solution",
-      "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Shortlisted",
-      "modifiedDate": "2026-12-14 17:53:18"
     }
   ]
 }

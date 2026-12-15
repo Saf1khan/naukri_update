@@ -16861,5 +16861,123 @@
     "url": "https://www.naukri.com/job-listings-react-js-node-js-developer-infosys-hyderabad-chennai-bengaluru-3-to-5-years-020726025027",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "121126023378",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226504902",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226503371",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226505229",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226505243",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226505237",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226505231",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226505230",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226002472",
+    "date": "2026-12-15",
+    "time": "7:29:47 am",
+    "title": "Fullstack Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-141226002472",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "220526502824",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226502599",
+    "date": "2026-12-15",
+    "time": "7:30:07 am",
+    "title": "Node.js Developer",
+    "company": "Webkype",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-webkype-info-services-pvt-ltd-noida-2-to-4-years-141226502599",
+    "status": "applied",
+    "recruiterStatus": "Applied",
+    "location": "Noida"
+  },
+  {
+    "id": "141226504369",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226503969",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "121124505438",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]
