@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-15 1:34:37 pm IST",
+  "lastSyncedAt": "2026-12-16 5:05:23 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 308,
-    "totalApplies90Days": 1848
+    "recruiterActionsOnApplies": 306,
+    "totalApplies90Days": 1816
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "151226039049",
+      "title": "Software Engineer",
+      "company": "Info Edge",
+      "location": "Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 04:55:51"
+    },
+    {
+      "jobId": "161226000031",
+      "title": "AI Developer, Internal Tools & Systems | Onsite - Noida, India | Op...",
+      "company": "Infopro Learning",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 04:55:46"
+    },
+    {
+      "jobId": "021026011922",
+      "title": "Oracle Database Trainer",
+      "company": "NareshIT",
+      "location": "Hyderabad",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-02 16:18:59"
+    },
+    {
+      "jobId": "251126035053",
+      "title": "Ai Ml Engineer",
+      "company": "Soc Software",
+      "location": "Hyderabad, Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-25 20:31:19"
+    },
+    {
+      "jobId": "151226013552",
+      "title": "1Hiring For Data Engineer - Tech Mahindra",
+      "company": "Talent21",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-15 12:04:28"
+    },
     {
       "jobId": "151226917263",
       "title": "Software Engineer 2",
@@ -47,46 +87,6 @@
       "location": "Australia, Canada",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-15 13:32:14"
-    },
-    {
-      "jobId": "151226911602",
-      "title": "Flutter Developer (iOS / Android)",
-      "company": "REDEMPTORE STAFFING SERVICES PRIVATE LIMITED",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 12:04:46"
-    },
-    {
-      "jobId": "210826932489",
-      "title": "Java Springboot Developer",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 12:04:34"
-    },
-    {
-      "jobId": "151226013552",
-      "title": "1Hiring For Data Engineer - Tech Mahindra",
-      "company": "Talent21",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 12:04:29"
-    },
-    {
-      "jobId": "290926028363",
-      "title": "Qa Test Engineer",
-      "company": "Smashr Global",
-      "location": "Hyderabad, Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-09-30 16:42:44"
-    },
-    {
-      "jobId": "290926026574",
-      "title": "Azure Integration Developer",
-      "company": "Smashr Global",
-      "location": "Hyderabad, Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-05 13:02:26"
     }
   ]
 }

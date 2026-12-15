@@ -3195,7 +3195,9 @@
     "time": "4:19:02 pm",
     "title": "Oracle Database Trainer",
     "company": "NareshIT",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Hyderabad"
   },
   {
     "id": "021026010647",
@@ -10783,7 +10785,7 @@
     "company": "Soc Software",
     "url": "https://www.naukri.com/job-listings-ai-ml-engineer-soc-software-hyderabad-bengaluru-4-to-6-years-251126035053",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru"
   },
   {
@@ -17042,7 +17044,7 @@
     "company": "Talent21",
     "url": "https://www.naukri.com/job-listings-1hiring-for-data-engineer-tech-mahindra-talent21-bengaluru-3-to-8-years-151226013552",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -17161,5 +17163,199 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "151226032230",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226039350",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226038018",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "111026003029",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226037755",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226000337",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "051126031487",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226000031",
+    "date": "2026-12-16",
+    "time": "4:55:48 am",
+    "title": "AI Developer, Internal Tools & Systems | Onsite - Noida, India | Op...",
+    "company": "Infopro Learning",
+    "url": "https://www.naukri.com/job-listings-ai-developer-internal-tools-systems-onsite-noida-india-op-infopro-learning-noida-3-to-8-years-161226000031",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Noida"
+  },
+  {
+    "id": "151226039049",
+    "date": "2026-12-16",
+    "time": "4:55:54 am",
+    "title": "Software Engineer",
+    "company": "Google",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-151226039049",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
+  },
+  {
+    "id": "060326033007",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226037885",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "151226036313",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "011226014840",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226000536",
+    "date": "2026-12-16",
+    "time": "4:56:53 am",
+    "title": "Mobile App Developer, Android and iOS",
+    "company": "Asia Pacific Institute of Management (AIM)",
+    "url": "https://www.naukri.com/job-listings-mobile-app-developer-android-and-ios-asia-pacific-institute-of-management-aim-parbhani-3-to-8-years-161226000536",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "280926013643",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226037627",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226037614",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041126018586",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041126020341",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "141226011358",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226010209",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226503460",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "151226502476",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "151226037351",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211026009399",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226026556",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
