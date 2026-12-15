@@ -3390,7 +3390,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/cyber-security-network-security-consultant-jobs-in-dubai-uae-in-confidential-2-to-8-years-n-jid-121226000052",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 3 hours ago"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "081226000260",
@@ -3603,6 +3603,58 @@
   },
   {
     "id": "011126000033",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500321",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "141226000247",
+    "date": "2026-12-15",
+    "time": "8:17:06 am",
+    "title": "Forward Deployed Engineer",
+    "company": "Fluid AI",
+    "location": "Muscat - Oman",
+    "url": "https://www.naukrigulf.com/forward-deployed-engineer-jobs-in-muscat-oman-in-fluid-ai-1-to-3-years-n-cd-385755-jid-141226000247",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "141226500123",
+    "date": "2026-12-15",
+    "time": "8:17:55 am",
+    "title": "Developer / Data Scientist",
+    "company": "Hema's Enterprises",
+    "location": "Al Kuwait - Kuwait",
+    "url": "https://www.naukrigulf.com/developer-data-scientist-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500123",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-15",
     "status": "skipped",
     "reason": "unconfirmed"
