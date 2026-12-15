@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-15 1:29:57 pm IST",
+  "lastSyncedAt": "2026-12-15 3:55:59 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,30 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Front-end Software Developer",
+      "company": "MenaMoney",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Software Testing Engineer",
+      "company": "MenaMoney",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "IT Presales Engineer",
+      "company": "Visions Creators for IT",
+      "location": "Dammam , Al Khobar - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Sap Ps Consultant",
+      "company": "Itmc Systems",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Sap Ewm Consultant",
       "company": "Itmc Systems",
@@ -24,19 +48,25 @@
       "title": "Developer / Data Scientist",
       "company": "Hema's Enterprises",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "System Matched 12 minutes ago"
+      "recruiterStatus": "System Matched 2 hours ago"
     },
     {
       "title": "Forward Deployed Engineer",
       "company": "Fluid AI",
       "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted 12 minutes ago"
+      "recruiterStatus": "Application Submitted 2 hours ago"
     },
     {
       "title": "Junior Data Center Design Engineer",
       "company": "Blue Rock Management",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 4 hours ago"
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Cyber Security – Network Security Consultant",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
 }

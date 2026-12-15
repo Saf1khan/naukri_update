@@ -3539,7 +3539,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/junior-data-center-design-engineer-jobs-in-dubai-uae-in-blue-rock-management-2-to-5-years-n-cd-20010126-jid-141226500742",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 4 hours ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "011226000045",
@@ -3640,7 +3640,7 @@
     "location": "Muscat - Oman",
     "url": "https://www.naukrigulf.com/forward-deployed-engineer-jobs-in-muscat-oman-in-fluid-ai-1-to-3-years-n-cd-385755-jid-141226000247",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 12 minutes ago"
+    "recruiterStatus": "Application Submitted 2 hours ago"
   },
   {
     "id": "141226500123",
@@ -3651,7 +3651,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/developer-data-scientist-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500123",
     "status": "applied",
-    "recruiterStatus": "System Matched 12 minutes ago"
+    "recruiterStatus": "System Matched 2 hours ago"
   },
   {
     "id": "301126000178",
@@ -3697,5 +3697,44 @@
     "url": "https://www.naukrigulf.com/sap-ps-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500027",
     "status": "applied",
     "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "141226000220",
+    "date": "2026-12-15",
+    "time": "3:52:18 pm",
+    "title": "IT Presales Engineer",
+    "company": "Visions Creators for IT",
+    "location": "Dammam , Al Khobar - Saudi Arabia",
+    "url": "https://www.naukrigulf.com/it-presales-engineer-jobs-in-dammam-saudi-arabia-in-visions-creators-for-it-2-to-4-years-n-cd-385753-jid-141226000220",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "151226500410",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "151226500610",
+    "date": "2026-12-15",
+    "time": "3:55:45 pm",
+    "title": "Software Testing Engineer",
+    "company": "MenaMoney",
+    "location": "Manama - Bahrain",
+    "url": "https://www.naukrigulf.com/software-testing-engineer-jobs-in-manama-bahrain-in-menamoney-1-to-6-years-n-cd-40006274-jid-151226500610",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
+  },
+  {
+    "id": "151226500605",
+    "date": "2026-12-15",
+    "time": "3:55:51 pm",
+    "title": "Front-end Software Developer",
+    "company": "MenaMoney",
+    "location": "Manama - Bahrain",
+    "url": "https://www.naukrigulf.com/front-end-software-developer-jobs-in-manama-bahrain-in-menamoney-2-to-7-years-n-cd-40006274-jid-151226500605",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
   }
 ]
