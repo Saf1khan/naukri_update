@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-15 9:42:59 am IST",
+  "lastSyncedAt": "2026-12-15 12:05:00 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 308,
-    "totalApplies90Days": 1840
+    "totalApplies90Days": 1843
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "151226911602",
+      "title": "Flutter Developer (iOS / Android)",
+      "company": "REDEMPTORE STAFFING SERVICES PRIVATE LIMITED",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 12:04:46"
+    },
+    {
+      "jobId": "210826932489",
+      "title": "Java Springboot Developer",
+      "company": "Infosys Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 12:04:34"
+    },
+    {
+      "jobId": "151226013552",
+      "title": "1Hiring For Data Engineer - Tech Mahindra",
+      "company": "Talent21",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-15 12:04:29"
+    },
+    {
+      "jobId": "290926028363",
+      "title": "Qa Test Engineer",
+      "company": "Smashr Global",
+      "location": "Hyderabad, Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-09-30 16:42:44"
+    },
+    {
+      "jobId": "290926026574",
+      "title": "Azure Integration Developer",
+      "company": "Smashr Global",
+      "location": "Hyderabad, Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-05 13:02:26"
+    },
     {
       "jobId": "071226001300",
       "title": "Full Stack Developer",
@@ -47,46 +87,6 @@
       "location": "New Delhi",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-15 03:18:11"
-    },
-    {
-      "jobId": "141226026576",
-      "title": "Engineer",
-      "company": "Quest Global",
-      "location": "Bengaluru, Belagavi",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 03:17:01"
-    },
-    {
-      "jobId": "141226025675",
-      "title": "Software Development Engineer 1",
-      "company": "Talentstream",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 03:14:10"
-    },
-    {
-      "jobId": "010425018272",
-      "title": "Java Developer",
-      "company": "Boost Tech",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 03:14:07"
-    },
-    {
-      "jobId": "120326038238",
-      "title": "Front End Developer",
-      "company": "Boost Tech",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 03:14:03"
-    },
-    {
-      "jobId": "141226026372",
-      "title": "Core Java Developer",
-      "company": "Godswill Management Consultants",
-      "location": "Bengaluru, Chennai, Coimbatore",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 01:05:16"
     }
   ]
 }

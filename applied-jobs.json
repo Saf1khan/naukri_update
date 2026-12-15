@@ -2567,7 +2567,9 @@
     "time": "3:29:07 pm",
     "title": "Qa Test Engineer",
     "company": "Smashr Global",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Hyderabad, Pune, Mumbai (All Areas)"
   },
   {
     "id": "290926026574",
@@ -2575,7 +2577,9 @@
     "time": "3:29:13 pm",
     "title": "Azure Integration Developer",
     "company": "Smashr Global",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Hyderabad, Pune, Mumbai (All Areas)"
   },
   {
     "id": "290926031074",
@@ -17007,5 +17011,70 @@
     "date": "2026-12-15",
     "status": "skipped",
     "reason": "no_apply_button"
+  },
+  {
+    "id": "151226014665",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "051126010247",
+    "date": "2026-12-15",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "141226021197",
+    "date": "2026-12-15",
+    "time": "12:04:24 pm",
+    "title": "Java Developer with AI",
+    "company": "service based MNC",
+    "url": "https://www.naukri.com/job-listings-java-developer-with-ai-the-glove-bangalore-rural-bengaluru-3-to-7-years-141226021197",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "151226013552",
+    "date": "2026-12-15",
+    "time": "12:04:30 pm",
+    "title": "1Hiring For Data Engineer - Tech Mahindra",
+    "company": "Talent21",
+    "url": "https://www.naukri.com/job-listings-1hiring-for-data-engineer-tech-mahindra-talent21-bengaluru-3-to-8-years-151226013552",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "210826932489",
+    "date": "2026-12-15",
+    "time": "12:04:37 pm",
+    "title": "Java Springboot Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-springboot-developer-infosys-limited-bengaluru-1-to-2-years-210826932489",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "151226911602",
+    "date": "2026-12-15",
+    "time": "12:04:46 pm",
+    "title": "Flutter Developer (iOS / Android)",
+    "company": "Redemptore Staffing Services",
+    "url": "https://www.naukri.com/job-listings-flutter-developer-ios-android-redemptore-staffing-services-private-limited-bengaluru-3-to-6-years-151226911602",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "201126020537",
+    "date": "2026-12-15",
+    "time": "12:04:54 pm",
+    "title": "Conversational & VOICE AI Engineer",
+    "company": "Yupptv",
+    "url": "https://www.naukri.com/job-listings-conversational-voice-ai-engineer-yupptv-hyderabad-3-to-6-years-201126020537",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
