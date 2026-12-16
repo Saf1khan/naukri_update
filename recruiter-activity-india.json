@@ -1,13 +1,21 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-16 9:19:07 pm IST",
+  "lastSyncedAt": "2026-12-16 10:57:30 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1795
+    "totalApplies90Days": 1796
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "141226028907",
+      "title": "QA QC Engineer",
+      "company": "KEC International",
+      "location": "Saudi Arabia, United Arab Emirates",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-16 21:30:41"
+    },
     {
       "jobId": "161226035338",
       "title": "Devops Engineer",
@@ -79,14 +87,6 @@
       "location": "Ahmedabad, Kheda",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-01 00:54:16"
-    },
-    {
-      "jobId": "021226052651",
-      "title": "Atlassian Jira Support Engineer (Third party payroll)",
-      "company": "Maharashtra Information Technology Corporation",
-      "location": "Mumbai, Mumbai Suburban",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-10 02:39:42"
     }
   ]
 }

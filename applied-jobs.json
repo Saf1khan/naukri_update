@@ -17553,5 +17553,59 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Ahmedabad"
+  },
+  {
+    "id": "161226042750",
+    "date": "2026-12-16",
+    "time": "10:48:44 pm",
+    "title": "Data Engineer",
+    "company": "Amiseq",
+    "url": "https://www.naukri.com/job-listings-data-engineer-amiseq-bengaluru-3-to-6-years-161226042750",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226042684",
+    "date": "2026-12-16",
+    "time": "10:49:10 pm",
+    "title": "Fullstack Developer(MERN STACK Developer)",
+    "company": "SeaCross Recruitment Services",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-mern-stack-developer-seacross-recruitment-services-mumbai-all-areas-2-to-4-years-161226042684",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226042279",
+    "date": "2026-12-16",
+    "time": "10:49:17 pm",
+    "title": "Fullstack Developer",
+    "company": "A2Z consultancy",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-a2z-consultancy-noida-kolkata-2-to-4-years-161226042279",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226042159",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226041723",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "300726022169",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "161226042844",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
