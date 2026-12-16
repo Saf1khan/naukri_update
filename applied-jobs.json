@@ -17728,5 +17728,51 @@
     "date": "2026-12-17",
     "status": "skipped",
     "reason": "no_apply_button"
+  },
+  {
+    "id": "171226000239",
+    "date": "2026-12-17",
+    "time": "12:56:31 am",
+    "title": "Software Engineer",
+    "company": "Google",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-171226000239",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
+  },
+  {
+    "id": "101126008498",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226015755",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251126033106",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "091226022460",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226939950",
+    "date": "2026-12-17",
+    "time": "1:02:51 am",
+    "title": "Game Developer",
+    "company": "MedPlus",
+    "url": "https://www.naukri.com/job-listings-game-developer-medplus-hyderabad-3-to-7-years-161226939950",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
   }
 ]
