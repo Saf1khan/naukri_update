@@ -17378,5 +17378,41 @@
     "url": "https://www.naukri.com/job-listings-node-js-developer-double-slash-internet-private-limited-rajkot-1-to-3-years-271025020982",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226010716",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "161226010797",
+    "date": "2026-12-16",
+    "time": "9:48:11 am",
+    "title": "AT&T-Design Engineers",
+    "company": "Techwave Consulting",
+    "url": "https://www.naukri.com/job-listings-at-t-design-engineers-techwave-consulting-india-prviate-limited-hyderabad-3-to-5-years-161226010797",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226010624",
+    "date": "2026-12-16",
+    "time": "9:48:18 am",
+    "title": "Generative AI Engineer",
+    "company": "Tezo",
+    "url": "https://www.naukri.com/job-listings-generative-ai-engineer-tezo-hyderabad-2-to-5-years-161226010624",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226010715",
+    "date": "2026-12-16",
+    "time": "9:48:32 am",
+    "title": "Software Engineer",
+    "company": "Google",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-161226010715",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
