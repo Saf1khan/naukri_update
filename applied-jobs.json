@@ -6425,7 +6425,9 @@
     "time": "6:43:57 pm",
     "title": "Senior Full Stack Engineer",
     "company": "SeaCross Recruitment Services",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru"
   },
   {
     "id": "261026023293",
@@ -17607,5 +17609,124 @@
     "date": "2026-12-16",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226041362",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226034408",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226033043",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "161226043127",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "300726022169",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226042844",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226000045",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226042947",
+    "date": "2026-12-17",
+    "time": "12:06:49 am",
+    "title": "Dot Net Developer",
+    "company": "eStrive Consulting hiring for a software development company",
+    "url": "https://www.naukri.com/job-listings-dot-net-developer-estrive-consulting-gurugram-2-to-5-years-161226042947",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
+  },
+  {
+    "id": "161226042159",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121026000796",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226041723",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226011358",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226019036",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226031622",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226043024",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]
