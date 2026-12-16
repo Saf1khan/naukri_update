@@ -1,11 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-16 9:56:36 am IST",
+  "lastSyncedAt": "2026-12-16 8:06:03 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 0,
-    "totalApplies90Days": 0
+    "recruiterActionsOnApplies": 305,
+    "totalApplies90Days": 1793
   },
-  "recentApplicationStatuses": []
+  "recentApplicationStatuses": [
+    {
+      "jobId": "161226040909",
+      "title": "Assistant Engineer - QC  Female    Cement Industry Preferred",
+      "company": "Jsw Group",
+      "location": "Nandyal",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 20:05:48"
+    },
+    {
+      "jobId": "161226040924",
+      "title": "Platform Support Engineer",
+      "company": "Mediamint",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 20:05:27"
+    },
+    {
+      "jobId": "290926934472",
+      "title": "Java Fullstack Developer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 20:05:22"
+    },
+    {
+      "jobId": "261126044484",
+      "title": "Software Development Engineer (C# / .NET / WPF)",
+      "company": "Gayatri Comtek Lab",
+      "location": "Mumbai Suburban",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-16 18:19:46"
+    },
+    {
+      "jobId": "161126004187",
+      "title": "Incident Management (ATM Industry)",
+      "company": "NCR Corporation India Pvt Ltd",
+      "location": "Mumbai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-16 15:31:11"
+    },
+    {
+      "jobId": "261126042988",
+      "title": "Project Manager",
+      "company": "Kyzer Software India",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-26 20:04:11"
+    },
+    {
+      "jobId": "301126036993",
+      "title": "Mechanical Engineer",
+      "company": "Decent Manpower",
+      "location": "Ahmedabad, Kheda",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-01 00:54:16"
+    },
+    {
+      "jobId": "021226052651",
+      "title": "Atlassian Jira Support Engineer (Third party payroll)",
+      "company": "Maharashtra Information Technology Corporation",
+      "location": "Mumbai, Mumbai Suburban",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-10 02:39:42"
+    },
+    {
+      "jobId": "111126021385",
+      "title": "Telecalling & Recruitment Coordination Executive",
+      "company": "Valunix Consulting",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Viewed",
+      "modifiedDate": "2026-11-11 16:39:35"
+    },
+    {
+      "jobId": "151222007567",
+      "title": "Design Engineer Solidworks",
+      "company": "Kamal Envirotech",
+      "location": "Neemrana",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 07:54:24"
+    }
+  ]
 }

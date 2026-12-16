@@ -8607,7 +8607,9 @@
     "time": "4:39:39 pm",
     "title": "Telecalling & Recruitment Coordination Executive",
     "company": "Valunix Consulting",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Application Viewed",
+    "location": "Bengaluru"
   },
   {
     "id": "111126021298",
@@ -10433,7 +10435,9 @@
     "time": "7:30:14 pm",
     "title": "Incident Management (ATM Industry)",
     "company": "NCR Atleos",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Not Shortlisted",
+    "location": "Mumbai"
   },
   {
     "id": "241126029005",
@@ -12289,7 +12293,7 @@
     "company": "Gayatri Comtek Lab",
     "url": "https://www.naukri.com/job-listings-software-development-engineer-c-net-wpf-gayatri-comtek-lab-mumbai-suburban-1-to-3-years-261126044484",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Mumbai Suburban"
   },
   {
@@ -13343,7 +13347,7 @@
     "company": "Decent Manpower",
     "url": "https://www.naukri.com/job-listings-mechanical-engineer-decent-manpower-kheda-ahmedabad-0-to-5-years-301126036993",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Ahmedabad, Kheda"
   },
   {
@@ -17412,6 +17416,83 @@
     "title": "Software Engineer",
     "company": "Google",
     "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-161226010715",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226034408",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226033043",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "161226031622",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226030898",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "290926934472",
+    "date": "2026-12-16",
+    "time": "8:05:24 pm",
+    "title": "Java Fullstack Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-fullstack-developer-infosys-hyderabad-3-to-5-years-290926934472",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "161226040924",
+    "date": "2026-12-16",
+    "time": "8:05:30 pm",
+    "title": "Platform Support Engineer",
+    "company": "Mediamint",
+    "url": "https://www.naukri.com/job-listings-platform-support-engineer-mediamint-hyderabad-3-to-7-years-161226040924",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "161226041111",
+    "date": "2026-12-16",
+    "time": "8:05:44 pm",
+    "title": "Java Developer (JSP ,Struts)@ Chennai ,Chengalapattu",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-java-developer-jsp-struts-chennai-chengalapattu-hcltech-chennai-3-to-8-years-161226041111",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226040909",
+    "date": "2026-12-16",
+    "time": "8:05:50 pm",
+    "title": "Assistant Engineer - QC  Female    Cement Industry Preferred",
+    "company": "JSW Steel",
+    "url": "https://www.naukri.com/job-listings-assistant-engineer-qc-female-cement-industry-preferred-jsw-group-nandyal-3-to-5-years-161226040909",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Nandyal"
+  },
+  {
+    "id": "161226040764",
+    "date": "2026-12-16",
+    "time": "8:05:56 pm",
+    "title": "Java Full Stack Developer",
+    "company": "Technoworld Software Solutions",
+    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-technoworld-software-solutions-pune-0-to-1-years-161226040764",
     "status": "applied",
     "recruiterStatus": "Application Sent"
   }
