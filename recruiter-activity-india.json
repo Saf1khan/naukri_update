@@ -1,13 +1,21 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-16 6:26:14 am IST",
+  "lastSyncedAt": "2026-12-16 8:02:01 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1816
+    "totalApplies90Days": 1817
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "151222007567",
+      "title": "Design Engineer Solidworks",
+      "company": "Kamal Envirotech",
+      "location": "Neemrana",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 07:54:24"
+    },
     {
       "jobId": "151226039049",
       "title": "Software Engineer",
@@ -79,14 +87,6 @@
       "location": "Australia, Canada",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-15 13:32:19"
-    },
-    {
-      "jobId": "220426000104",
-      "title": "Urgent Opening - Computer Engineers - For Canada, Australia, & Europe",
-      "company": "Elite Overseas",
-      "location": "Australia, Canada",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-15 13:32:14"
     }
   ]
 }

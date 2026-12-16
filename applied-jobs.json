@@ -17357,5 +17357,26 @@
     "date": "2026-12-16",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "151222007567",
+    "date": "2026-12-16",
+    "time": "7:54:26 am",
+    "title": "Design Engineer Solidworks",
+    "company": "Kamal Envirotech",
+    "url": "https://www.naukri.com/job-listings-design-engineer-solidworks-kamal-envirotech-neemrana-1-to-5-years-151222007567",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Neemrana"
+  },
+  {
+    "id": "271025020982",
+    "date": "2026-12-16",
+    "time": "7:58:16 am",
+    "title": "Node Js Developer",
+    "company": "Double Slash Internet",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-double-slash-internet-private-limited-rajkot-1-to-3-years-271025020982",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
