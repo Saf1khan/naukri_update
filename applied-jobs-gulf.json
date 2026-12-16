@@ -3390,7 +3390,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/cyber-security-network-security-consultant-jobs-in-dubai-uae-in-confidential-2-to-8-years-n-jid-121226000052",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "081226000260",
@@ -3640,7 +3640,7 @@
     "location": "Muscat - Oman",
     "url": "https://www.naukrigulf.com/forward-deployed-engineer-jobs-in-muscat-oman-in-fluid-ai-1-to-3-years-n-cd-385755-jid-141226000247",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 hours ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "141226500123",
@@ -3651,7 +3651,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/developer-data-scientist-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500123",
     "status": "applied",
-    "recruiterStatus": "System Matched 2 hours ago"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "301126000178",
@@ -3674,7 +3674,7 @@
     "location": "Al Madina Al Munawarah - Saudi Arabia",
     "url": "https://www.naukrigulf.com/sap-fico-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500507",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "101226500497",
@@ -3685,7 +3685,7 @@
     "location": "Al Madina Al Munawarah - Saudi Arabia",
     "url": "https://www.naukrigulf.com/sap-ewm-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500497",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "101226500027",
@@ -3696,7 +3696,7 @@
     "location": "Al Madina Al Munawarah - Saudi Arabia",
     "url": "https://www.naukrigulf.com/sap-ps-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-itmc-systems-0-to-5-years-n-cd-20010126-jid-101226500027",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "141226000220",
@@ -3707,7 +3707,7 @@
     "location": "Dammam , Al Khobar - Saudi Arabia",
     "url": "https://www.naukrigulf.com/it-presales-engineer-jobs-in-dammam-saudi-arabia-in-visions-creators-for-it-2-to-4-years-n-cd-385753-jid-141226000220",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "151226500410",
@@ -3724,7 +3724,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/software-testing-engineer-jobs-in-manama-bahrain-in-menamoney-1-to-6-years-n-cd-40006274-jid-151226500610",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "151226500605",
@@ -3735,7 +3735,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/front-end-software-developer-jobs-in-manama-bahrain-in-menamoney-2-to-7-years-n-cd-40006274-jid-151226500605",
     "status": "applied",
-    "recruiterStatus": "System Matched"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "291126000029",
@@ -3853,6 +3853,48 @@
   },
   {
     "id": "061126000223",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "011126000033",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "151226500410",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500321",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "171126500268",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-16",
     "status": "skipped",
     "reason": "unconfirmed"
