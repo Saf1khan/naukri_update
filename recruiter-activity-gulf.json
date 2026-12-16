@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-16 11:43:52 am IST",
+  "lastSyncedAt": "2026-12-16 9:29:43 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,64 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "QA QC Engineer",
+      "company": "KEC International",
+      "location": "Saudi Arabia - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Presales Engineer (Network Security & Cybersecurity)",
+      "company": "OSI Global It Distribution",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Backend Developer",
+      "company": "BPN Cyber Security L.L.C.",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "Front-end Software Developer",
       "company": "MenaMoney",
       "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched Today"
+      "recruiterStatus": "System Matched 1 day ago"
     },
     {
       "title": "Software Testing Engineer",
       "company": "MenaMoney",
       "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched Today"
+      "recruiterStatus": "System Matched 1 day ago"
     },
     {
       "title": "IT Presales Engineer",
       "company": "Visions Creators for IT",
       "location": "Dammam , Al Khobar - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Sap Ps Consultant",
       "company": "Itmc Systems",
       "location": "Al Madina Al Munawarah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Sap Ewm Consultant",
       "company": "Itmc Systems",
       "location": "Al Madina Al Munawarah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Sap Fico Consultant",
       "company": "Itmc Systems",
       "location": "Al Madina Al Munawarah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Developer / Data Scientist",
       "company": "Hema's Enterprises",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "System Matched Today"
-    },
-    {
-      "title": "Forward Deployed Engineer",
-      "company": "Fluid AI",
-      "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Junior Data Center Design Engineer",
-      "company": "Blue Rock Management",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Cyber Security – Network Security Consultant",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
+      "recruiterStatus": "System Matched 1 day ago"
     }
   ]
 }
