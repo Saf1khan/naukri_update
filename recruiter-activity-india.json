@@ -1,13 +1,21 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 1:05:28 am IST",
+  "lastSyncedAt": "2026-12-17 1:41:38 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1800
+    "totalApplies90Days": 1801
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "161226939990",
+      "title": "Game Developer",
+      "company": "MedPlus",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 01:34:03"
+    },
     {
       "jobId": "161226939950",
       "title": "Game Developer",
@@ -79,14 +87,6 @@
       "location": "Nandyal",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-16 20:05:48"
-    },
-    {
-      "jobId": "161226040924",
-      "title": "Platform Support Engineer",
-      "company": "Mediamint",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-16 20:05:27"
     }
   ]
 }
