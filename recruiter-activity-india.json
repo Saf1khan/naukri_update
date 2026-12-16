@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-16 8:06:03 pm IST",
+  "lastSyncedAt": "2026-12-16 9:19:07 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 305,
-    "totalApplies90Days": 1793
+    "totalApplies90Days": 1795
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "161226035338",
+      "title": "Devops Engineer",
+      "company": "Info Edge",
+      "location": "Ahmedabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 21:16:52"
+    },
+    {
+      "jobId": "161226041044",
+      "title": "Fullstack Developer",
+      "company": "Artivo Surfaces",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-16 21:11:06"
+    },
     {
       "jobId": "161226040909",
       "title": "Assistant Engineer - QC  Female    Cement Industry Preferred",
@@ -71,22 +87,6 @@
       "location": "Mumbai, Mumbai Suburban",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-10 02:39:42"
-    },
-    {
-      "jobId": "111126021385",
-      "title": "Telecalling & Recruitment Coordination Executive",
-      "company": "Valunix Consulting",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Viewed",
-      "modifiedDate": "2026-11-11 16:39:35"
-    },
-    {
-      "jobId": "151222007567",
-      "title": "Design Engineer Solidworks",
-      "company": "Kamal Envirotech",
-      "location": "Neemrana",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-16 07:54:24"
     }
   ]
 }

@@ -17495,5 +17495,63 @@
     "url": "https://www.naukri.com/job-listings-java-full-stack-developer-technoworld-software-solutions-pune-0-to-1-years-161226040764",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "161226041362",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121026000796",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226041044",
+    "date": "2026-12-16",
+    "time": "9:11:09 pm",
+    "title": "Fullstack Developer",
+    "company": "Artivo Surfaces",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-artivo-surfaces-hyderabad-3-to-5-years-161226041044",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "161226500330",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "161226019036",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226503482",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "161226033566",
+    "date": "2026-12-16",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226035338",
+    "date": "2026-12-16",
+    "time": "9:16:55 pm",
+    "title": "Devops Engineer",
+    "company": "Spatez",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-info-edge-ahmedabad-0-to-2-years-161226035338",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
   }
 ]
