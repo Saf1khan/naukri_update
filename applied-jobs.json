@@ -18162,5 +18162,38 @@
     "date": "2026-12-17",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "171226038147",
+    "date": "2026-12-17",
+    "time": "9:17:35 pm",
+    "title": "Java Developer",
+    "company": "Datamatics",
+    "url": "https://www.naukri.com/job-listings-java-developer-datamatics-bengaluru-3-to-8-years-171226038147",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226933915",
+    "date": "2026-12-17",
+    "time": "9:22:57 pm",
+    "title": "Software Engineer",
+    "company": "Bajaj Finance",
+    "url": "https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-bengaluru-0-to-1-years-171226933915",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226933914",
+    "date": "2026-12-17",
+    "time": "9:23:04 pm",
+    "title": "Software Engineer",
+    "company": "Bajaj Finance Limited",
+    "url": "https://www.naukri.com/job-listings-171226933914",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]

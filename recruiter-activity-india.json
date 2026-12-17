@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 8:19:18 pm IST",
+  "lastSyncedAt": "2026-12-17 9:23:10 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1780
+    "totalApplies90Days": 1783
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "171226933914",
+      "title": "Software Engineer",
+      "company": "Bajaj Finance Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 21:23:01"
+    },
+    {
+      "jobId": "171226933915",
+      "title": "Software Engineer",
+      "company": "Bajaj Finance Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 21:22:55"
+    },
+    {
+      "jobId": "171226038147",
+      "title": "Java Developer",
+      "company": "Datamatics",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 21:17:32"
+    },
     {
       "jobId": "171226036808",
       "title": "AI-Enabled Full Stack Developer",
@@ -63,30 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-17 18:45:14"
-    },
-    {
-      "jobId": "171226027734",
-      "title": "Software Developer",
-      "company": "Vengurla Tech",
-      "location": "Sindhudurg",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 16:48:21"
-    },
-    {
-      "jobId": "171226027836",
-      "title": "DevOps & Hybrid Infrastructure Engineer",
-      "company": "Aj Solutions",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 16:48:12"
-    },
-    {
-      "jobId": "171226026118",
-      "title": "Nodejs Developer",
-      "company": "Sampoorna Consultants",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 16:47:48"
     }
   ]
 }
