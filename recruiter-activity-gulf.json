@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-17 7:21:51 pm IST",
+  "lastSyncedAt": "2026-12-17 8:38:46 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,18 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Cyber Security and Threat Monitoring Specialist-SOC",
+      "company": "Infinites Hr Services Pune",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Associate Engineer – ELV",
+      "company": "SIBCA ELECTRONIC EQUIPMENT COMPANY LIMITED",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Data Engineer",
       "company": "Midis Group",
@@ -55,18 +67,6 @@
       "company": "Visions Creators for IT",
       "location": "Dammam , Al Khobar - Saudi Arabia",
       "recruiterStatus": "Application Summary Viewed Today"
-    },
-    {
-      "title": "Sap Ps Consultant",
-      "company": "Itmc Systems",
-      "location": "Al Madina Al Munawarah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Sap Ewm Consultant",
-      "company": "Itmc Systems",
-      "location": "Al Madina Al Munawarah - Saudi Arabia",
-      "recruiterStatus": "Application Submitted 2 days ago"
     }
   ]
 }
