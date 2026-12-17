@@ -3707,7 +3707,7 @@
     "location": "Dammam , Al Khobar - Saudi Arabia",
     "url": "https://www.naukrigulf.com/it-presales-engineer-jobs-in-dammam-saudi-arabia-in-visions-creators-for-it-2-to-4-years-n-cd-385753-jid-141226000220",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Summary Viewed 3 hours ago"
   },
   {
     "id": "151226500410",
@@ -3908,7 +3908,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/backend-developer-jobs-in-dubai-uae-in-bpn-cyber-security-l-l-c-2-to-8-years-n-cd-324477-jid-161226000092",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 39 minutes ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "161226500177",
@@ -3919,7 +3919,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/presales-engineer-jobs-in-dubai-uae-in-osi-global-it-distribution-0-to-5-years-n-cd-20010126-jid-161226500177",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 38 minutes ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "251026000036",
@@ -3936,7 +3936,7 @@
     "location": "Saudi Arabia - Saudi Arabia",
     "url": "https://www.naukrigulf.com/qa-qc-engineer-jobs-in-saudi-arabia-in-kec-international-0-to-5-years-n-cd-20010126-jid-161226500311",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 34 minutes ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "291126000029",
@@ -4093,5 +4093,27 @@
     "date": "2026-12-17",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "171226500159",
+    "date": "2026-12-17",
+    "time": "5:03:14 pm",
+    "title": "Devops Engineer",
+    "company": "Valuelabs",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/devops-engineer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-171226500159",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "171226500472",
+    "date": "2026-12-17",
+    "time": "5:06:37 pm",
+    "title": "Data Engineer",
+    "company": "Midis Group",
+    "location": "Doha - Qatar",
+    "url": "https://www.naukrigulf.com/data-engineer-jobs-in-doha-qatar-in-midis-group-1-to-3-years-n-cd-10001626-jid-171226500472",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
   }
 ]

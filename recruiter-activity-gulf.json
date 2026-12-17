@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-17 3:04:27 am IST",
+  "lastSyncedAt": "2026-12-17 5:09:21 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,22 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Data Engineer",
+      "company": "Midis Group",
+      "location": "Doha - Qatar",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Devops Engineer",
+      "company": "Valuelabs",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "QA QC Engineer",
       "company": "KEC International",
       "location": "Saudi Arabia - Saudi Arabia",
-      "recruiterStatus": "Application Submitted 34 minutes ago"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Presales Engineer (Network Security & Cybersecurity)",
       "company": "OSI Global It Distribution",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 38 minutes ago"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Backend Developer",
       "company": "BPN Cyber Security L.L.C.",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 39 minutes ago"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Front-end Software Developer",
@@ -37,6 +49,24 @@
       "company": "MenaMoney",
       "location": "Manama - Bahrain",
       "recruiterStatus": "System Matched 1 day ago"
+    },
+    {
+      "title": "IT Presales Engineer",
+      "company": "Visions Creators for IT",
+      "location": "Dammam , Al Khobar - Saudi Arabia",
+      "recruiterStatus": "Application Summary Viewed 3 hours ago"
+    },
+    {
+      "title": "Sap Ps Consultant",
+      "company": "Itmc Systems",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "Sap Ewm Consultant",
+      "company": "Itmc Systems",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
 }
