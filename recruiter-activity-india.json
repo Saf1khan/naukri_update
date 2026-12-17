@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 4:48:45 pm IST",
+  "lastSyncedAt": "2026-12-17 6:45:37 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1790
+    "totalApplies90Days": 1782
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "171226930447",
+      "title": "Platform Engineer-Digital Automation & AI",
+      "company": "Cargill Business Services India Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 18:45:29"
+    },
+    {
+      "jobId": "171226034516",
+      "title": "Hiring Python genAI Developer",
+      "company": "Teamware Solutions",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 18:45:14"
+    },
     {
       "jobId": "171226027734",
       "title": "Software Developer",
@@ -71,22 +87,6 @@
       "location": "Australia, Canada",
       "recruiterStatus": "Shortlisted",
       "modifiedDate": "2026-12-17 12:07:42"
-    },
-    {
-      "jobId": "201126000317",
-      "title": "Junior Software Engineer",
-      "company": "Master Chains N Jewels",
-      "location": "Mumbai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-20 21:38:16"
-    },
-    {
-      "jobId": "231026033603",
-      "title": "Software Developer",
-      "company": "Talentstream",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-17 10:56:07"
     }
   ]
 }

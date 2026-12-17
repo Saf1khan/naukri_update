@@ -18017,5 +18017,63 @@
     "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-comzent-technologies-mumbai-2-to-4-years-171226026676",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226035853",
+    "date": "2026-12-17",
+    "time": "6:44:54 pm",
+    "title": "Urgent Hiring For Avionics Software Developer (DO178)",
+    "company": "Capgemini",
+    "url": "https://www.naukri.com/job-listings-urgent-hiring-for-avionics-software-developer-do178-capgemini-bengaluru-2-to-7-years-171226035853",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226035590",
+    "date": "2026-12-17",
+    "time": "6:45:00 pm",
+    "title": "Python Fullstack Developer",
+    "company": "NovoTree Minds Consulting",
+    "url": "https://www.naukri.com/job-listings-python-fullstack-developer-novotree-minds-consulting-bengaluru-3-to-8-years-171226035590",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226035206",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226034516",
+    "date": "2026-12-17",
+    "time": "6:45:17 pm",
+    "title": "Hiring Python genAI Developer",
+    "company": "Teamware Solutions",
+    "url": "https://www.naukri.com/job-listings-hiring-python-genai-developer-teamware-solutions-bengaluru-3-to-6-years-171226034516",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226032199",
+    "date": "2026-12-17",
+    "time": "6:45:25 pm",
+    "title": "AGENTIC ENGINEER - Node.js",
+    "company": "Happiest Minds Technologies",
+    "url": "https://www.naukri.com/job-listings-agentic-engineer-node-js-happiest-minds-technologies-bengaluru-1-to-3-years-171226032199",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226930447",
+    "date": "2026-12-17",
+    "time": "6:45:31 pm",
+    "title": "Platform Engineer-Digital Automation & AI",
+    "company": "Cargill Business Services India Private Limited",
+    "url": "https://www.naukri.com/job-listings-171226930447",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
