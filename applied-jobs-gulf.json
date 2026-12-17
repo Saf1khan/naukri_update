@@ -3724,7 +3724,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/software-testing-engineer-jobs-in-manama-bahrain-in-menamoney-1-to-6-years-n-cd-40006274-jid-151226500610",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 day ago"
+    "recruiterStatus": "System Matched 2 days ago"
   },
   {
     "id": "151226500605",
@@ -3735,7 +3735,7 @@
     "location": "Manama - Bahrain",
     "url": "https://www.naukrigulf.com/front-end-software-developer-jobs-in-manama-bahrain-in-menamoney-2-to-7-years-n-cd-40006274-jid-151226500605",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 day ago"
+    "recruiterStatus": "System Matched 2 days ago"
   },
   {
     "id": "291126000029",
@@ -4103,7 +4103,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/devops-engineer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-171226500159",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 26 minutes ago"
+    "recruiterStatus": "Application Submitted 1 hour ago"
   },
   {
     "id": "171226500472",
@@ -4114,7 +4114,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/data-engineer-jobs-in-doha-qatar-in-midis-group-1-to-3-years-n-cd-10001626-jid-171226500472",
     "status": "applied",
-    "recruiterStatus": "System Matched 22 minutes ago"
+    "recruiterStatus": "System Matched 1 hour ago"
   },
   {
     "id": "171226000023",
@@ -4129,6 +4129,12 @@
   },
   {
     "id": "041226500085",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "161226500961",
     "date": "2026-12-17",
     "status": "skipped",
     "reason": "unconfirmed"

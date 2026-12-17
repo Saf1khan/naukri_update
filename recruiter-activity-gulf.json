@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-17 10:29:36 pm IST",
+  "lastSyncedAt": "2026-12-17 11:40:04 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -24,19 +24,49 @@
       "title": "Data Engineer",
       "company": "Midis Group",
       "location": "Doha - Qatar",
-      "recruiterStatus": "System Matched 22 minutes ago"
+      "recruiterStatus": "System Matched 1 hour ago"
     },
     {
       "title": "Devops Engineer",
       "company": "Valuelabs",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 26 minutes ago"
+      "recruiterStatus": "Application Submitted 1 hour ago"
     },
     {
       "title": "QA QC Engineer",
       "company": "KEC International",
       "location": "Saudi Arabia - Saudi Arabia",
       "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Presales Engineer (Network Security & Cybersecurity)",
+      "company": "OSI Global It Distribution",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Backend Developer",
+      "company": "BPN Cyber Security L.L.C.",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Front-end Software Developer",
+      "company": "MenaMoney",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "System Matched 2 days ago"
+    },
+    {
+      "title": "Software Testing Engineer",
+      "company": "MenaMoney",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "System Matched 2 days ago"
+    },
+    {
+      "title": "IT Presales Engineer",
+      "company": "Visions Creators for IT",
+      "location": "Dammam , Al Khobar - Saudi Arabia",
+      "recruiterStatus": "Application Summary Viewed Today"
     }
   ]
 }
