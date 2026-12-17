@@ -18075,5 +18075,92 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "171226036603",
+    "date": "2026-12-17",
+    "time": "8:10:15 pm",
+    "title": "Compiler Validation Engineer",
+    "company": "Advanced Micro Devices (AMD)",
+    "url": "https://www.naukri.com/job-listings-compiler-validation-engineer-advanced-micro-devices-amd-bengaluru-2-to-7-years-171226036603",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226036431",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226037308",
+    "date": "2026-12-17",
+    "time": "8:10:34 pm",
+    "title": "Junior Automation Engineer",
+    "company": "Databeat",
+    "url": "https://www.naukri.com/job-listings-junior-automation-engineer-databeat-hyderabad-1-to-3-years-171226037308",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "171226037277",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226037135",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226036820",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226036812",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226036808",
+    "date": "2026-12-17",
+    "time": "8:11:16 pm",
+    "title": "AI-Enabled Full Stack Developer",
+    "company": "Integration Developer Network Pvt. Ltd.",
+    "url": "https://www.naukri.com/job-listings-ai-enabled-full-stack-developer-ramsons-visakhapatnam-3-to-3-years-171226036808",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Visakhapatnam"
+  },
+  {
+    "id": "171226035120",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161126507516",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "161126506361",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226502281",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]

@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 6:45:37 pm IST",
+  "lastSyncedAt": "2026-12-17 8:19:18 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1782
+    "recruiterActionsOnApplies": 306,
+    "totalApplies90Days": 1780
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "171226036808",
+      "title": "AI-Enabled Full Stack Developer",
+      "company": "Ramsons",
+      "location": "Visakhapatnam",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 20:11:13"
+    },
+    {
+      "jobId": "171226037308",
+      "title": "Junior Automation Engineer",
+      "company": "Databeat",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 20:10:31"
+    },
+    {
+      "jobId": "171226036603",
+      "title": "Compiler Validation Engineer",
+      "company": "Advanced Micro Devices (AMD)",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 20:10:12"
+    },
+    {
+      "jobId": "111126034885",
+      "title": "Private Equity Operations Strategist",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-11 23:57:31"
+    },
+    {
+      "jobId": "191126035869",
+      "title": "Back End Engineer",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-20 00:46:00"
+    },
     {
       "jobId": "171226930447",
       "title": "Platform Engineer-Digital Automation & AI",
@@ -47,46 +87,6 @@
       "location": "Hyderabad",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-17 16:47:48"
-    },
-    {
-      "jobId": "171226025779",
-      "title": "Associate AI/ML Engineer",
-      "company": "Careernet",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 16:47:34"
-    },
-    {
-      "jobId": "171226024432",
-      "title": "Back End Developer",
-      "company": "Claimfriendy",
-      "location": "New Delhi",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 15:33:25"
-    },
-    {
-      "jobId": "171226024851",
-      "title": "Fullstack Engineer",
-      "company": "Operforce Ai",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 15:33:19"
-    },
-    {
-      "jobId": "171226023378",
-      "title": "Production Engineer",
-      "company": "Clover Infotech",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 15:32:28"
-    },
-    {
-      "jobId": "220426000193",
-      "title": "Urgent Opening - Software Engineers - For Canada, Australia, & Europe",
-      "company": "Elite Overseas Consulting",
-      "location": "Australia, Canada",
-      "recruiterStatus": "Shortlisted",
-      "modifiedDate": "2026-12-17 12:07:42"
     }
   ]
 }
