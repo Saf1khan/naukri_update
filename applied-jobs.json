@@ -17928,5 +17928,94 @@
     "url": "https://www.naukri.com/job-listings-embedded-engineer-atk-human-capital-consultants-mumbai-1-to-5-years-171226024041",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226026672",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226026349",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226025779",
+    "date": "2026-12-17",
+    "time": "4:47:37 pm",
+    "title": "Associate AI/ML Engineer",
+    "company": "Careernet",
+    "url": "https://www.naukri.com/job-listings-associate-ai-ml-engineer-careernet-bengaluru-1-to-3-years-171226025779",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226026118",
+    "date": "2026-12-17",
+    "time": "4:47:50 pm",
+    "title": "Nodejs Developer",
+    "company": "Client of Sampoorna Consultants Pvt. Ltd",
+    "url": "https://www.naukri.com/job-listings-nodejs-developer-sampoorna-consultants-hyderabad-2-to-4-years-171226026118",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "171226028199",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226028102",
+    "date": "2026-12-17",
+    "time": "4:48:09 pm",
+    "title": "Automation Engineer",
+    "company": "Academian India",
+    "url": "https://www.naukri.com/job-listings-automation-engineer-academian-india-pune-2-to-5-years-171226028102",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226027836",
+    "date": "2026-12-17",
+    "time": "4:48:15 pm",
+    "title": "DevOps & Hybrid Infrastructure Engineer",
+    "company": "Leading Client",
+    "url": "https://www.naukri.com/job-listings-devops-hybrid-infrastructure-engineer-aj-solutions-chennai-3-to-5-years-171226027836",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "171226027734",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "150726020682",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226027223",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226026676",
+    "date": "2026-12-17",
+    "time": "4:48:39 pm",
+    "title": "Artificial Intelligence Engineer",
+    "company": "Comzent Technologies",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-comzent-technologies-mumbai-2-to-4-years-171226026676",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
