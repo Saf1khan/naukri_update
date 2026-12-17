@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 1:41:38 am IST",
+  "lastSyncedAt": "2026-12-17 3:33:43 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1801
+    "recruiterActionsOnApplies": 307,
+    "totalApplies90Days": 1786
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "171226024432",
+      "title": "Back End Developer",
+      "company": "Claimfriendy",
+      "location": "New Delhi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 15:33:25"
+    },
+    {
+      "jobId": "171226024851",
+      "title": "Fullstack Engineer",
+      "company": "Operforce Ai",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 15:33:19"
+    },
+    {
+      "jobId": "171226023378",
+      "title": "Production Engineer",
+      "company": "Clover Infotech",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-17 15:32:28"
+    },
+    {
+      "jobId": "220426000193",
+      "title": "Urgent Opening - Software Engineers - For Canada, Australia, & Europe",
+      "company": "Elite Overseas Consulting",
+      "location": "Australia, Canada",
+      "recruiterStatus": "Shortlisted",
+      "modifiedDate": "2026-12-17 12:07:42"
+    },
+    {
+      "jobId": "201126000317",
+      "title": "Junior Software Engineer",
+      "company": "Master Chains N Jewels",
+      "location": "Mumbai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-20 21:38:16"
+    },
+    {
+      "jobId": "231026033603",
+      "title": "Software Developer",
+      "company": "Talentstream",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-17 10:56:07"
+    },
     {
       "jobId": "161226939990",
       "title": "Game Developer",
@@ -39,54 +87,6 @@
       "location": "Delhi / NCR",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-17 00:56:29"
-    },
-    {
-      "jobId": "161226042947",
-      "title": "Dot Net Developer",
-      "company": "Estrive Consulting",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 00:06:47"
-    },
-    {
-      "jobId": "261026024629",
-      "title": "Senior Full Stack Engineer",
-      "company": "Seacross Recruitment Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-26 18:43:54"
-    },
-    {
-      "jobId": "141226028907",
-      "title": "QA QC Engineer",
-      "company": "KEC International",
-      "location": "Saudi Arabia, United Arab Emirates",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-16 21:30:41"
-    },
-    {
-      "jobId": "161226035338",
-      "title": "Devops Engineer",
-      "company": "Info Edge",
-      "location": "Ahmedabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-16 21:16:52"
-    },
-    {
-      "jobId": "161226041044",
-      "title": "Fullstack Developer",
-      "company": "Artivo Surfaces",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-16 21:11:06"
-    },
-    {
-      "jobId": "161226040909",
-      "title": "Assistant Engineer - QC  Female    Cement Industry Preferred",
-      "company": "Jsw Group",
-      "location": "Nandyal",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-16 20:05:48"
     }
   ]
 }

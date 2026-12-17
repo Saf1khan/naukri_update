@@ -17128,7 +17128,7 @@
     "company": "Elite Overseas Consulting",
     "url": "https://www.naukri.com/job-listings-urgent-opening-software-engineers-for-canada-australia-europe-elite-overseas-consulting-australia-canada-other-international-3-to-8-years-220426000193",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Shortlisted",
     "location": "Australia, Canada"
   },
   {
@@ -17785,5 +17785,148 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "171226025108",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226024956",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "091226042415",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226024806",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226024766",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226024582",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226024009",
+    "date": "2026-12-17",
+    "time": "3:32:17 pm",
+    "title": "Audio Test Engineer",
+    "company": "MANEVA CONSULTING PRIVATE LIMITED",
+    "url": "https://www.naukri.com/job-listings-audio-test-engineer-maneva-consulting-bengaluru-3-to-8-years-171226024009",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "171226023962",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226023378",
+    "date": "2026-12-17",
+    "time": "3:32:31 pm",
+    "title": "Production Engineer",
+    "company": "Clover Infotech",
+    "url": "https://www.naukri.com/job-listings-production-engineer-clover-infotech-bengaluru-3-to-8-years-171226023378",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "171226023270",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226021951",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "171226921238",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226921007",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226920693",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226920626",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226920575",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226025313",
+    "date": "2026-12-17",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "171226024851",
+    "date": "2026-12-17",
+    "time": "3:33:21 pm",
+    "title": "Fullstack Engineer",
+    "company": "Operforce Ai",
+    "url": "https://www.naukri.com/job-listings-fullstack-engineer-operforce-ai-pune-1-to-2-years-171226024851",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "171226024432",
+    "date": "2026-12-17",
+    "time": "3:33:27 pm",
+    "title": "Back End Developer",
+    "company": "Claimfriendy",
+    "url": "https://www.naukri.com/job-listings-back-end-developer-claimfriendy-new-delhi-2-to-5-years-171226024432",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "New Delhi"
+  },
+  {
+    "id": "171226024041",
+    "date": "2026-12-17",
+    "time": "3:33:37 pm",
+    "title": "Embedded Engineer",
+    "company": "Electronics Devices Worldwide Pvt. Ltd",
+    "url": "https://www.naukri.com/job-listings-embedded-engineer-atk-human-capital-consultants-mumbai-1-to-5-years-171226024041",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
