@@ -18530,5 +18530,99 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Noida"
+  },
+  {
+    "id": "181226029442",
+    "date": "2026-12-18",
+    "time": "7:57:24 pm",
+    "title": "SDE FULL STACK Developer",
+    "company": "Talent Corner HR Services",
+    "url": "https://www.naukri.com/job-listings-sde-full-stack-developer-talent-corner-hr-services-bengaluru-1-to-4-years-181226029442",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "181226029209",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226030163",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "181226029415",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226029407",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226029300",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "310726013776",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031226024886",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226505107",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226505839",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226505828",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226505574",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226505958",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "041226022361",
+    "date": "2026-12-18",
+    "time": "8:05:50 pm",
+    "title": "Java Developer",
+    "company": "Jarus Technologies",
+    "url": "https://www.naukri.com/job-listings-java-developer-jarus-technologies-hyderabad-3-to-5-years-041226022361",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
   }
 ]
