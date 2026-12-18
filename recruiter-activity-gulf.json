@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-18 7:00:51 pm IST",
+  "lastSyncedAt": "2026-12-18 8:32:22 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,24 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Application Security Specialist",
+      "company": "Deerak Solutions",
+      "location": "Muscat - Oman",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Electronics Engineer",
+      "company": "Eagle Security Systems LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Structural Design Engineer",
+      "company": "CRCEG MIDDLE EAST CONTRACTING (Br of CHINA RAILWAY CONSTRUCTION ENGINEERING GROU",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Cyber Security and Threat Monitoring Specialist-SOC",
       "company": "Infinites Hr Services Pune",
@@ -49,24 +67,6 @@
       "company": "BPN Cyber Security L.L.C.",
       "location": "Dubai - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Front-end Software Developer",
-      "company": "MenaMoney",
-      "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched 2 days ago"
-    },
-    {
-      "title": "Software Testing Engineer",
-      "company": "MenaMoney",
-      "location": "Manama - Bahrain",
-      "recruiterStatus": "System Matched 2 days ago"
-    },
-    {
-      "title": "IT Presales Engineer",
-      "company": "Visions Creators for IT",
-      "location": "Dammam , Al Khobar - Saudi Arabia",
-      "recruiterStatus": "Application Summary Viewed 1 day ago"
     }
   ]
 }
