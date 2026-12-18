@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-18 4:22:25 pm IST",
+  "lastSyncedAt": "2026-12-18 6:30:11 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1790
+    "totalApplies90Days": 1794
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "181226028760",
+      "title": "Data Engineer",
+      "company": "Sengar Consultancy",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 18:30:03"
+    },
+    {
+      "jobId": "181226927373",
+      "title": "AI - Design & Management Engineer (AIDME) Freshers",
+      "company": "Interface Infosys",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 18:26:25"
+    },
+    {
+      "jobId": "181226027756",
+      "title": "ASP.NET Developer",
+      "company": "Vidya Online",
+      "location": "New Delhi, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 18:24:20"
+    },
+    {
+      "jobId": "181226028094",
+      "title": "Developer Specialist- Front End",
+      "company": "Teknuova",
+      "location": "Hyderabad, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 18:23:01"
+    },
     {
       "jobId": "181226923617",
       "title": "AI Developer",
@@ -55,38 +87,6 @@
       "location": "Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-18 15:20:00"
-    },
-    {
-      "jobId": "181226021771",
-      "title": "Front End Developer(Fresher To 1 Year)",
-      "company": "RAC It Solutions",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 15:19:44"
-    },
-    {
-      "jobId": "171226025779",
-      "title": "Associate AI/ML Engineer",
-      "company": "Careernet",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-17 16:47:34"
-    },
-    {
-      "jobId": "171226933914",
-      "title": "Software Engineer",
-      "company": "Bajaj Finance Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 21:23:01"
-    },
-    {
-      "jobId": "171226933915",
-      "title": "Software Engineer",
-      "company": "Bajaj Finance Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 21:22:55"
     }
   ]
 }

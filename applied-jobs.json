@@ -18392,5 +18392,143 @@
     "url": "https://www.naukri.com/job-listings-hiring-for-full-stack-developer-loc-gurgaon-hyperdart-technologies-gurugram-3-to-6-years-180919001623",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "181226028263",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "181226028094",
+    "date": "2026-12-18",
+    "time": "6:23:04 pm",
+    "title": "Developer Specialist- Front End",
+    "company": "Teknuova",
+    "url": "https://www.naukri.com/job-listings-developer-specialist-front-end-teknuova-hyderabad-bengaluru-3-to-8-years-181226028094",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru"
+  },
+  {
+    "id": "181226027943",
+    "date": "2026-12-18",
+    "time": "6:23:12 pm",
+    "title": "Hiring Developer (C++ with QT)- Bangalore",
+    "company": "Larsen & Toubro (L&T)",
+    "url": "https://www.naukri.com/job-listings-hiring-developer-c-with-qt-bangalore-larsen-toubro-l-t-bengaluru-3-to-5-years-181226027943",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "181226027567",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226028163",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226028103",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226028069",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226027756",
+    "date": "2026-12-18",
+    "time": "6:24:22 pm",
+    "title": "ASP.NET Developer",
+    "company": "Vidya Online",
+    "url": "https://www.naukri.com/job-listings-asp-net-developer-vidya-online-new-delhi-delhi-ncr-1-to-3-years-181226027756",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "New Delhi, Delhi / NCR"
+  },
+  {
+    "id": "181226026306",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226026002",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "181226927373",
+    "date": "2026-12-18",
+    "time": "6:26:26 pm",
+    "title": "AI - Design & Management Engineer (AIDME) Freshers",
+    "company": "Interface Infosys",
+    "url": "https://www.naukri.com/job-listings-ai-design-management-engineer-aidme-freshers-interface-infosys-bengaluru-1-to-3-years-181226927373",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "181226503459",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226503279",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226504135",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "121224502854",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226501607",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226028765",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226028760",
+    "date": "2026-12-18",
+    "time": "6:30:05 pm",
+    "title": "Data Engineer",
+    "company": "Sengar Consultancy",
+    "url": "https://www.naukri.com/job-listings-data-engineer-sengar-consultancy-noida-0-to-1-years-181226028760",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Noida"
   }
 ]
