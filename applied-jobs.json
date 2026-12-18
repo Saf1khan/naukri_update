@@ -17949,7 +17949,7 @@
     "company": "Careernet",
     "url": "https://www.naukri.com/job-listings-associate-ai-ml-engineer-careernet-bengaluru-1-to-3-years-171226025779",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -18195,5 +18195,106 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "181226921458",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "181226020035",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "181226021037",
+    "date": "2026-12-18",
+    "time": "3:19:34 pm",
+    "title": "Java Developer",
+    "company": "ENH iSecure",
+    "url": "https://www.naukri.com/job-listings-java-developer-enh-isecure-hyderabad-2-to-3-years-181226021037",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "181226021771",
+    "date": "2026-12-18",
+    "time": "3:19:47 pm",
+    "title": "Front End Developer(Fresher To 1 Year)",
+    "company": "RAC It Solutions",
+    "url": "https://www.naukri.com/job-listings-front-end-developer-fresher-to-1-year-rac-it-solutions-mumbai-0-to-1-years-181226021771",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
+  },
+  {
+    "id": "181226021637",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226021178",
+    "date": "2026-12-18",
+    "time": "3:20:02 pm",
+    "title": "Intern - Hardware engineer",
+    "company": "Van Lent Systems",
+    "url": "https://www.naukri.com/job-listings-intern-hardware-engineer-van-lent-systems-pune-0-to-1-years-181226021178",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "181226921369",
+    "date": "2026-12-18",
+    "time": "3:21:51 pm",
+    "title": "Gainsight Engineer",
+    "company": "Commvault",
+    "url": "https://www.naukri.com/job-listings-gainsight-engineer-commvault-systems-india-private-limited-bengaluru-1-to-3-years-181226921369",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "041226020502",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226011358",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221026010347",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "161226019036",
+    "date": "2026-12-18",
+    "time": "3:23:41 pm",
+    "title": "Developer",
+    "company": "Scoto Systec",
+    "url": "https://www.naukri.com/job-listings-developer-scoto-systec-coimbatore-0-to-1-years-161226019036",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]

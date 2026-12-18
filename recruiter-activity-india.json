@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-17 9:23:10 pm IST",
+  "lastSyncedAt": "2026-12-18 3:23:47 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 306,
-    "totalApplies90Days": 1783
+    "recruiterActionsOnApplies": 307,
+    "totalApplies90Days": 1786
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "181226921369",
+      "title": "Gainsight Engineer",
+      "company": "CommVault Systems (India) Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 15:21:49"
+    },
+    {
+      "jobId": "181226021178",
+      "title": "Intern - Hardware engineer",
+      "company": "Van Lent Systems",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 15:20:00"
+    },
+    {
+      "jobId": "181226021771",
+      "title": "Front End Developer(Fresher To 1 Year)",
+      "company": "RAC It Solutions",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 15:19:44"
+    },
+    {
+      "jobId": "171226025779",
+      "title": "Associate AI/ML Engineer",
+      "company": "Careernet",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-17 16:47:34"
+    },
     {
       "jobId": "171226933914",
       "title": "Software Engineer",
@@ -55,38 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-17 20:10:12"
-    },
-    {
-      "jobId": "111126034885",
-      "title": "Private Equity Operations Strategist",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-11 23:57:31"
-    },
-    {
-      "jobId": "191126035869",
-      "title": "Back End Engineer",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-20 00:46:00"
-    },
-    {
-      "jobId": "171226930447",
-      "title": "Platform Engineer-Digital Automation & AI",
-      "company": "Cargill Business Services India Private Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 18:45:29"
-    },
-    {
-      "jobId": "171226034516",
-      "title": "Hiring Python genAI Developer",
-      "company": "Teamware Solutions",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 18:45:14"
     }
   ]
 }
