@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-18 8:06:18 pm IST",
+  "lastSyncedAt": "2026-12-18 9:22:26 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1796
+    "totalApplies90Days": 1798
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "181226030773",
+      "title": "Fullstack Developer and Client Support",
+      "company": "Kyrocare Healthtech",
+      "location": "Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 21:14:40"
+    },
+    {
+      "jobId": "181226030414",
+      "title": "Embedded Firmware Developer",
+      "company": "Fusion Software Solutions",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 21:14:25"
+    },
     {
       "jobId": "041226022361",
       "title": "Java Developer",
@@ -71,22 +87,6 @@
       "location": "Bengaluru, Noida",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-18 16:21:55"
-    },
-    {
-      "jobId": "181226022395",
-      "title": "Fullstack Developer",
-      "company": "Vibry Business Solutions",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 16:21:37"
-    },
-    {
-      "jobId": "181226023867",
-      "title": "Fullstack Software Engineer (Sr)",
-      "company": "InterviewPanel",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 16:21:16"
     }
   ]
 }

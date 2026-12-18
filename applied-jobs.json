@@ -18624,5 +18624,34 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad"
+  },
+  {
+    "id": "181226030518",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "181226030414",
+    "date": "2026-12-18",
+    "time": "9:14:27 pm",
+    "title": "Embedded Firmware Developer",
+    "company": "Fusion Software Solutions Pvt, Ltd.",
+    "url": "https://www.naukri.com/job-listings-embedded-firmware-developer-fusion-software-solutions-hyderabad-3-to-5-years-181226030414",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "181226030773",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226030632",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]
