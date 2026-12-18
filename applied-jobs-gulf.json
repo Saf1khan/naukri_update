@@ -3707,7 +3707,7 @@
     "location": "Dammam , Al Khobar - Saudi Arabia",
     "url": "https://www.naukrigulf.com/it-presales-engineer-jobs-in-dammam-saudi-arabia-in-visions-creators-for-it-2-to-4-years-n-cd-385753-jid-141226000220",
     "status": "applied",
-    "recruiterStatus": "Application Summary Viewed Today"
+    "recruiterStatus": "Application Summary Viewed 1 day ago"
   },
   {
     "id": "151226500410",
@@ -3908,7 +3908,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/backend-developer-jobs-in-dubai-uae-in-bpn-cyber-security-l-l-c-2-to-8-years-n-cd-324477-jid-161226000092",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "161226500177",
@@ -3919,7 +3919,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/presales-engineer-jobs-in-dubai-uae-in-osi-global-it-distribution-0-to-5-years-n-cd-20010126-jid-161226500177",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "251026000036",
@@ -3936,7 +3936,7 @@
     "location": "Saudi Arabia - Saudi Arabia",
     "url": "https://www.naukrigulf.com/qa-qc-engineer-jobs-in-saudi-arabia-in-kec-international-0-to-5-years-n-cd-20010126-jid-161226500311",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "291126000029",
@@ -4103,7 +4103,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/devops-engineer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-171226500159",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 hour ago"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "171226500472",
@@ -4114,7 +4114,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/data-engineer-jobs-in-doha-qatar-in-midis-group-1-to-3-years-n-cd-10001626-jid-171226500472",
     "status": "applied",
-    "recruiterStatus": "System Matched 1 hour ago"
+    "recruiterStatus": "System Matched Today"
   },
   {
     "id": "171226000023",
@@ -4125,7 +4125,7 @@
     "location": "Abu Dhabi - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/associate-engineer-elv-jobs-in-abu-dhabi-uae-in-sibca-electronic-equipment-company-limited-2-to-6-years-n-cd-200495-jid-171226000023",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "041226500085",
@@ -4255,6 +4255,24 @@
   },
   {
     "id": "151226500410",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "181026000193",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-18",
     "status": "skipped",
     "reason": "unconfirmed"
