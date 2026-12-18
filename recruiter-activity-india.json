@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-18 3:23:47 pm IST",
+  "lastSyncedAt": "2026-12-18 4:22:25 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1786
+    "totalApplies90Days": 1790
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "181226923617",
+      "title": "AI Developer",
+      "company": "Shashwath Solution",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 16:22:04"
+    },
+    {
+      "jobId": "181226024435",
+      "title": "Dot Net Developer",
+      "company": "Aliqan Services",
+      "location": "Bengaluru, Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 16:21:55"
+    },
+    {
+      "jobId": "181226022395",
+      "title": "Fullstack Developer",
+      "company": "Vibry Business Solutions",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 16:21:37"
+    },
+    {
+      "jobId": "181226023867",
+      "title": "Fullstack Software Engineer (Sr)",
+      "company": "InterviewPanel",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-18 16:21:16"
+    },
     {
       "jobId": "181226921369",
       "title": "Gainsight Engineer",
@@ -55,38 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-17 21:22:55"
-    },
-    {
-      "jobId": "171226038147",
-      "title": "Java Developer",
-      "company": "Datamatics",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 21:17:32"
-    },
-    {
-      "jobId": "171226036808",
-      "title": "AI-Enabled Full Stack Developer",
-      "company": "Ramsons",
-      "location": "Visakhapatnam",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 20:11:13"
-    },
-    {
-      "jobId": "171226037308",
-      "title": "Junior Automation Engineer",
-      "company": "Databeat",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 20:10:31"
-    },
-    {
-      "jobId": "171226036603",
-      "title": "Compiler Validation Engineer",
-      "company": "Advanced Micro Devices (AMD)",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-17 20:10:12"
     }
   ]
 }

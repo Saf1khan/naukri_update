@@ -18296,5 +18296,101 @@
     "url": "https://www.naukri.com/job-listings-developer-scoto-systec-coimbatore-0-to-1-years-161226019036",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "151226026695",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "151226027287",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "151226038018",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "181226023867",
+    "date": "2026-12-18",
+    "time": "4:21:18 pm",
+    "title": "Fullstack Software Engineer (Sr)",
+    "company": "Confidential IT Services Company",
+    "url": "https://www.naukri.com/job-listings-fullstack-software-engineer-sr-interviewpanel-bengaluru-1-to-6-years-181226023867",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "181226023474",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226023092",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226022669",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181226022395",
+    "date": "2026-12-18",
+    "time": "4:21:39 pm",
+    "title": "Fullstack Developer",
+    "company": "Vibry Business Solutions",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-vibry-business-solutions-hyderabad-chennai-bengaluru-0-to-0-years-181226022395",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "181226024435",
+    "date": "2026-12-18",
+    "time": "4:21:58 pm",
+    "title": "Dot Net Developer",
+    "company": "Aliqan Services",
+    "url": "https://www.naukri.com/job-listings-dot-net-developer-aliqan-services-noida-bengaluru-1-to-3-years-181226024435",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Noida"
+  },
+  {
+    "id": "181226923617",
+    "date": "2026-12-18",
+    "time": "4:22:07 pm",
+    "title": "AI Developer",
+    "company": "Shashwath Solution",
+    "url": "https://www.naukri.com/job-listings-ai-developer-shashwath-solution-noida-3-to-5-years-181226923617",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Noida"
+  },
+  {
+    "id": "181226023451",
+    "date": "2026-12-18",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "180919001623",
+    "date": "2026-12-18",
+    "time": "4:22:19 pm",
+    "title": "Hiring For Full Stack Developer || Loc - Gurgaon ||",
+    "company": "Hyperdart Technologies",
+    "url": "https://www.naukri.com/job-listings-hiring-for-full-stack-developer-loc-gurgaon-hyperdart-technologies-gurugram-3-to-6-years-180919001623",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
