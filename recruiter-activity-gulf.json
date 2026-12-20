@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-20 4:36:07 pm IST",
+  "lastSyncedAt": "2026-12-20 6:31:20 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,18 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Quality Control Engineer",
+      "company": "Diyar United Company",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Freelancer",
+      "location": "Al Ain , Ajman , Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
     {
       "title": "Network Security Engineer",
       "company": "Sightspectrum",
@@ -25,48 +37,6 @@
       "company": "ALMAZARE ALWATANIYA AGRICULTURAL PROJECTS MANAGEMENT - L.L.C - S.P.C",
       "location": "Al Ain - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted"
-    },
-    {
-      "title": "Application Security Specialist",
-      "company": "Deerak Solutions",
-      "location": "Muscat - Oman",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Electronics Engineer",
-      "company": "Eagle Security Systems LLC",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Structural Design Engineer",
-      "company": "CRCEG MIDDLE EAST CONTRACTING (Br of CHINA RAILWAY CONSTRUCTION ENGINEERING GROU",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Cyber Security and Threat Monitoring Specialist-SOC",
-      "company": "Infinites Hr Services Pune",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Associate Engineer – ELV",
-      "company": "SIBCA ELECTRONIC EQUIPMENT COMPANY LIMITED",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Midis Group",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "System Matched 2 days ago"
-    },
-    {
-      "title": "Devops Engineer",
-      "company": "Valuelabs",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 2 days ago"
     }
   ]
 }
