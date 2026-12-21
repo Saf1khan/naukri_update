@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-18 9:22:26 pm IST",
+  "lastSyncedAt": "2026-12-21 4:22:30 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 307,
-    "totalApplies90Days": 1798
+    "recruiterActionsOnApplies": 301,
+    "totalApplies90Days": 1760
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "181226030773",
-      "title": "Fullstack Developer and Client Support",
-      "company": "Kyrocare Healthtech",
-      "location": "Delhi / NCR",
+      "jobId": "211226014419",
+      "title": "Software Engineer",
+      "company": "Indus Valley Partners",
+      "location": "Mumbai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 21:14:40"
+      "modifiedDate": "2026-12-21 16:22:21"
     },
     {
-      "jobId": "181226030414",
-      "title": "Embedded Firmware Developer",
-      "company": "Fusion Software Solutions",
+      "jobId": "211226014743",
+      "title": "MERN Stack Developer Intern",
+      "company": "RAM Sagar Tiwari",
+      "location": "New Delhi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-21 16:22:16"
+    },
+    {
+      "jobId": "211226013364",
+      "title": "Software Engineer",
+      "company": "Indium Software",
       "location": "Hyderabad",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 21:14:25"
+      "modifiedDate": "2026-12-21 16:20:38"
     },
     {
-      "jobId": "041226022361",
-      "title": "Java Developer",
-      "company": "Jarus Technologies",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 20:05:48"
-    },
-    {
-      "jobId": "181226029442",
-      "title": "SDE FULL STACK Developer",
-      "company": "Talent Corner Hr Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 19:57:21"
-    },
-    {
-      "jobId": "181226028760",
-      "title": "Data Engineer",
-      "company": "Sengar Consultancy",
-      "location": "Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 18:30:03"
-    },
-    {
-      "jobId": "181226927373",
-      "title": "AI - Design & Management Engineer (AIDME) Freshers",
-      "company": "Interface Infosys",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 18:26:25"
-    },
-    {
-      "jobId": "181226027756",
-      "title": "ASP.NET Developer",
-      "company": "Vidya Online",
-      "location": "New Delhi, Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 18:24:20"
-    },
-    {
-      "jobId": "181226028094",
-      "title": "Developer Specialist- Front End",
-      "company": "Teknuova",
+      "jobId": "211226912020",
+      "title": "Data Scientist/Machine Learning/NLP/AI",
+      "company": "Jero Technologies",
       "location": "Hyderabad, Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 18:23:01"
+      "modifiedDate": "2026-12-21 16:20:22"
     },
     {
-      "jobId": "181226923617",
-      "title": "AI Developer",
-      "company": "Shashwath Solution",
-      "location": "Noida",
+      "jobId": "111126011096",
+      "title": "Software Developer",
+      "company": "BAeHAL ",
+      "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 16:22:04"
+      "modifiedDate": "2026-12-21 16:20:08"
     },
     {
-      "jobId": "181226024435",
-      "title": "Dot Net Developer",
-      "company": "Aliqan Services",
-      "location": "Bengaluru, Noida",
+      "jobId": "010926037195",
+      "title": "Mern Stack Developer",
+      "company": "Damco Solutions",
+      "location": "Bengaluru, Pune",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-18 16:21:55"
+      "modifiedDate": "2026-12-21 16:20:00"
+    },
+    {
+      "jobId": "011026033699",
+      "title": "Robotic Trainer",
+      "company": "Metabook Xr",
+      "location": "Udupi",
+      "recruiterStatus": "Contact Viewed",
+      "modifiedDate": "2026-12-11 17:34:49"
+    },
+    {
+      "jobId": "281026007354",
+      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
+      "company": "Gratitude India",
+      "location": "Bengaluru, Thane, Mumbai (All Areas)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-13 20:11:28"
+    },
+    {
+      "jobId": "161226011130",
+      "title": "Oracle Hyperion Technical Consultant- Work from office- Doha",
+      "company": "Digile Technologies",
+      "location": "Qatar",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-20 16:36:25"
+    },
+    {
+      "jobId": "181226024891",
+      "title": "Junior & Senior AI/ML Engineer",
+      "company": "Acyuta Technologies",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-20 00:40:07"
     }
   ]
 }

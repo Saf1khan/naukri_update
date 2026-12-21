@@ -18653,5 +18653,114 @@
     "date": "2026-12-18",
     "status": "skipped",
     "reason": "no_apply_button"
+  },
+  {
+    "id": "010926037195",
+    "date": "2026-12-21",
+    "time": "4:20:03 pm",
+    "title": "Mern Stack Developer",
+    "company": "Damco Solutions",
+    "url": "https://www.naukri.com/job-listings-mern-stack-developer-damco-solutions-pune-bengaluru-2-to-5-years-010926037195",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Pune"
+  },
+  {
+    "id": "111126011096",
+    "date": "2026-12-21",
+    "time": "4:20:11 pm",
+    "title": "Software Developer",
+    "company": "BAeHAL",
+    "url": "https://www.naukri.com/job-listings-software-developer-baehal-bengaluru-2-to-3-years-111126011096",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "211226012242",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "211226912020",
+    "date": "2026-12-21",
+    "time": "4:20:25 pm",
+    "title": "Data Scientist/Machine Learning/NLP/AI",
+    "company": "Jero Technologies",
+    "url": "https://www.naukri.com/job-listings-data-scientist-machine-learning-nlp-ai-jero-technologies-hyderabad-bengaluru-bengaluru-hyderabad-3-to-6-years-211226912020",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru"
+  },
+  {
+    "id": "211226011487",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226013364",
+    "date": "2026-12-21",
+    "time": "4:20:40 pm",
+    "title": "Software Engineer",
+    "company": "Indium Software",
+    "url": "https://www.naukri.com/job-listings-software-engineer-indium-software-hyderabad-1-to-6-years-211226013364",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "211226014687",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226014539",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226014368",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226013969",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226011945",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226014133",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226014743",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226014419",
+    "date": "2026-12-21",
+    "time": "4:22:24 pm",
+    "title": "Software Engineer",
+    "company": "Indus Valley Partners",
+    "url": "https://www.naukri.com/job-listings-software-engineer-indus-valley-partners-mumbai-3-to-5-years-211226014419",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]
