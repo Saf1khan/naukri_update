@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-21 4:22:30 pm IST",
+  "lastSyncedAt": "2026-12-21 5:58:46 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 301,
-    "totalApplies90Days": 1760
+    "totalApplies90Days": 1757
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "211226003547",
+      "title": "Fullstack Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-21 17:58:37"
+    },
+    {
+      "jobId": "211226004156",
+      "title": "Web Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-21 17:58:31"
+    },
+    {
+      "jobId": "191226010600",
+      "title": "Software Engineer &  Developer Programmer",
+      "company": "Syntrex Technology",
+      "location": "Hyderabad, Bengaluru, Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-21 17:57:45"
+    },
+    {
+      "jobId": "211226019195",
+      "title": "Fullstack Developer",
+      "company": "Phiedge Talent Enhancers",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-21 17:54:33"
+    },
     {
       "jobId": "211226014419",
       "title": "Software Engineer",
@@ -55,38 +87,6 @@
       "location": "Bengaluru, Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-21 16:20:00"
-    },
-    {
-      "jobId": "011026033699",
-      "title": "Robotic Trainer",
-      "company": "Metabook Xr",
-      "location": "Udupi",
-      "recruiterStatus": "Contact Viewed",
-      "modifiedDate": "2026-12-11 17:34:49"
-    },
-    {
-      "jobId": "281026007354",
-      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
-      "company": "Gratitude India",
-      "location": "Bengaluru, Thane, Mumbai (All Areas)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-13 20:11:28"
-    },
-    {
-      "jobId": "161226011130",
-      "title": "Oracle Hyperion Technical Consultant- Work from office- Doha",
-      "company": "Digile Technologies",
-      "location": "Qatar",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-20 16:36:25"
-    },
-    {
-      "jobId": "181226024891",
-      "title": "Junior & Senior AI/ML Engineer",
-      "company": "Acyuta Technologies",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-20 00:40:07"
     }
   ]
 }

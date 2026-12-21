@@ -18762,5 +18762,101 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "211226020599",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226019767",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226019373",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226019272",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226019195",
+    "date": "2026-12-21",
+    "time": "5:54:36 pm",
+    "title": "Fullstack Developer",
+    "company": "PHIEDGE HR TECH PVT LTD",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-phiedge-talent-enhancers-pune-2-to-5-years-211226019195",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "211226019461",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "191226010600",
+    "date": "2026-12-21",
+    "time": "5:57:48 pm",
+    "title": "Software Engineer &  Developer Programmer",
+    "company": "Syntrex Technology",
+    "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010600",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Pune"
+  },
+  {
+    "id": "021226048885",
+    "date": "2026-12-21",
+    "time": "5:58:26 pm",
+    "title": "Node Js Developer",
+    "company": "L&T Technology Services(Intelliswift )",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-l-t-technology-services-intelliswift-bengaluru-3-to-8-years-021226048885",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "211226004156",
+    "date": "2026-12-21",
+    "time": "5:58:34 pm",
+    "title": "Web Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226004156",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "211226003547",
+    "date": "2026-12-21",
+    "time": "5:58:40 pm",
+    "title": "Fullstack Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226003547",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
   }
 ]
