@@ -18858,5 +18858,102 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "211226025200",
+    "date": "2026-12-21",
+    "time": "9:01:39 pm",
+    "title": "Backend Database Developer",
+    "company": "Dev-aashish Capitals",
+    "url": "https://www.naukri.com/job-listings-backend-database-developer-dev-aashish-capitals-bengaluru-1-to-3-years-211226025200",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "211226024682",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226024388",
+    "date": "2026-12-21",
+    "time": "9:01:51 pm",
+    "title": ".NET Full Stack Developer (CAE/CAD Applications)",
+    "company": "Jamco Interiors",
+    "url": "https://www.naukri.com/job-listings-net-full-stack-developer-cae-cad-applications-jamco-interiors-pune-bengaluru-3-to-6-years-211226024388",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Pune"
+  },
+  {
+    "id": "211226022515",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226025248",
+    "date": "2026-12-21",
+    "time": "9:02:16 pm",
+    "title": "Software Developer",
+    "company": "Cookmytech",
+    "url": "https://www.naukri.com/job-listings-software-developer-cookmytech-delhi-ncr-0-to-2-years-211226025248",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
+  },
+  {
+    "id": "211226024733",
+    "date": "2026-12-21",
+    "time": "9:02:25 pm",
+    "title": "Data Engineer | AWS, Python, Pyspark | 1-3 Yrs | Mumbai",
+    "company": "Bandhan Technologies Private Limited",
+    "url": "https://www.naukri.com/job-listings-data-engineer-aws-python-pyspark-1-3-yrs-mumbai-bandhan-technologies-private-limited-mumbai-all-areas-1-to-3-years-211226024733",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "211226024171",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226024602",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226024284",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "211226504389",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "201124513579",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "160725502606",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "240726506219",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]
