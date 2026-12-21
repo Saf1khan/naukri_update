@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-21 10:54:18 pm IST",
+  "lastSyncedAt": "2026-12-22 12:32:42 am IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 299,
-    "totalApplies90Days": 1748
+    "totalApplies90Days": 1750
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "211226026368",
+      "title": "Automation Engineer",
+      "company": "Incite Group",
+      "location": "Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 00:24:48"
+    },
+    {
+      "jobId": "111226014976",
+      "title": "Engineer",
+      "company": "Hema's Enterprises",
+      "location": "Kuwait",
+      "recruiterStatus": "Applied",
+      "modifiedDate": "2026-12-21 23:28:29"
+    },
     {
       "jobId": "211226026069",
       "title": "Front End Developer",
@@ -71,22 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-21 21:01:45"
-    },
-    {
-      "jobId": "211226003547",
-      "title": "Fullstack Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 17:58:37"
-    },
-    {
-      "jobId": "211226004156",
-      "title": "Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 17:58:31"
     }
   ]
 }

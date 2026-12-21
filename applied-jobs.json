@@ -19017,5 +19017,70 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Kolkata"
+  },
+  {
+    "id": "211226026061",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226022515",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226026368",
+    "date": "2026-12-22",
+    "time": "12:24:51 am",
+    "title": "Automation Engineer",
+    "company": "Himanshi Joon",
+    "url": "https://www.naukri.com/job-listings-automation-engineer-incite-group-delhi-ncr-0-to-3-years-211226026368",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
+  },
+  {
+    "id": "211226025919",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226025746",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "211226507395",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "211226503596",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "141226021652",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
