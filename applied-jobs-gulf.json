@@ -4450,7 +4450,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/oracle-hyperion-technical-consultant-jobs-in-doha-qatar-in-digile-technologies-0-to-5-years-n-cd-20010126-jid-171226500402",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 hour ago"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "161226500277",
@@ -4461,7 +4461,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/network-security-engineer-jobs-in-doha-qatar-in-sightspectrum-0-to-5-years-n-cd-20010126-jid-161226500277",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 hour ago"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "201226000055",
@@ -4472,7 +4472,7 @@
     "location": "Al Ain , Ajman , Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/web-developer-jobs-in-al-ain-uae-in-freelancer-2-to-3-years-n-cd-386201-jid-201226000055",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "101226000187",
@@ -4495,7 +4495,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/quality-control-engineer-jobs-in-al-kuwait-kuwait-in-diyar-united-company-1-to-3-years-n-cd-5242-jid-201226000007",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "291126000029",
@@ -4512,7 +4512,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dubai-uae-in-aliqan-services-0-to-5-years-n-cd-20010126-jid-211226500189",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "071126000077",
@@ -4624,6 +4624,29 @@
   },
   {
     "id": "101226000187",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301026500844",
+    "date": "2026-12-21",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "211226000301",
+    "date": "2026-12-21",
+    "time": "9:42:03 pm",
+    "title": "Web Designer & Developer - SEO & E-commerce",
+    "company": "Confidential Company",
+    "location": "Dubai - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/web-designer-developer-seo-e-commerce-jobs-in-dubai-uae-in-confidential-2-to-5-years-n-jid-211226000301",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-21",
     "status": "skipped",
     "reason": "unconfirmed"

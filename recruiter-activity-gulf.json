@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-20 11:05:40 pm IST",
+  "lastSyncedAt": "2026-12-21 9:49:25 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,34 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Data Scientist",
+      "company": "Aliqan Services",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
       "title": "Quality Control Engineer",
       "company": "Diyar United Company",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Web Developer",
       "company": "Freelancer",
       "location": "Al Ain , Ajman , Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Network Security Engineer",
       "company": "Sightspectrum",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 hour ago"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Oracle Hyperion Technical Consultant",
       "company": "Digile Technologies",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 hour ago"
-    },
-    {
-      "title": "IoT & Industrial Automation Technician",
-      "company": "ALMAZARE ALWATANIYA AGRICULTURAL PROJECTS MANAGEMENT - L.L.C - S.P.C",
-      "location": "Al Ain - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 hour ago"
+      "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
 }
