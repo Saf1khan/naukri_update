@@ -4379,7 +4379,7 @@
     "location": "Al Ain - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/iot-industrial-automation-technician-jobs-in-al-ain-uae-in-almazare-alwataniya-agricultural-projects-management-l-l-c-s-p-c-2-to-5-years-n-cd-385184-jid-191226000068",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 hour ago"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "151226000014",
@@ -4650,5 +4650,38 @@
     "date": "2026-12-21",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "141226500740",
+    "date": "2026-12-21",
+    "time": "11:26:54 pm",
+    "title": "Engineer",
+    "company": "Hema's Enterprises",
+    "location": "Al Kuwait - Kuwait",
+    "url": "https://www.naukrigulf.com/engineer-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500740",
+    "status": "applied",
+    "recruiterStatus": "System Matched"
+  },
+  {
+    "id": "171226500385",
+    "date": "2026-12-21",
+    "time": "11:27:21 pm",
+    "title": "Safety Engineer",
+    "company": "Arvind Human Resources",
+    "location": "Al Kuwait - Kuwait",
+    "url": "https://www.naukrigulf.com/safety-engineer-jobs-in-al-kuwait-kuwait-in-arvind-human-resources-0-to-5-years-n-cd-20010126-jid-171226500385",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "141226501217",
+    "date": "2026-12-21",
+    "time": "11:27:29 pm",
+    "title": "TECHNICAL ASSISTANT",
+    "company": "HOT Engineering & Construction Co.(KSCC)",
+    "location": "Al Kuwait - Kuwait",
+    "url": "https://www.naukrigulf.com/technical-assistant-jobs-in-al-kuwait-kuwait-in-hot-engineering-construction-co-2-to-5-years-n-cd-10005866-jid-141226501217",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]

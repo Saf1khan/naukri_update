@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-21 9:49:25 pm IST",
+  "lastSyncedAt": "2026-12-21 11:27:37 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,30 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "TECHNICAL ASSISTANT",
+      "company": "HOT Engineering & Construction Co.(KSCC)",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Safety Engineer",
+      "company": "Arvind Human Resources",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Engineer",
+      "company": "Hema's Enterprises",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "System Matched"
+    },
+    {
+      "title": "Web Designer & Developer - SEO & E-commerce",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Data Scientist",
       "company": "Aliqan Services",
@@ -36,6 +60,12 @@
       "title": "Oracle Hyperion Technical Consultant",
       "company": "Digile Technologies",
       "location": "Doha - Qatar",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "IoT & Industrial Automation Technician",
+      "company": "ALMAZARE ALWATANIYA AGRICULTURAL PROJECTS MANAGEMENT - L.L.C - S.P.C",
+      "location": "Al Ain - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
