@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 1:36:59 am IST",
+  "lastSyncedAt": "2026-12-22 3:58:38 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 299,
-    "totalApplies90Days": 1750
+    "recruiterActionsOnApplies": 298,
+    "totalApplies90Days": 1745
   },
   "recentApplicationStatuses": [
     {
+      "jobId": "221226924226",
+      "title": "FEBA Developer",
+      "company": "KAUSHAL HR SOLUTIONS",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 15:58:28"
+    },
+    {
+      "jobId": "221226923222",
+      "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
+      "company": "TSPAUS.com",
+      "location": "Pune, Chennai, Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 15:57:28"
+    },
+    {
+      "jobId": "221226923229",
+      "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
+      "company": "Suzva Software Technology",
+      "location": "Pune, Chennai, Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 15:57:22"
+    },
+    {
+      "jobId": "221226021140",
+      "title": "Software Development Engineer 1",
+      "company": "Myraid",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 15:57:13"
+    },
+    {
+      "jobId": "221226024823",
+      "title": "Dataiku + Python + Power Apps",
+      "company": "eClerx",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 15:57:02"
+    },
+    {
+      "jobId": "211226004156",
+      "title": "Web Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-22 12:12:10"
+    },
+    {
+      "jobId": "241126030083",
+      "title": "Python Developer",
+      "company": "Spartan Infosoft",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-24 23:24:39"
+    },
+    {
+      "jobId": "281026007354",
+      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
+      "company": "Gratitude India",
+      "location": "Bengaluru, Thane, Mumbai (All Areas)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-13 20:11:28"
+    },
+    {
+      "jobId": "211226003547",
+      "title": "Fullstack Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-22 07:55:12"
+    },
+    {
       "jobId": "211226026368",
       "title": "Automation Engineer",
-      "company": "Incite Group",
+      "company": "Himanshi Joon",
       "location": "Delhi / NCR",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-22 00:24:48"
-    },
-    {
-      "jobId": "111226014976",
-      "title": "Engineer",
-      "company": "Hema's Enterprises",
-      "location": "Kuwait",
-      "recruiterStatus": "Applied",
-      "modifiedDate": "2026-12-21 23:28:29"
-    },
-    {
-      "jobId": "211226026069",
-      "title": "Front End Developer",
-      "company": "Hour Consulting",
-      "location": "Kolkata",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 22:48:03"
-    },
-    {
-      "jobId": "211226911359",
-      "title": "Data Engineer (Microsoft Fabric)",
-      "company": "ACCELLERON INDIA PRIVATE LIMITED imited",
-      "location": "Vadodara",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 22:46:24"
-    },
-    {
-      "jobId": "041226013199",
-      "title": "Job Opportunity With  Maplelabs  Java Developer ( A Unit Of Xoriant)",
-      "company": "Xoriant",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 22:45:53"
-    },
-    {
-      "jobId": "211226026029",
-      "title": "Java Backend Engineer",
-      "company": "LTM",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 22:45:46"
-    },
-    {
-      "jobId": "211226024733",
-      "title": "Data Engineer | AWS, Python, Pyspark | 1-3 Yrs | Mumbai",
-      "company": "Bandhan Technologies Private Limited",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 21:02:22"
-    },
-    {
-      "jobId": "211226025248",
-      "title": "Software Developer",
-      "company": "cookmytech",
-      "location": "Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 21:02:15"
-    },
-    {
-      "jobId": "211226024388",
-      "title": ".NET Full Stack Developer (CAE/CAD Applications)",
-      "company": "Jamco Interiors",
-      "location": "Bengaluru, Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 21:01:48"
-    },
-    {
-      "jobId": "211226024682",
-      "title": "Java Developer",
-      "company": "Datamatics",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-21 21:01:45"
     }
   ]
 }

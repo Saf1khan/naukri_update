@@ -10515,7 +10515,9 @@
     "time": "11:24:41 pm",
     "title": "Python Developer",
     "company": "Spartan Infosoft",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Mumbai (All Areas)"
   },
   {
     "id": "241126029880",
@@ -18845,7 +18847,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226004156",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -18856,7 +18858,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226003547",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -19082,5 +19084,83 @@
     "date": "2026-12-22",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226024823",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226022070",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226021140",
+    "date": "2026-12-22",
+    "time": "3:57:16 pm",
+    "title": "Software Development Engineer 1",
+    "company": "Myraid",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-1-myraid-bengaluru-1-to-3-years-221226021140",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "221226923229",
+    "date": "2026-12-22",
+    "time": "3:57:25 pm",
+    "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
+    "company": "Suzva Software Technologies",
+    "url": "https://www.naukri.com/job-listings-ai-developer-ai-architecture-ai-in-the-loop-llm-output-control-suzva-software-technology-hyderabad-pune-chennai-2-to-7-years-221226923229",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Chennai, Hyderabad"
+  },
+  {
+    "id": "221226923222",
+    "date": "2026-12-22",
+    "time": "3:57:31 pm",
+    "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
+    "company": "Leading Client",
+    "url": "https://www.naukri.com/job-listings-ai-developer-ai-architecture-ai-in-the-loop-llm-output-control-tspaus-com-hyderabad-pune-chennai-2-to-5-years-221226923222",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Chennai, Hyderabad"
+  },
+  {
+    "id": "221226021955",
+    "date": "2026-12-22",
+    "time": "3:57:37 pm",
+    "title": "Devops Engineer",
+    "company": "Globalflex Hr",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-globalflex-hr-hyderabad-3-to-7-years-221226021955",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "221226021871",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226024685",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226924226",
+    "date": "2026-12-22",
+    "time": "3:58:32 pm",
+    "title": "FEBA Developer",
+    "company": "Leading Client",
+    "url": "https://www.naukri.com/job-listings-feba-developer-kaushal-hr-solutions-mumbai-mumbai-andheri-3-to-4-years-221226924226",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]
