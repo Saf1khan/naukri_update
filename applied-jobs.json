@@ -19317,5 +19317,81 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad"
+  },
+  {
+    "id": "221226032829",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226033274",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226033247",
+    "date": "2026-12-22",
+    "time": "8:50:17 pm",
+    "title": "Java Developer @ Chennai (Chengalpattu) @ 2nd Round FTF",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-java-developer-chennai-chengalpattu-2nd-round-ftf-hcltech-chengalpattu-chennai-3-to-8-years-221226033247",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai, Chengalpattu"
+  },
+  {
+    "id": "221226033167",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226032696",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226032693",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226032380",
+    "date": "2026-12-22",
+    "time": "8:51:41 pm",
+    "title": "Software Developer",
+    "company": "Anusha Bazaar Technologies",
+    "url": "https://www.naukri.com/job-listings-software-developer-anusha-bazaar-technologies-russia-0-to-0-years-221226032380",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Russia"
+  },
+  {
+    "id": "221226031903",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226501680",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "221226501693",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "261126030621",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]

@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 7:42:02 pm IST",
+  "lastSyncedAt": "2026-12-22 8:59:41 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 292,
+    "recruiterActionsOnApplies": 291,
     "totalApplies90Days": 1728
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "221226031903",
+      "title": "Trainee/Engineer - MERN STACK",
+      "company": "Datacultr",
+      "location": "Gurugram",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 20:52:20"
+    },
+    {
+      "jobId": "221226032380",
+      "title": "Software Developer",
+      "company": "Anusha Bazaar Technologies",
+      "location": "Russia",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 20:51:39"
+    },
+    {
+      "jobId": "221226033167",
+      "title": "Fullstack Developer",
+      "company": "Intelli Search Services",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 20:50:22"
+    },
+    {
+      "jobId": "221226033247",
+      "title": "Java Developer @ Chennai (Chengalpattu) @ 2nd Round FTF",
+      "company": "HCLTech",
+      "location": "Chennai, Chengalpattu",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 20:50:15"
+    },
+    {
+      "jobId": "221226033274",
+      "title": "Java Developer (JSP ,Struts)@ Chennai ,Chengalapattu",
+      "company": "HCLTech",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 20:50:12"
+    },
     {
       "jobId": "221226031680",
       "title": "Full Stack Web Developer",
@@ -47,46 +87,6 @@
       "location": "Delhi / NCR",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-22 17:41:32"
-    },
-    {
-      "jobId": "221226028575",
-      "title": "Software Developer",
-      "company": "WTM It Limited",
-      "location": "Indore",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 17:41:27"
-    },
-    {
-      "jobId": "221226028852",
-      "title": "Devops Engineer",
-      "company": "Resonent Technolabs",
-      "location": "Surat",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 17:41:21"
-    },
-    {
-      "jobId": "221226928689",
-      "title": "Software Engineer (C / C++ / VB)",
-      "company": "SCALENE CYBERNETICS LIMITED",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 17:40:20"
-    },
-    {
-      "jobId": "221226924226",
-      "title": "FEBA Developer",
-      "company": "KAUSHAL HR SOLUTIONS",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 15:58:28"
-    },
-    {
-      "jobId": "221226923222",
-      "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
-      "company": "TSPAUS.com",
-      "location": "Pune, Chennai, Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 15:57:28"
     }
   ]
 }
