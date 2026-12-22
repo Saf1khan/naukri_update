@@ -1,13 +1,21 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 8:59:41 pm IST",
+  "lastSyncedAt": "2026-12-22 10:20:47 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 291,
-    "totalApplies90Days": 1728
+    "totalApplies90Days": 1729
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "221226033932",
+      "title": "Java Developer For Spatial Database and GIS Applications",
+      "company": "Punjab Land Records Society",
+      "location": "Jalandhar",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 22:13:01"
+    },
     {
       "jobId": "221226031903",
       "title": "Trainee/Engineer - MERN STACK",
@@ -79,14 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-22 19:39:52"
-    },
-    {
-      "jobId": "221226028546",
-      "title": "Software Engineer",
-      "company": "Info Edge",
-      "location": "Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 17:41:32"
     }
   ]
 }
