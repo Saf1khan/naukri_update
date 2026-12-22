@@ -19162,5 +19162,70 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "221226028754",
+    "date": "2026-12-22",
+    "time": "5:40:16 pm",
+    "title": "SFMC Devops engineer",
+    "company": "Timecode Technologies",
+    "url": "https://www.naukri.com/job-listings-sfmc-devops-engineer-timecode-technologies-bengaluru-3-to-8-years-221226028754",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "221226928689",
+    "date": "2026-12-22",
+    "time": "5:40:23 pm",
+    "title": "Software Engineer (C / C++ / VB)",
+    "company": "Scalene Cybernetics Limited",
+    "url": "https://www.naukri.com/job-listings-software-engineer-c-c-vb-scalene-cybernetics-limited-bengaluru-2-to-4-years-221226928689",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "221226027939",
+    "date": "2026-12-22",
+    "time": "5:40:33 pm",
+    "title": "Software Development Engineer I & II",
+    "company": "Sigmoid",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-i-ii-sigmoid-bengaluru-2-to-7-years-221226027939",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "221226927906",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "221226028852",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226028575",
+    "date": "2026-12-22",
+    "time": "5:41:28 pm",
+    "title": "Software Developer",
+    "company": "WTM It Limited",
+    "url": "https://www.naukri.com/job-listings-software-developer-wtm-it-limited-indore-0-to-2-years-221226028575",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Indore"
+  },
+  {
+    "id": "221226028546",
+    "date": "2026-12-22",
+    "time": "5:41:34 pm",
+    "title": "Software Engineer",
+    "company": "Google",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-221226028546",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR"
   }
 ]

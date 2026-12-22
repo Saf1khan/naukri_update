@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 3:58:38 pm IST",
+  "lastSyncedAt": "2026-12-22 5:41:40 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 298,
-    "totalApplies90Days": 1745
+    "recruiterActionsOnApplies": 293,
+    "totalApplies90Days": 1730
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "221226028546",
+      "title": "Software Engineer",
+      "company": "Info Edge",
+      "location": "Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 17:41:32"
+    },
+    {
+      "jobId": "221226028575",
+      "title": "Software Developer",
+      "company": "WTM It Limited",
+      "location": "Indore",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 17:41:27"
+    },
+    {
+      "jobId": "221226028852",
+      "title": "Devops Engineer",
+      "company": "Resonent Technolabs",
+      "location": "Surat",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 17:41:21"
+    },
+    {
+      "jobId": "221226928689",
+      "title": "Software Engineer (C / C++ / VB)",
+      "company": "SCALENE CYBERNETICS LIMITED",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 17:40:20"
+    },
     {
       "jobId": "221226924226",
       "title": "FEBA Developer",
@@ -55,38 +87,6 @@
       "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Not Shortlisted",
       "modifiedDate": "2026-12-22 12:12:10"
-    },
-    {
-      "jobId": "241126030083",
-      "title": "Python Developer",
-      "company": "Spartan Infosoft",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-24 23:24:39"
-    },
-    {
-      "jobId": "281026007354",
-      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
-      "company": "Gratitude India",
-      "location": "Bengaluru, Thane, Mumbai (All Areas)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-13 20:11:28"
-    },
-    {
-      "jobId": "211226003547",
-      "title": "Fullstack Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-22 07:55:12"
-    },
-    {
-      "jobId": "211226026368",
-      "title": "Automation Engineer",
-      "company": "Himanshi Joon",
-      "location": "Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 00:24:48"
     }
   ]
 }
