@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-21 11:27:37 pm IST",
+  "lastSyncedAt": "2026-12-22 6:10:40 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,63 +9,63 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Full Stack Developer",
+      "company": "Valuelabs",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Client of Gulf Workforce",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "System Matched Today"
+    },
+    {
       "title": "TECHNICAL ASSISTANT",
       "company": "HOT Engineering & Construction Co.(KSCC)",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Safety Engineer",
       "company": "Arvind Human Resources",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Engineer",
       "company": "Hema's Enterprises",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched Today"
     },
     {
       "title": "Web Designer & Developer - SEO & E-commerce",
       "company": "Confidential Company",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Data Scientist",
       "company": "Aliqan Services",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Quality Control Engineer",
       "company": "Diyar United Company",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Web Developer",
       "company": "Freelancer",
       "location": "Al Ain , Ajman , Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
+      "recruiterStatus": "Application Submitted 2 days ago"
     },
     {
       "title": "Network Security Engineer",
       "company": "Sightspectrum",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Oracle Hyperion Technical Consultant",
-      "company": "Digile Technologies",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "IoT & Industrial Automation Technician",
-      "company": "ALMAZARE ALWATANIYA AGRICULTURAL PROJECTS MANAGEMENT - L.L.C - S.P.C",
-      "location": "Al Ain - United Arab Emirates (UAE)",
       "recruiterStatus": "Application Submitted 1 day ago"
     }
   ]
