@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 5:41:40 pm IST",
+  "lastSyncedAt": "2026-12-22 7:42:02 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 293,
-    "totalApplies90Days": 1730
+    "recruiterActionsOnApplies": 292,
+    "totalApplies90Days": 1728
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "221226031680",
+      "title": "Full Stack Web Developer",
+      "company": "Apex CoVantage",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 19:41:53"
+    },
+    {
+      "jobId": "221226032268",
+      "title": "Software Developer",
+      "company": "Romesh Kumar Dhayal",
+      "location": "India",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 19:41:03"
+    },
+    {
+      "jobId": "241126019842",
+      "title": "AI/CV Engineer",
+      "company": "ACG",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 19:40:43"
+    },
+    {
+      "jobId": "221226030076",
+      "title": "Software Engineer",
+      "company": "Ibrowsejobs Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 19:39:52"
+    },
     {
       "jobId": "221226028546",
       "title": "Software Engineer",
@@ -55,38 +87,6 @@
       "location": "Pune, Chennai, Hyderabad",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-22 15:57:28"
-    },
-    {
-      "jobId": "221226923229",
-      "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
-      "company": "Suzva Software Technology",
-      "location": "Pune, Chennai, Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 15:57:22"
-    },
-    {
-      "jobId": "221226021140",
-      "title": "Software Development Engineer 1",
-      "company": "Myraid",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 15:57:13"
-    },
-    {
-      "jobId": "221226024823",
-      "title": "Dataiku + Python + Power Apps",
-      "company": "eClerx",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 15:57:02"
-    },
-    {
-      "jobId": "211226004156",
-      "title": "Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-22 12:12:10"
     }
   ]
 }

@@ -19227,5 +19227,95 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Delhi / NCR"
+  },
+  {
+    "id": "221226930185",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "221226030076",
+    "date": "2026-12-22",
+    "time": "7:39:55 pm",
+    "title": "Software Engineer",
+    "company": "Ibrowsejobs Technologies",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ibrowsejobs-technologies-bengaluru-0-to-5-years-221226030076",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "221226029343",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226032137",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241126019842",
+    "date": "2026-12-22",
+    "time": "7:40:45 pm",
+    "title": "AI/CV Engineer",
+    "company": "ACG",
+    "url": "https://www.naukri.com/job-listings-ai-cv-engineer-acg-hyderabad-2-to-4-years-241126019842",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "221226032270",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226032268",
+    "date": "2026-12-22",
+    "time": "7:41:06 pm",
+    "title": "Software Developer",
+    "company": "Romesh Kumar Dhayal",
+    "url": "https://www.naukri.com/job-listings-software-developer-romesh-kumar-dhayal-india-2-to-4-years-221226032268",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "India"
+  },
+  {
+    "id": "221226031679",
+    "date": "2026-12-22",
+    "time": "7:41:15 pm",
+    "title": "Software Developer",
+    "company": "Adler Talent Solutions Pvt Ltd",
+    "url": "https://www.naukri.com/job-listings-software-developer-adler-talent-solutions-mundra-kandla-2-to-6-years-221226031679",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "221226031573",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "261126017594",
+    "date": "2026-12-22",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226031680",
+    "date": "2026-12-22",
+    "time": "7:41:56 pm",
+    "title": "Full Stack Web Developer",
+    "company": "Apex CoVantage",
+    "url": "https://www.naukri.com/job-listings-full-stack-web-developer-apex-covantage-hyderabad-3-to-5-years-221226031680",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
   }
 ]
