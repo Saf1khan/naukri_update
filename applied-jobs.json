@@ -19494,5 +19494,114 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune"
+  },
+  {
+    "id": "231226025531",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226023962",
+    "date": "2026-12-23",
+    "time": "5:23:01 pm",
+    "title": "ODI Data Engineer",
+    "company": "KPI Partners",
+    "url": "https://www.naukri.com/job-listings-odi-data-engineer-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-2-to-6-years-231226023962",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Pune, Bengaluru"
+  },
+  {
+    "id": "231226023102",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "181126035542",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226024875",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226024658",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226024389",
+    "date": "2026-12-23",
+    "time": "5:23:45 pm",
+    "title": "Full Stack .Net Developer 3+ years",
+    "company": "TVM Infotech Private Limited",
+    "url": "https://www.naukri.com/job-listings-full-stack-net-developer-3-years-tvm-infotech-chennai-3-to-8-years-231226024389",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "231226024082",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "231226021242",
+    "date": "2026-12-23",
+    "time": "5:24:15 pm",
+    "title": "Facets Developer",
+    "company": "Frobin Technologies",
+    "url": "https://www.naukri.com/job-listings-facets-developer-frobin-technologies-bengaluru-3-to-6-years-231226021242",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "231226024446",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226023612",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226025157",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "290526012280",
+    "date": "2026-12-23",
+    "time": "5:26:35 pm",
+    "title": "BMS Engineer (Freshers Only)",
+    "company": "San institute of facility management",
+    "url": "https://www.naukri.com/job-listings-bms-engineer-freshers-only-san-institute-of-facility-management-pathanamthitta-mayiladuthurai-chennai-coimbatore-kanyakumari-bengaluru-cuddalore-kanchipuram-thiruvananthapuram-0-to-5-years-290526012280",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Thiruvananthapuram, Chennai, Coimbatore, Cuddalore, Pathanamthitta, Kanchipuram, Kanyakumari, Mayiladuthurai"
+  },
+  {
+    "id": "231226024598",
+    "date": "2026-12-23",
+    "time": "5:27:01 pm",
+    "title": "Software Development Engineer (SDE)",
+    "company": "M/S Organoterra",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-sde-m-s-organoterra-indore-0-to-2-years-231226024598",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Indore"
   }
 ]

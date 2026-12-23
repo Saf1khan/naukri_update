@@ -1,13 +1,85 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-23 3:54:16 pm IST",
+  "lastSyncedAt": "2026-12-23 5:27:07 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 290,
-    "totalApplies90Days": 1724
+    "recruiterActionsOnApplies": 289,
+    "totalApplies90Days": 1727
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "231226024598",
+      "title": "Software Development Engineer (SDE)",
+      "company": "M/S Organoterra",
+      "location": "Indore",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:26:58"
+    },
+    {
+      "jobId": "290526012280",
+      "title": "BMS Engineer (Freshers Only)",
+      "company": "San Institute Of Facility Management",
+      "location": "Bengaluru, Thiruvananthapuram, Chennai, Coimbatore, Cuddalore, Pathanamthitta, Kanchipuram, Kanyakumari, Mayiladuthurai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:26:33"
+    },
+    {
+      "jobId": "231226025157",
+      "title": "GenAI Engineer",
+      "company": "Creatium",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:26:27"
+    },
+    {
+      "jobId": "231226023612",
+      "title": "Software Engineer",
+      "company": "Network Marvels India Pvt. Ltd. ",
+      "location": "Thane",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:25:11"
+    },
+    {
+      "jobId": "231226021242",
+      "title": "Facets Developer",
+      "company": "Frobin Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:24:12"
+    },
+    {
+      "jobId": "231226024082",
+      "title": "Java Full Stack Developer 3+ Years",
+      "company": "Tvm Infotech",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:23:49"
+    },
+    {
+      "jobId": "231226024389",
+      "title": "Full Stack .Net Developer 3+ years",
+      "company": "Tvm Infotech",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:23:42"
+    },
+    {
+      "jobId": "231226023102",
+      "title": "AI/ML Engineer",
+      "company": "Populace World Solutions Pune",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:23:09"
+    },
+    {
+      "jobId": "231226023962",
+      "title": "ODI Data Engineer",
+      "company": "KPI PARTNERS INDIA PRIVATE LIMITED  ",
+      "location": "Hyderabad, Pune, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 17:22:58"
+    },
     {
       "jobId": "231226021468",
       "title": "Dot Net Developer",
@@ -15,78 +87,6 @@
       "location": "Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-23 15:54:07"
-    },
-    {
-      "jobId": "221226931987",
-      "title": "Design Engineer",
-      "company": "VIRAL ENTERPRISE",
-      "location": "Valsad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 15:53:54"
-    },
-    {
-      "jobId": "231226020110",
-      "title": "AI Engineer",
-      "company": "Trinity Consulting Services",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 15:52:39"
-    },
-    {
-      "jobId": "231226020459",
-      "title": "MPP Developer",
-      "company": "Athena Consultancy Services",
-      "location": "Bengaluru, Pune, Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 15:52:33"
-    },
-    {
-      "jobId": "221226034482",
-      "title": "Java Back End Developer",
-      "company": "TECH TALENT",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 23:18:27"
-    },
-    {
-      "jobId": "221226033932",
-      "title": "Java Developer For Spatial Database and GIS Applications",
-      "company": "Punjab Land Records Society",
-      "location": "Jalandhar",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 22:13:01"
-    },
-    {
-      "jobId": "221226031903",
-      "title": "Trainee/Engineer - MERN STACK",
-      "company": "Datacultr",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 20:52:20"
-    },
-    {
-      "jobId": "221226032380",
-      "title": "Software Developer",
-      "company": "Anusha Bazaar Technologies",
-      "location": "Russia",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 20:51:39"
-    },
-    {
-      "jobId": "221226033167",
-      "title": "Fullstack Developer",
-      "company": "Intelli Search Services",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 20:50:22"
-    },
-    {
-      "jobId": "221226033247",
-      "title": "Java Developer @ Chennai (Chengalpattu) @ 2nd Round FTF",
-      "company": "HCLTech",
-      "location": "Chennai, Chengalpattu",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 20:50:15"
     }
   ]
 }
