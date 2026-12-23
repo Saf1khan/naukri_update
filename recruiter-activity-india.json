@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-23 7:40:13 pm IST",
+  "lastSyncedAt": "2026-12-23 8:53:58 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 288,
-    "totalApplies90Days": 1719
+    "recruiterActionsOnApplies": 286,
+    "totalApplies90Days": 1716
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "231226030968",
+      "title": "Agentic AI Engineer",
+      "company": "Talent Join",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 20:45:39"
+    },
+    {
+      "jobId": "111226013737",
+      "title": "BootLabs is Hiring | Azure DevOps Engineer | Mumbai / Bangalore",
+      "company": "Bootlabs",
+      "location": "Bengaluru, Navi Mumbai, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 20:45:23"
+    },
+    {
+      "jobId": "231226030918",
+      "title": "AI Engineer",
+      "company": "Talent Join",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 20:45:18"
+    },
     {
       "jobId": "231226028152",
       "title": "Website Developer & AI Automation Specialist",
@@ -63,30 +87,6 @@
       "location": "Thane",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-23 17:25:11"
-    },
-    {
-      "jobId": "231226021242",
-      "title": "Facets Developer",
-      "company": "Frobin Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:24:12"
-    },
-    {
-      "jobId": "231226024082",
-      "title": "Java Full Stack Developer 3+ Years",
-      "company": "Tvm Infotech",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:23:49"
-    },
-    {
-      "jobId": "231226024389",
-      "title": "Full Stack .Net Developer 3+ years",
-      "company": "Tvm Infotech",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:23:42"
     }
   ]
 }

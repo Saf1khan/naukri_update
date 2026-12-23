@@ -19792,5 +19792,84 @@
     "date": "2026-12-23",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "231226030918",
+    "date": "2026-12-23",
+    "time": "8:45:20 pm",
+    "title": "AI Engineer",
+    "company": "Talent Join",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-talent-join-bengaluru-0-to-5-years-231226030918",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "111226013737",
+    "date": "2026-12-23",
+    "time": "8:45:26 pm",
+    "title": "BootLabs is Hiring | Azure DevOps Engineer | Mumbai / Bangalore",
+    "company": "Bootlabs",
+    "url": "https://www.naukri.com/job-listings-bootlabs-is-hiring-azure-devops-engineer-mumbai-bangalore-bootlabs-navi-mumbai-bengaluru-mumbai-all-areas-3-to-6-years-111226013737",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Navi Mumbai, Mumbai (All Areas)"
+  },
+  {
+    "id": "231226929872",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "231226030968",
+    "date": "2026-12-23",
+    "time": "8:45:42 pm",
+    "title": "Agentic AI Engineer",
+    "company": "Talent Join",
+    "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-talent-join-hyderabad-0-to-5-years-231226030968",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "180426012508",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226930031",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "231226930005",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "231226031130",
+    "date": "2026-12-23",
+    "time": "8:48:01 pm",
+    "title": "DOORS Next Engineer",
+    "company": "Cyient",
+    "url": "https://www.naukri.com/job-listings-doors-next-engineer-cyient-limited-hyderabad-2-to-6-years-231226031130",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "231226929838",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "171226028098",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
