@@ -4472,7 +4472,7 @@
     "location": "Al Ain , Ajman , Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/web-developer-jobs-in-al-ain-uae-in-freelancer-2-to-3-years-n-cd-386201-jid-201226000055",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 2 days ago"
+    "recruiterStatus": "Application Submitted 3 days ago"
   },
   {
     "id": "101226000187",
@@ -4495,7 +4495,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/quality-control-engineer-jobs-in-al-kuwait-kuwait-in-diyar-united-company-1-to-3-years-n-cd-5242-jid-201226000007",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "291126000029",
@@ -4512,7 +4512,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dubai-uae-in-aliqan-services-0-to-5-years-n-cd-20010126-jid-211226500189",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "071126000077",
@@ -4643,7 +4643,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/web-designer-developer-seo-e-commerce-jobs-in-dubai-uae-in-confidential-2-to-5-years-n-jid-211226000301",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "301126000178",
@@ -4660,7 +4660,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/engineer-jobs-in-al-kuwait-kuwait-in-hema-s-enterprises-0-to-5-years-n-cd-20010126-jid-141226500740",
     "status": "applied",
-    "recruiterStatus": "System Matched Today"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "171226500385",
@@ -4671,7 +4671,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/safety-engineer-jobs-in-al-kuwait-kuwait-in-arvind-human-resources-0-to-5-years-n-cd-20010126-jid-171226500385",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "141226501217",
@@ -4682,7 +4682,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/technical-assistant-jobs-in-al-kuwait-kuwait-in-hot-engineering-construction-co-2-to-5-years-n-cd-10005866-jid-141226501217",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "291126000029",
@@ -4807,7 +4807,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/full-stack-developer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-221226500309",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "221226500363",
@@ -4818,7 +4818,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/software-engineer-jobs-in-dubai-uae-in-client-of-gulf-workforce-0-to-5-years-n-cd-50000600-jid-221226500363",
     "status": "applied",
-    "recruiterStatus": "System Matched Today"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "151226500410",
@@ -4954,6 +4954,24 @@
   },
   {
     "id": "011126000033",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "151226500410",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-23",
     "status": "skipped",
     "reason": "unconfirmed"
