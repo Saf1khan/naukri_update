@@ -19544,7 +19544,7 @@
     "company": "TVM Infotech Private Limited",
     "url": "https://www.naukri.com/job-listings-full-stack-net-developer-3-years-tvm-infotech-chennai-3-to-8-years-231226024389",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Chennai"
   },
   {
@@ -19871,5 +19871,17 @@
     "date": "2026-12-23",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226031318",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226031289",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]

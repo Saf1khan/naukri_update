@@ -1,6 +1,6 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-23 8:53:58 pm IST",
+  "lastSyncedAt": "2026-12-23 10:12:38 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
@@ -8,6 +8,22 @@
     "totalApplies90Days": 1716
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "231226024082",
+      "title": "Java Full Stack Developer 3+ Years",
+      "company": "Tvm Infotech",
+      "location": "Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-23 17:23:49"
+    },
+    {
+      "jobId": "231226024389",
+      "title": "Full Stack .Net Developer 3+ years",
+      "company": "Tvm Infotech",
+      "location": "Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-23 17:23:42"
+    },
     {
       "jobId": "231226030968",
       "title": "Agentic AI Engineer",
@@ -71,22 +87,6 @@
       "location": "Bengaluru, Thiruvananthapuram, Chennai, Coimbatore, Cuddalore, Pathanamthitta, Kanchipuram, Kanyakumari, Mayiladuthurai",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-23 17:26:33"
-    },
-    {
-      "jobId": "231226025157",
-      "title": "GenAI Engineer",
-      "company": "Creatium",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:26:27"
-    },
-    {
-      "jobId": "231226023612",
-      "title": "Software Engineer",
-      "company": "Network Marvels India Pvt. Ltd. ",
-      "location": "Thane",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:25:11"
     }
   ]
 }
