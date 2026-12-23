@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-23 5:27:07 pm IST",
+  "lastSyncedAt": "2026-12-23 7:40:13 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 289,
-    "totalApplies90Days": 1727
+    "recruiterActionsOnApplies": 288,
+    "totalApplies90Days": 1719
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "231226028152",
+      "title": "Website Developer & AI Automation Specialist",
+      "company": "De Garuda",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 19:37:25"
+    },
+    {
+      "jobId": "231226028197",
+      "title": "Java Fullstack",
+      "company": "Indihire Consultants",
+      "location": "Hyderabad, Bengaluru, Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 19:37:18"
+    },
+    {
+      "jobId": "231226030301",
+      "title": "SDE II Full Stack required For a product based MNC in Noida",
+      "company": "Arrise Solutions",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 19:31:03"
+    },
     {
       "jobId": "231226024598",
       "title": "Software Development Engineer (SDE)",
@@ -63,30 +87,6 @@
       "location": "Chennai",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-23 17:23:42"
-    },
-    {
-      "jobId": "231226023102",
-      "title": "AI/ML Engineer",
-      "company": "Populace World Solutions Pune",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:23:09"
-    },
-    {
-      "jobId": "231226023962",
-      "title": "ODI Data Engineer",
-      "company": "KPI PARTNERS INDIA PRIVATE LIMITED  ",
-      "location": "Hyderabad, Pune, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:22:58"
-    },
-    {
-      "jobId": "231226021468",
-      "title": "Dot Net Developer",
-      "company": "Techpulse It Services",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 15:54:07"
     }
   ]
 }
