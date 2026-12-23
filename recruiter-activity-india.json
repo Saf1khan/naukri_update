@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-22 10:20:47 pm IST",
+  "lastSyncedAt": "2026-12-23 3:54:16 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 291,
-    "totalApplies90Days": 1729
+    "recruiterActionsOnApplies": 290,
+    "totalApplies90Days": 1724
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "231226021468",
+      "title": "Dot Net Developer",
+      "company": "Techpulse It Services",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 15:54:07"
+    },
+    {
+      "jobId": "221226931987",
+      "title": "Design Engineer",
+      "company": "VIRAL ENTERPRISE",
+      "location": "Valsad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 15:53:54"
+    },
+    {
+      "jobId": "231226020110",
+      "title": "AI Engineer",
+      "company": "Trinity Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 15:52:39"
+    },
+    {
+      "jobId": "231226020459",
+      "title": "MPP Developer",
+      "company": "Athena Consultancy Services",
+      "location": "Bengaluru, Pune, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-23 15:52:33"
+    },
+    {
+      "jobId": "221226034482",
+      "title": "Java Back End Developer",
+      "company": "TECH TALENT",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-22 23:18:27"
+    },
     {
       "jobId": "221226033932",
       "title": "Java Developer For Spatial Database and GIS Applications",
@@ -47,46 +87,6 @@
       "location": "Chennai, Chengalpattu",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-22 20:50:15"
-    },
-    {
-      "jobId": "221226033274",
-      "title": "Java Developer (JSP ,Struts)@ Chennai ,Chengalapattu",
-      "company": "HCLTech",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 20:50:12"
-    },
-    {
-      "jobId": "221226031680",
-      "title": "Full Stack Web Developer",
-      "company": "Apex CoVantage",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 19:41:53"
-    },
-    {
-      "jobId": "221226032268",
-      "title": "Software Developer",
-      "company": "Romesh Kumar Dhayal",
-      "location": "India",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 19:41:03"
-    },
-    {
-      "jobId": "241126019842",
-      "title": "AI/CV Engineer",
-      "company": "ACG",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 19:40:43"
-    },
-    {
-      "jobId": "221226030076",
-      "title": "Software Engineer",
-      "company": "Ibrowsejobs Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-22 19:39:52"
     }
   ]
 }

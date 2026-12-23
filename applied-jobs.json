@@ -19404,5 +19404,95 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Jalandhar"
+  },
+  {
+    "id": "231226021842",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "231226020459",
+    "date": "2026-12-23",
+    "time": "3:52:36 pm",
+    "title": "MPP Developer",
+    "company": "Athena Consultancy Services",
+    "url": "https://www.naukri.com/job-listings-mpp-developer-athena-consultancy-services-pune-bengaluru-delhi-ncr-3-to-8-years-231226020459",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Pune, Delhi / NCR"
+  },
+  {
+    "id": "231226020110",
+    "date": "2026-12-23",
+    "time": "3:52:42 pm",
+    "title": "AI Engineer",
+    "company": "Trinity Consulting Services",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-trinity-consulting-services-bengaluru-3-to-5-years-231226020110",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "111026003003",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "111026003029",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226018765",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226028664",
+    "date": "2026-12-23",
+    "time": "3:53:34 pm",
+    "title": "GenAI Developer Immediate Joiner",
+    "company": "Agiliad",
+    "url": "https://www.naukri.com/job-listings-genai-developer-immediate-joiner-agiliad-bengaluru-3-to-8-years-141226028664",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "231226022581",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "221226931987",
+    "date": "2026-12-23",
+    "time": "3:53:56 pm",
+    "title": "Design Engineer",
+    "company": "Viral Enterprise",
+    "url": "https://www.naukri.com/job-listings-design-engineer-viral-enterprise-valsad-3-to-5-years-221226931987",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Valsad"
+  },
+  {
+    "id": "231226021733",
+    "date": "2026-12-23",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "231226021468",
+    "date": "2026-12-23",
+    "time": "3:54:10 pm",
+    "title": "Dot Net Developer",
+    "company": "Techpulse It Services",
+    "url": "https://www.naukri.com/job-listings-dot-net-developer-techpulse-it-services-pune-0-to-3-years-231226021468",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
   }
 ]
