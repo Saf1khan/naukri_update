@@ -19883,5 +19883,102 @@
     "date": "2026-12-23",
     "status": "skipped",
     "reason": "no_apply_button"
+  },
+  {
+    "id": "241226018635",
+    "date": "2026-12-24",
+    "time": "4:07:27 pm",
+    "title": "Web Developer",
+    "company": "Vistas AD Media",
+    "url": "https://www.naukri.com/job-listings-web-developer-vistas-ad-media-bengaluru-2-to-3-years-241226018635",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226917786",
+    "date": "2026-12-24",
+    "time": "4:07:34 pm",
+    "title": "Associate Technical Services Engineer, Cloud",
+    "company": "Mongodb",
+    "url": "https://www.naukri.com/job-listings-associate-technical-services-engineer-cloud-mongodb-software-india-private-limited-bengaluru-3-to-5-years-241226917786",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226917726",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "241226917279",
+    "date": "2026-12-24",
+    "time": "4:07:52 pm",
+    "title": "App Dev & Support Engineer II",
+    "company": "Conduent",
+    "url": "https://www.naukri.com/job-listings-app-dev-support-engineer-ii-conduent-business-services-india-llp-bengaluru-2-to-7-years-241226917279",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226018603",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "010926028015",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "010926029139",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226018561",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226018483",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226018206",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226018023",
+    "date": "2026-12-24",
+    "time": "4:09:07 pm",
+    "title": "Devops Engineer",
+    "company": "Spatez",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-info-edge-ahmedabad-0-to-2-years-241226018023",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": "241226917808",
+    "date": "2026-12-24",
+    "time": "4:09:17 pm",
+    "title": "Data Engineer I",
+    "company": "TP",
+    "url": "https://www.naukri.com/job-listings-data-engineer-i-teleperformance-global-business-private-limited-gurugram-0-to-2-years-241226917808",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram"
   }
 ]

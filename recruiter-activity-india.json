@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-23 10:12:38 pm IST",
+  "lastSyncedAt": "2026-12-24 4:09:23 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 286,
-    "totalApplies90Days": 1716
+    "recruiterActionsOnApplies": 287,
+    "totalApplies90Days": 1711
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "241226917808",
+      "title": "Data Engineer I",
+      "company": "TELEPERFORMANCE GLOBAL BUSINESS PRIVATE LIMITED",
+      "location": "Gurugram",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:09:14"
+    },
+    {
+      "jobId": "241226018023",
+      "title": "Devops Engineer",
+      "company": "Info Edge",
+      "location": "Ahmedabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:09:04"
+    },
+    {
+      "jobId": "241226917279",
+      "title": "App Dev & Support Engineer II",
+      "company": "CONDUENT BUSINESS SERVICES INDIA LLP",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:07:49"
+    },
+    {
+      "jobId": "241226917726",
+      "title": "AI Native Experience Design Intern",
+      "company": "Motorola Solutions Kodiak Networks India Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:07:40"
+    },
+    {
+      "jobId": "241226917786",
+      "title": "Associate Technical Services Engineer, Cloud",
+      "company": "MongoDB Software India Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:07:31"
+    },
+    {
+      "jobId": "241226018635",
+      "title": "Web Developer",
+      "company": "Vistas AD Media",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 16:07:25"
+    },
     {
       "jobId": "231226024082",
       "title": "Java Full Stack Developer 3+ Years",
@@ -39,54 +87,6 @@
       "location": "Bengaluru, Navi Mumbai, Mumbai (All Areas)",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-23 20:45:23"
-    },
-    {
-      "jobId": "231226030918",
-      "title": "AI Engineer",
-      "company": "Talent Join",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 20:45:18"
-    },
-    {
-      "jobId": "231226028152",
-      "title": "Website Developer & AI Automation Specialist",
-      "company": "De Garuda",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 19:37:25"
-    },
-    {
-      "jobId": "231226028197",
-      "title": "Java Fullstack",
-      "company": "Indihire Consultants",
-      "location": "Hyderabad, Bengaluru, Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 19:37:18"
-    },
-    {
-      "jobId": "231226030301",
-      "title": "SDE II Full Stack required For a product based MNC in Noida",
-      "company": "Arrise Solutions",
-      "location": "Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 19:31:03"
-    },
-    {
-      "jobId": "231226024598",
-      "title": "Software Development Engineer (SDE)",
-      "company": "M/S Organoterra",
-      "location": "Indore",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:26:58"
-    },
-    {
-      "jobId": "290526012280",
-      "title": "BMS Engineer (Freshers Only)",
-      "company": "San Institute Of Facility Management",
-      "location": "Bengaluru, Thiruvananthapuram, Chennai, Coimbatore, Cuddalore, Pathanamthitta, Kanchipuram, Kanyakumari, Mayiladuthurai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 17:26:33"
     }
   ]
 }
