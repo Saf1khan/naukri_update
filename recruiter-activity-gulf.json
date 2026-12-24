@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-24 9:15:46 pm IST",
+  "lastSyncedAt": "2026-12-24 11:04:16 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,33 +9,33 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "PLANNING ENGINEER",
+      "company": "HOT Engineering & Construction Co.(KSCC)",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "L2 Network Engineer",
+      "company": "Buai Technologies",
+      "location": "Doha - Qatar",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Relay Protection Engineer",
+      "company": "First National Human Resources Company",
+      "location": "Riyadh - Saudi Arabia",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "AI & Full-Stack Software Engineer",
       "company": "20Five",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Summary Viewed 2 hours ago"
+      "recruiterStatus": "Application Summary Viewed 4 hours ago"
     },
     {
       "title": "Full Stack Developer",
       "company": "Valuelabs",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Client of Gulf Workforce",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched 2 days ago"
-    },
-    {
-      "title": "TECHNICAL ASSISTANT",
-      "company": "HOT Engineering & Construction Co.(KSCC)",
-      "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Safety Engineer",
-      "company": "Arvind Human Resources",
-      "location": "Al Kuwait - Kuwait",
       "recruiterStatus": "Application Submitted 2 days ago"
     }
   ]
