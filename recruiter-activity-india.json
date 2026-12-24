@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-24 5:40:00 pm IST",
+  "lastSyncedAt": "2026-12-24 7:37:21 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 286,
-    "totalApplies90Days": 1712
+    "recruiterActionsOnApplies": 285,
+    "totalApplies90Days": 1708
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "241226028041",
+      "title": "React UI Developer",
+      "company": "NTT DATA, Inc.",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 19:33:54"
+    },
+    {
+      "jobId": "241226027621",
+      "title": "Jr. Full Stack Developer",
+      "company": "Switch My Loan",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 19:29:50"
+    },
+    {
+      "jobId": "241226027753",
+      "title": "Urgent Opening | Full Stack Developer",
+      "company": "Intlum Technology",
+      "location": "Kolkata",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 19:29:03"
+    },
+    {
+      "jobId": "081026028482",
+      "title": "PHP + JavaScript + Node.js Developer 2+ Years Pune & Blore",
+      "company": "White Horse Manpower Consultancy",
+      "location": "Bengaluru, Pune",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-10-08 16:14:00"
+    },
     {
       "jobId": "241226023673",
       "title": "Full Stack GenAI Engineer",
@@ -55,38 +87,6 @@
       "location": "Mumbai (All Areas)",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-24 17:29:50"
-    },
-    {
-      "jobId": "241226022918",
-      "title": "Mean stack developer",
-      "company": "HCLTech",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:29:07"
-    },
-    {
-      "jobId": "241226917808",
-      "title": "Data Engineer I",
-      "company": "TELEPERFORMANCE GLOBAL BUSINESS PRIVATE LIMITED",
-      "location": "Gurugram",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:09:14"
-    },
-    {
-      "jobId": "241226018023",
-      "title": "Devops Engineer",
-      "company": "Info Edge",
-      "location": "Ahmedabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:09:04"
-    },
-    {
-      "jobId": "241226917279",
-      "title": "App Dev & Support Engineer II",
-      "company": "CONDUENT BUSINESS SERVICES INDIA LLP",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:07:49"
     }
   ]
 }

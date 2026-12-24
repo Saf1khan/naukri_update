@@ -20258,5 +20258,69 @@
     "date": "2026-12-24",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226923241",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226027753",
+    "date": "2026-12-24",
+    "time": "7:29:06 pm",
+    "title": "Urgent Opening | Full Stack Developer",
+    "company": "Intlum Technology",
+    "url": "https://www.naukri.com/job-listings-urgent-opening-full-stack-developer-intlum-technology-kolkata-1-to-3-years-241226027753",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Kolkata"
+  },
+  {
+    "id": "241226026259",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226024079",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226027621",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "241226026460",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "241226026946",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226503156",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226028041",
+    "date": "2026-12-24",
+    "time": "7:33:57 pm",
+    "title": "React UI Developer",
+    "company": "NTT DATA, Inc.",
+    "url": "https://www.naukri.com/job-listings-react-ui-developer-ntt-data-inc-pune-3-to-5-years-241226028041",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
   }
 ]
