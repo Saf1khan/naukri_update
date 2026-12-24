@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-24 7:37:21 pm IST",
+  "lastSyncedAt": "2026-12-24 8:46:40 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 285,
-    "totalApplies90Days": 1708
+    "recruiterActionsOnApplies": 283,
+    "totalApplies90Days": 1707
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "241226028419",
+      "title": "Software Engineer",
+      "company": "Alight",
+      "location": "Gurugram, Chennai, Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 20:44:39"
+    },
+    {
+      "jobId": "241226028144",
+      "title": "Java Full Stack (React) Developer",
+      "company": "NTT DATA, Inc.",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 20:38:44"
+    },
     {
       "jobId": "241226028041",
       "title": "React UI Developer",
@@ -71,22 +87,6 @@
       "location": "Mumbai",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-24 17:31:13"
-    },
-    {
-      "jobId": "241226021614",
-      "title": "Artificial Intelligence Engineer",
-      "company": "Meditab Software",
-      "location": "Ahmedabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:29:53"
-    },
-    {
-      "jobId": "241226021734",
-      "title": "Java AI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:29:50"
     }
   ]
 }

@@ -20322,5 +20322,27 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune"
+  },
+  {
+    "id": "241226028144",
+    "date": "2026-12-24",
+    "time": "8:38:47 pm",
+    "title": "Java Full Stack (React) Developer",
+    "company": "NTT DATA, Inc.",
+    "url": "https://www.naukri.com/job-listings-java-full-stack-react-developer-ntt-data-inc-pune-3-to-5-years-241226028144",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "241226028419",
+    "date": "2026-12-24",
+    "time": "8:44:42 pm",
+    "title": "Software Engineer",
+    "company": "Alight",
+    "url": "https://www.naukri.com/job-listings-software-engineer-alight-noida-gurugram-chennai-2-to-4-years-241226028419",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram, Chennai, Noida"
   }
 ]
