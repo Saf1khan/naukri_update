@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-24 8:46:40 pm IST",
+  "lastSyncedAt": "2026-12-24 9:57:57 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1707
+    "totalApplies90Days": 1712
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "241226927492",
+      "title": "Mechanical Design Engineer",
+      "company": "Hitachi Energy India Limited",
+      "location": "",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 21:57:48"
+    },
+    {
+      "jobId": "241226927510",
+      "title": "Factory Test Room Engineer - Power Transformer",
+      "company": "Hitachi Energy India Limited",
+      "location": "",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 21:57:40"
+    },
+    {
+      "jobId": "241226927038",
+      "title": "Software Engineer",
+      "company": "Motorola Solutions Kodiak Networks India Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 21:57:15"
+    },
+    {
+      "jobId": "241226927297",
+      "title": "Firmware Engineer",
+      "company": "Luxoft India LLP",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 21:57:10"
+    },
+    {
+      "jobId": "241226927342",
+      "title": "Fullstack Engineer",
+      "company": "Luxoft India LLP",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 21:57:00"
+    },
     {
       "jobId": "241226028419",
       "title": "Software Engineer",
@@ -47,46 +87,6 @@
       "location": "Kolkata",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-24 19:29:03"
-    },
-    {
-      "jobId": "081026028482",
-      "title": "PHP + JavaScript + Node.js Developer 2+ Years Pune & Blore",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru, Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-10-08 16:14:00"
-    },
-    {
-      "jobId": "241226023673",
-      "title": "Full Stack GenAI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:39:42"
-    },
-    {
-      "jobId": "241226023579",
-      "title": "Python AI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:36:12"
-    },
-    {
-      "jobId": "241226917623",
-      "title": "Software Engineer",
-      "company": "GE RENEWABLE ENERGY TECHNOLOGIES PRIVATE LIMITED",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:32:10"
-    },
-    {
-      "jobId": "241226022974",
-      "title": "Flutter Developer",
-      "company": "Wincognito Technologies",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 17:31:13"
     }
   ]
 }

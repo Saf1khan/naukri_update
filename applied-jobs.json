@@ -20344,5 +20344,58 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Gurugram, Chennai, Noida"
+  },
+  {
+    "id": "241226927342",
+    "date": "2026-12-24",
+    "time": "9:57:02 pm",
+    "title": "Fullstack Engineer",
+    "company": "Luxoft",
+    "url": "https://www.naukri.com/job-listings-fullstack-engineer-luxoft-india-llp-bengaluru-3-to-7-years-241226927342",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226927297",
+    "date": "2026-12-24",
+    "time": "9:57:12 pm",
+    "title": "Firmware Engineer",
+    "company": "Luxoft",
+    "url": "https://www.naukri.com/job-listings-firmware-engineer-luxoft-india-llp-bengaluru-3-to-3-years-241226927297",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226927038",
+    "date": "2026-12-24",
+    "time": "9:57:18 pm",
+    "title": "Software Engineer",
+    "company": "Motorola Solutions",
+    "url": "https://www.naukri.com/job-listings-software-engineer-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-2-to-7-years-241226927038",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "241226927510",
+    "date": "2026-12-24",
+    "time": "9:57:43 pm",
+    "title": "Factory Test Room Engineer - Power Transformer",
+    "company": "Hitachi Energy",
+    "url": "https://www.naukri.com/job-listings-factory-test-room-engineer-power-transformer-hitachi-energy-india-limited-maneja-2-to-5-years-241226927510",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "241226927492",
+    "date": "2026-12-24",
+    "time": "9:57:50 pm",
+    "title": "Mechanical Design Engineer",
+    "company": "Hitachi Energy",
+    "url": "https://www.naukri.com/job-listings-mechanical-design-engineer-hitachi-energy-india-limited-maneja-2-to-7-years-241226927492",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
