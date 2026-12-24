@@ -1,13 +1,69 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-24 4:09:23 pm IST",
+  "lastSyncedAt": "2026-12-24 5:40:00 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 287,
-    "totalApplies90Days": 1711
+    "recruiterActionsOnApplies": 286,
+    "totalApplies90Days": 1712
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "241226023673",
+      "title": "Full Stack GenAI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:39:42"
+    },
+    {
+      "jobId": "241226023579",
+      "title": "Python AI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:36:12"
+    },
+    {
+      "jobId": "241226917623",
+      "title": "Software Engineer",
+      "company": "GE RENEWABLE ENERGY TECHNOLOGIES PRIVATE LIMITED",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:32:10"
+    },
+    {
+      "jobId": "241226022974",
+      "title": "Flutter Developer",
+      "company": "Wincognito Technologies",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:31:13"
+    },
+    {
+      "jobId": "241226021614",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Meditab Software",
+      "location": "Ahmedabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:29:53"
+    },
+    {
+      "jobId": "241226021734",
+      "title": "Java AI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:29:50"
+    },
+    {
+      "jobId": "241226022918",
+      "title": "Mean stack developer",
+      "company": "HCLTech",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 17:29:07"
+    },
     {
       "jobId": "241226917808",
       "title": "Data Engineer I",
@@ -31,62 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-24 16:07:49"
-    },
-    {
-      "jobId": "241226917726",
-      "title": "AI Native Experience Design Intern",
-      "company": "Motorola Solutions Kodiak Networks India Private Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:07:40"
-    },
-    {
-      "jobId": "241226917786",
-      "title": "Associate Technical Services Engineer, Cloud",
-      "company": "MongoDB Software India Private Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:07:31"
-    },
-    {
-      "jobId": "241226018635",
-      "title": "Web Developer",
-      "company": "Vistas AD Media",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 16:07:25"
-    },
-    {
-      "jobId": "231226024082",
-      "title": "Java Full Stack Developer 3+ Years",
-      "company": "Tvm Infotech",
-      "location": "Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-23 17:23:49"
-    },
-    {
-      "jobId": "231226024389",
-      "title": "Full Stack .Net Developer 3+ years",
-      "company": "Tvm Infotech",
-      "location": "Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-23 17:23:42"
-    },
-    {
-      "jobId": "231226030968",
-      "title": "Agentic AI Engineer",
-      "company": "Talent Join",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 20:45:39"
-    },
-    {
-      "jobId": "111226013737",
-      "title": "BootLabs is Hiring | Azure DevOps Engineer | Mumbai / Bangalore",
-      "company": "Bootlabs",
-      "location": "Bengaluru, Navi Mumbai, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-23 20:45:23"
     }
   ]
 }

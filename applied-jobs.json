@@ -19980,5 +19980,283 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Gurugram"
+  },
+  {
+    "id": "241226920277",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919919",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919911",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919796",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919767",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919319",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919287",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226023256",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226022918",
+    "date": "2026-12-24",
+    "time": "5:29:10 pm",
+    "title": "Mean stack developer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-mean-stack-developer-hcltech-chennai-3-to-5-years-241226022918",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "241226021734",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226021614",
+    "date": "2026-12-24",
+    "time": "5:29:57 pm",
+    "title": "Artificial Intelligence Engineer",
+    "company": "Meditab Software",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-meditab-software-ahmedabad-0-to-3-years-241226021614",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": "241226021503",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226920316",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920256",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920237",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920177",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920130",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920113",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920093",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920078",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920045",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920048",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920003",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919998",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226919995",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920211",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920067",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226023473",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226022974",
+    "date": "2026-12-24",
+    "time": "5:31:16 pm",
+    "title": "Flutter Developer",
+    "company": "Wincognito Technologies",
+    "url": "https://www.naukri.com/job-listings-flutter-developer-wincognito-technologies-mumbai-1-to-4-years-241226022974",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
+  },
+  {
+    "id": "241226917623",
+    "date": "2026-12-24",
+    "time": "5:32:12 pm",
+    "title": "Software Engineer",
+    "company": "GE VERNOVA",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ge-renewable-energy-technologies-private-limited-bengaluru-2-to-5-years-241226917623",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226023543",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226023579",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "241226920324",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920318",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920260",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920179",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920147",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920161",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920127",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226920146",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "241226023673",
+    "date": "2026-12-24",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
