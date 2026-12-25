@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-24 11:04:16 pm IST",
+  "lastSyncedAt": "2026-12-25 5:40:54 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,34 +9,34 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "IT Desktop Support Engineer",
+      "company": "Dicetek LLC",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted Today"
+    },
+    {
       "title": "PLANNING ENGINEER",
       "company": "HOT Engineering & Construction Co.(KSCC)",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "L2 Network Engineer",
       "company": "Buai Technologies",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Relay Protection Engineer",
       "company": "First National Human Resources Company",
       "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "AI & Full-Stack Software Engineer",
       "company": "20Five",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Summary Viewed 4 hours ago"
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "Valuelabs",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 2 days ago"
+      "recruiterStatus": "Application Summary Viewed Today"
     }
   ]
 }

@@ -5105,7 +5105,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/ai-full-stack-software-engineer-jobs-in-dubai-uae-in-20five-2-to-8-years-n-cd-377221-jid-241226000069",
     "status": "applied",
-    "recruiterStatus": "Application Summary Viewed 4 hours ago"
+    "recruiterStatus": "Application Summary Viewed Today"
   },
   {
     "id": "101226000187",
@@ -5128,7 +5128,7 @@
     "location": "Riyadh - Saudi Arabia",
     "url": "https://www.naukrigulf.com/relay-protection-engineer-jobs-in-riyadh-saudi-arabia-in-first-national-human-resources-company-2-to-4-years-n-cd-105670-jid-241226000096",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "241226000024",
@@ -5145,7 +5145,7 @@
     "location": "Doha - Qatar",
     "url": "https://www.naukrigulf.com/l2-network-engineer-jobs-in-doha-qatar-in-buai-technologies-1-to-6-years-n-cd-20010126-jid-111226500597",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "141226500743",
@@ -5156,7 +5156,7 @@
     "location": "Al Kuwait - Kuwait",
     "url": "https://www.naukrigulf.com/planning-engineer-jobs-in-al-kuwait-kuwait-in-hot-engineering-construction-co-2-to-5-years-n-cd-10005866-jid-141226500743",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted Today"
   },
   {
     "id": "291126000029",
@@ -5274,6 +5274,35 @@
   },
   {
     "id": "151226500410",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "251226000064",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "251226000078",
+    "date": "2026-12-25",
+    "time": "5:33:43 pm",
+    "title": "IT Desktop Support Engineer",
+    "company": "Dicetek LLC",
+    "location": "Sharjah - United Arab Emirates (UAE)",
+    "url": "https://www.naukrigulf.com/it-desktop-support-engineer-jobs-in-sharjah-uae-in-dicetek-llc-2-to-5-years-m-cd-41691-jid-251226000078",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted Today"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-25",
     "status": "skipped",
     "reason": "unconfirmed"
