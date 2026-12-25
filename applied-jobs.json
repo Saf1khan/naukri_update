@@ -20591,5 +20591,51 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "210926027537",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "031126929037",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "031126928997",
+    "date": "2026-12-25",
+    "time": "8:45:22 pm",
+    "title": "Python - Data Processing",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-python-data-processing-infosys-limited-bengaluru-2-to-3-years-031126928997",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "031126929001",
+    "date": "2026-12-25",
+    "time": "8:48:12 pm",
+    "title": "AI Data Engineer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-ai-data-engineer-infosys-limited-bengaluru-3-to-5-years-031126929001",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
