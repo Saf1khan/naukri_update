@@ -20397,5 +20397,71 @@
     "url": "https://www.naukri.com/job-listings-mechanical-design-engineer-hitachi-energy-india-limited-maneja-2-to-7-years-241226927492",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "251226009759",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251226009166",
+    "date": "2026-12-25",
+    "time": "4:15:47 pm",
+    "title": "Test Engineer",
+    "company": "Movate Technologies",
+    "url": "https://www.naukri.com/job-listings-test-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226009166",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226009099",
+    "date": "2026-12-25",
+    "time": "4:15:53 pm",
+    "title": "Ai Ml Engineer",
+    "company": "Movate Technologies",
+    "url": "https://www.naukri.com/job-listings-ai-ml-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-3-years-251226009099",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226007025",
+    "date": "2026-12-25",
+    "time": "4:15:59 pm",
+    "title": "PHP Web Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-php-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-251226007025",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226007000",
+    "date": "2026-12-25",
+    "time": "4:16:06 pm",
+    "title": "Junior Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-junior-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-251226007000",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226009723",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251126013112",
+    "date": "2026-12-25",
+    "time": "4:16:31 pm",
+    "title": "Cad Automation Engineer",
+    "company": "TeamLease Digital",
+    "url": "https://www.naukri.com/job-listings-cad-automation-engineer-teamlease-digital-pune-2-to-7-years-251126013112",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]

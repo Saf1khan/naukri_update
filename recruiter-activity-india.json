@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-24 9:57:57 pm IST",
+  "lastSyncedAt": "2026-12-25 4:16:37 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1712
+    "recruiterActionsOnApplies": 278,
+    "totalApplies90Days": 1686
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "241226927492",
-      "title": "Mechanical Design Engineer",
-      "company": "Hitachi Energy India Limited",
-      "location": "",
+      "jobId": "251226007000",
+      "title": "Junior Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 21:57:48"
+      "modifiedDate": "2026-12-25 16:16:03"
     },
     {
-      "jobId": "241226927510",
-      "title": "Factory Test Room Engineer - Power Transformer",
-      "company": "Hitachi Energy India Limited",
-      "location": "",
+      "jobId": "251226007025",
+      "title": "PHP Web Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 21:57:40"
+      "modifiedDate": "2026-12-25 16:15:56"
     },
     {
-      "jobId": "241226927038",
-      "title": "Software Engineer",
-      "company": "Motorola Solutions Kodiak Networks India Private Limited",
+      "jobId": "251226009099",
+      "title": "Ai Ml Engineer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 16:15:50"
+    },
+    {
+      "jobId": "251226009166",
+      "title": "Test Engineer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 16:15:45"
+    },
+    {
+      "jobId": "251226009759",
+      "title": "Junior Engineer - Quality",
+      "company": "Suprajit Engineering",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 21:57:15"
+      "modifiedDate": "2026-12-25 16:15:42"
     },
     {
-      "jobId": "241226927297",
-      "title": "Firmware Engineer",
+      "jobId": "021126014802",
+      "title": "Python Developer Blore Chennai & Pune 4+ Yrs",
+      "company": "White Horse Manpower Consultancy",
+      "location": "Bengaluru, Pune, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-02 16:53:37"
+    },
+    {
+      "jobId": "261126009980",
+      "title": "Software Developer - Office / Hybrid ( Freshers Can apply)",
+      "company": "Softtech",
+      "location": "Hyderabad, Bengaluru, Delhi / NCR",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-29 00:35:10"
+    },
+    {
+      "jobId": "241226927279",
+      "title": "Junior AI/ML Engineer",
       "company": "Luxoft India LLP",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-24 23:03:58"
+    },
+    {
+      "jobId": "241226927024",
+      "title": "CPU Verification Engineer",
+      "company": "Intel Technology India Pvt Ltd",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 21:57:10"
+      "modifiedDate": "2026-12-24 23:02:50"
     },
     {
-      "jobId": "241226927342",
-      "title": "Fullstack Engineer",
-      "company": "Luxoft India LLP",
-      "location": "Bengaluru",
+      "jobId": "241226927537",
+      "title": "Engineer - Embedded SW Development",
+      "company": "GE RENEWABLE ENERGY TECHNOLOGIES PRIVATE LIMITED",
+      "location": "Hyderabad",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 21:57:00"
-    },
-    {
-      "jobId": "241226028419",
-      "title": "Software Engineer",
-      "company": "Alight",
-      "location": "Gurugram, Chennai, Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 20:44:39"
-    },
-    {
-      "jobId": "241226028144",
-      "title": "Java Full Stack (React) Developer",
-      "company": "NTT DATA, Inc.",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 20:38:44"
-    },
-    {
-      "jobId": "241226028041",
-      "title": "React UI Developer",
-      "company": "NTT DATA, Inc.",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 19:33:54"
-    },
-    {
-      "jobId": "241226027621",
-      "title": "Jr. Full Stack Developer",
-      "company": "Switch My Loan",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 19:29:50"
-    },
-    {
-      "jobId": "241226027753",
-      "title": "Urgent Opening | Full Stack Developer",
-      "company": "Intlum Technology",
-      "location": "Kolkata",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 19:29:03"
+      "modifiedDate": "2026-12-24 23:00:33"
     }
   ]
 }
