@@ -20463,5 +20463,72 @@
     "url": "https://www.naukri.com/job-listings-cad-automation-engineer-teamlease-digital-pune-2-to-7-years-251126013112",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "251226010835",
+    "date": "2026-12-25",
+    "time": "5:20:20 pm",
+    "title": "Sdet Automation Test Engineer",
+    "company": "Glocal Manpower",
+    "url": "https://www.naukri.com/job-listings-sdet-automation-test-engineer-glocal-manpower-mumbai-all-areas-3-to-8-years-251226010835",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "211226917926",
+    "date": "2026-12-25",
+    "time": "5:20:41 pm",
+    "title": "Genesys Developer / Engineer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-genesys-developer-engineer-infosys-limited-bengaluru-3-to-5-years-211226917926",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "251226008836",
+    "date": "2026-12-25",
+    "time": "5:20:48 pm",
+    "title": "Front End Developer",
+    "company": "Movate Technologies",
+    "url": "https://www.naukri.com/job-listings-front-end-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008836",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226008895",
+    "date": "2026-12-25",
+    "time": "5:21:53 pm",
+    "title": "Backend Developer",
+    "company": "Movate Technologies",
+    "url": "https://www.naukri.com/job-listings-backend-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008895",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "081026013064",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251226009885",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251226008934",
+    "date": "2026-12-25",
+    "time": "5:22:37 pm",
+    "title": "Openings For .net Developers",
+    "company": "Creative Solutions",
+    "url": "https://www.naukri.com/job-listings-openings-for-net-developers-creative-solutions-bengaluru-0-to-0-years-251226008934",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]

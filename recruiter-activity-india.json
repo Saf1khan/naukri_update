@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-25 4:16:37 pm IST",
+  "lastSyncedAt": "2026-12-25 5:22:43 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 278,
-    "totalApplies90Days": 1686
+    "totalApplies90Days": 1691
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "251226008934",
+      "title": "Openings For .net Developers",
+      "company": "Creative Solutions",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 17:22:34"
+    },
+    {
+      "jobId": "251226008895",
+      "title": "Backend Developer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 17:21:51"
+    },
+    {
+      "jobId": "251226008836",
+      "title": "Front End Developer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 17:20:45"
+    },
+    {
+      "jobId": "211226917926",
+      "title": "Genesys Developer / Engineer",
+      "company": "Infosys Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 17:20:39"
+    },
+    {
+      "jobId": "251226010835",
+      "title": "Sdet Automation Test Engineer",
+      "company": "Glocal Manpower",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 17:20:18"
+    },
     {
       "jobId": "251226007000",
       "title": "Junior Developer",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-25 16:15:42"
-    },
-    {
-      "jobId": "021126014802",
-      "title": "Python Developer Blore Chennai & Pune 4+ Yrs",
-      "company": "White Horse Manpower Consultancy",
-      "location": "Bengaluru, Pune, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-02 16:53:37"
-    },
-    {
-      "jobId": "261126009980",
-      "title": "Software Developer - Office / Hybrid ( Freshers Can apply)",
-      "company": "Softtech",
-      "location": "Hyderabad, Bengaluru, Delhi / NCR",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-29 00:35:10"
-    },
-    {
-      "jobId": "241226927279",
-      "title": "Junior AI/ML Engineer",
-      "company": "Luxoft India LLP",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 23:03:58"
-    },
-    {
-      "jobId": "241226927024",
-      "title": "CPU Verification Engineer",
-      "company": "Intel Technology India Pvt Ltd",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 23:02:50"
-    },
-    {
-      "jobId": "241226927537",
-      "title": "Engineer - Embedded SW Development",
-      "company": "GE RENEWABLE ENERGY TECHNOLOGIES PRIVATE LIMITED",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-24 23:00:33"
     }
   ]
 }
