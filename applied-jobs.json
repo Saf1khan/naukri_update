@@ -20412,7 +20412,7 @@
     "company": "Movate Technologies",
     "url": "https://www.naukri.com/job-listings-test-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226009166",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -20423,7 +20423,7 @@
     "company": "Movate Technologies",
     "url": "https://www.naukri.com/job-listings-ai-ml-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-3-years-251226009099",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -20494,7 +20494,7 @@
     "company": "Movate Technologies",
     "url": "https://www.naukri.com/job-listings-front-end-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008836",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -20505,7 +20505,7 @@
     "company": "Movate Technologies",
     "url": "https://www.naukri.com/job-listings-backend-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008895",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -20530,5 +20530,66 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "251226011498",
+    "date": "2026-12-25",
+    "time": "7:25:18 pm",
+    "title": "Software Developer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-software-developer-onzestt-services-hyderabad-ahmedabad-bengaluru-3-to-8-years-251226011498",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Ahmedabad, Bengaluru"
+  },
+  {
+    "id": "251226011402",
+    "date": "2026-12-25",
+    "time": "7:25:25 pm",
+    "title": "Software Engineer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-software-engineer-onzestt-services-hyderabad-chennai-bengaluru-3-to-8-years-251226011402",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "251226011662",
+    "date": "2026-12-25",
+    "time": "7:25:41 pm",
+    "title": ".Net Developer (React, Azure, SQL, CI/CD, Github) Kolkata - For a UK B",
+    "company": "Starlight Hr Consulting",
+    "url": "https://www.naukri.com/job-listings-net-developer-react-azure-sql-ci-cd-github-kolkata-for-a-uk-b-starlight-hr-consulting-kolkata-3-to-8-years-251226011662",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Kolkata"
+  },
+  {
+    "id": "151226037627",
+    "date": "2026-12-25",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "251226010988",
+    "date": "2026-12-25",
+    "time": "7:27:54 pm",
+    "title": "Engineer",
+    "company": "Joyson Safety Systems",
+    "url": "https://www.naukri.com/job-listings-engineer-joyson-safety-systems-chennai-1-to-2-years-251226010988",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "251226010949",
+    "date": "2026-12-25",
+    "time": "7:28:00 pm",
+    "title": "Process Engineer @ Mumbai Location on contract",
+    "company": "MMK",
+    "url": "https://www.naukri.com/job-listings-process-engineer-mumbai-location-on-contract-mmk-mumbai-3-to-6-years-251226010949",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]

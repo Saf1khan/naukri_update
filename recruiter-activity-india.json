@@ -1,13 +1,85 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-25 5:22:43 pm IST",
+  "lastSyncedAt": "2026-12-25 7:28:06 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 278,
-    "totalApplies90Days": 1691
+    "recruiterActionsOnApplies": 282,
+    "totalApplies90Days": 1696
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "251226010949",
+      "title": "Process Engineer @ Mumbai Location on contract",
+      "company": "MMK ",
+      "location": "Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 19:27:57"
+    },
+    {
+      "jobId": "251226010988",
+      "title": "Engineer",
+      "company": "Joyson Safety Systems",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 19:27:51"
+    },
+    {
+      "jobId": "251226011662",
+      "title": ".Net Developer (React, Azure, SQL, CI/CD, Github) Kolkata - For a UK B",
+      "company": "Starlight Hr Consulting",
+      "location": "Kolkata",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 19:25:39"
+    },
+    {
+      "jobId": "251226011402",
+      "title": "Software Engineer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 19:25:22"
+    },
+    {
+      "jobId": "251226011498",
+      "title": "Software Developer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad, Ahmedabad, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-25 19:25:15"
+    },
+    {
+      "jobId": "251226008836",
+      "title": "Front End Developer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-25 17:20:45"
+    },
+    {
+      "jobId": "251226008895",
+      "title": "Backend Developer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-25 17:21:50"
+    },
+    {
+      "jobId": "251226009166",
+      "title": "Test Engineer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-25 16:15:44"
+    },
+    {
+      "jobId": "251226009099",
+      "title": "Ai Ml Engineer",
+      "company": "Movate Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-25 16:15:50"
+    },
     {
       "jobId": "251226008934",
       "title": "Openings For .net Developers",
@@ -15,78 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-25 17:22:34"
-    },
-    {
-      "jobId": "251226008895",
-      "title": "Backend Developer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 17:21:51"
-    },
-    {
-      "jobId": "251226008836",
-      "title": "Front End Developer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 17:20:45"
-    },
-    {
-      "jobId": "211226917926",
-      "title": "Genesys Developer / Engineer",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 17:20:39"
-    },
-    {
-      "jobId": "251226010835",
-      "title": "Sdet Automation Test Engineer",
-      "company": "Glocal Manpower",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 17:20:18"
-    },
-    {
-      "jobId": "251226007000",
-      "title": "Junior Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 16:16:03"
-    },
-    {
-      "jobId": "251226007025",
-      "title": "PHP Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 16:15:56"
-    },
-    {
-      "jobId": "251226009099",
-      "title": "Ai Ml Engineer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 16:15:50"
-    },
-    {
-      "jobId": "251226009166",
-      "title": "Test Engineer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 16:15:45"
-    },
-    {
-      "jobId": "251226009759",
-      "title": "Junior Engineer - Quality",
-      "company": "Suprajit Engineering",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 16:15:42"
     }
   ]
 }
