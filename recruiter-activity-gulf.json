@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-25 10:57:36 pm IST",
+  "lastSyncedAt": "2026-12-27 7:37:55 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,34 +9,64 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Software Support and Implementation Engineer- Dubai, UAE",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Lead Full-Stack & AI Integration Engineer",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
       "title": "IT Desktop Support Engineer",
       "company": "Dicetek LLC",
       "location": "Sharjah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 2 days ago"
     },
     {
       "title": "PLANNING ENGINEER",
       "company": "HOT Engineering & Construction Co.(KSCC)",
       "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 2 days ago"
     },
     {
       "title": "L2 Network Engineer",
       "company": "Buai Technologies",
       "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 2 days ago"
     },
     {
       "title": "Relay Protection Engineer",
       "company": "First National Human Resources Company",
       "location": "Riyadh - Saudi Arabia",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Summary Viewed 1 day ago"
     },
     {
       "title": "AI & Full-Stack Software Engineer",
       "company": "20Five",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Summary Viewed 1 day ago"
+      "recruiterStatus": "Application Downloaded Today"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Valuelabs",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted 5 days ago"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Client of Gulf Workforce",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "System Matched 5 days ago"
+    },
+    {
+      "title": "TECHNICAL ASSISTANT",
+      "company": "HOT Engineering & Construction Co.(KSCC)",
+      "location": "Al Kuwait - Kuwait",
+      "recruiterStatus": "Application Submitted 5 days ago"
     }
   ]
 }
