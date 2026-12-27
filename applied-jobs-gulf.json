@@ -5448,7 +5448,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/software-support-and-implementation-engineer-dubai-uae-jobs-in-dubai-uae-in-confidential-2-to-6-years-n-jid-271226000039",
     "status": "applied",
-    "recruiterStatus": "Application Submitted"
+    "recruiterStatus": "Application Submitted 22 minutes ago"
   },
   {
     "id": "061226000018",
@@ -5569,5 +5569,50 @@
     "date": "2026-12-27",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "251226500588",
+    "date": "2026-12-27",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "170826501052",
+    "date": "2026-12-27",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "170826501039",
+    "date": "2026-12-27",
+    "time": "10:37:11 pm",
+    "title": "DevOps Engineer",
+    "company": "Meebx Technologies",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/devops-engineer-jobs-in-dubai-uae-in-meebx-technologies-1-to-5-years-n-cd-40005642-jid-170826501039",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "170826501038",
+    "date": "2026-12-27",
+    "time": "10:37:20 pm",
+    "title": "Cloud Solutions Engineer",
+    "company": "Meebx Technologies",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/cloud-solutions-engineer-jobs-in-dubai-uae-in-meebx-technologies-1-to-6-years-n-cd-40005642-jid-170826501038",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "170826501043",
+    "date": "2026-12-27",
+    "time": "10:37:32 pm",
+    "title": "Web Application Developer (Laravel / .NET)",
+    "company": "Meebx Technologies",
+    "location": "Dubai - United Arab Emirates",
+    "url": "https://www.naukrigulf.com/web-application-developer-jobs-in-dubai-uae-in-meebx-technologies-1-to-5-years-n-cd-40005642-jid-170826501043",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
