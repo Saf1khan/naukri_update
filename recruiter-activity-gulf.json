@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-28 10:57:05 pm IST",
+  "lastSyncedAt": "2026-12-29 2:45:16 am IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,16 +9,22 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Software Engineer",
+      "company": "Valuelabs",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "System Matched"
+    },
+    {
       "title": "Technical Support Specialist ( Arabic/ English )",
       "company": "Confidential Company",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 2 hours ago"
     },
     {
       "title": "Junior DevOps / Cloud Support",
       "company": "Meebx Technologies",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted"
+      "recruiterStatus": "Application Submitted 2 hours ago"
     },
     {
       "title": "Web Application Developer (Laravel / .NET)",
@@ -31,42 +37,6 @@
       "company": "Meebx Technologies",
       "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "DevOps Engineer",
-      "company": "Meebx Technologies",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted Today"
-    },
-    {
-      "title": "Software Support and Implementation Engineer- Dubai, UAE",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Lead Full-Stack & AI Integration Engineer",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "IT Desktop Support Engineer",
-      "company": "Dicetek LLC",
-      "location": "Sharjah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "PLANNING ENGINEER",
-      "company": "HOT Engineering & Construction Co.(KSCC)",
-      "location": "Al Kuwait - Kuwait",
-      "recruiterStatus": "Application Submitted 3 days ago"
-    },
-    {
-      "title": "L2 Network Engineer",
-      "company": "Buai Technologies",
-      "location": "Doha - Qatar",
-      "recruiterStatus": "Application Submitted 3 days ago"
     }
   ]
 }
