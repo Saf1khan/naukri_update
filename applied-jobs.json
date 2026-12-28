@@ -19105,7 +19105,7 @@
     "company": "Myraid",
     "url": "https://www.naukri.com/job-listings-software-development-engineer-1-myraid-bengaluru-1-to-3-years-221226021140",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -20445,7 +20445,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-junior-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-251226007000",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -20561,7 +20561,7 @@
     "company": "Starlight Hr Consulting",
     "url": "https://www.naukri.com/job-listings-net-developer-react-azure-sql-ci-cd-github-kolkata-for-a-uk-b-starlight-hr-consulting-kolkata-3-to-8-years-251226011662",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Kolkata"
   },
   {
@@ -20649,5 +20649,66 @@
     "date": "2026-12-25",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226016115",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226014472",
+    "date": "2026-12-28",
+    "time": "5:18:49 pm",
+    "title": "Automation Test Engineer",
+    "company": "SG Lottery India",
+    "url": "https://www.naukri.com/job-listings-automation-test-engineer-sg-india-bengaluru-2-to-5-years-281226014472",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "281226914447",
+    "date": "2026-12-28",
+    "time": "5:18:55 pm",
+    "title": "Full Stack Professional",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-full-stack-professional-infosys-limited-bengaluru-2-to-7-years-281226914447",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "281226013731",
+    "date": "2026-12-28",
+    "time": "5:19:03 pm",
+    "title": "Python Software Developer",
+    "company": "Simplify3x Software",
+    "url": "https://www.naukri.com/job-listings-python-software-developer-simplify3x-software-bengaluru-3-to-5-years-281226013731",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "281226013198",
+    "date": "2026-12-28",
+    "time": "5:19:10 pm",
+    "title": "Test Engineer",
+    "company": "iOPEX",
+    "url": "https://www.naukri.com/job-listings-test-engineer-iopex-hyderabad-chennai-bengaluru-3-to-7-years-281226013198",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "281226016640",
+    "date": "2026-12-28",
+    "time": "5:19:27 pm",
+    "title": "Embedded Engineer",
+    "company": "Vvdn Technologies",
+    "url": "https://www.naukri.com/job-listings-embedded-engineer-vvdn-technologies-gurugram-manesar-2-to-5-years-281226016640",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Gurugram, Manesar"
   }
 ]

@@ -1,13 +1,77 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-25 10:15:10 pm IST",
+  "lastSyncedAt": "2026-12-28 5:19:33 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 282,
-    "totalApplies90Days": 1699
+    "recruiterActionsOnApplies": 278,
+    "totalApplies90Days": 1650
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "281226016640",
+      "title": "Embedded Engineer",
+      "company": "Vvdn Technologies",
+      "location": "Gurugram, Manesar",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 17:19:24"
+    },
+    {
+      "jobId": "281226013198",
+      "title": "Test Engineer",
+      "company": "iOPEX",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 17:19:07"
+    },
+    {
+      "jobId": "281226013731",
+      "title": "Python Software Developer",
+      "company": "Simplify3x Software",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 17:19:00"
+    },
+    {
+      "jobId": "281226914447",
+      "title": "Full Stack Professional",
+      "company": "Infosys Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 17:18:52"
+    },
+    {
+      "jobId": "281226014472",
+      "title": "Automation Test Engineer",
+      "company": "SG Lottery India",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 17:18:46"
+    },
+    {
+      "jobId": "221226021140",
+      "title": "Software Development Engineer 1",
+      "company": "Myraid",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-26 17:53:03"
+    },
+    {
+      "jobId": "251226011662",
+      "title": ".Net Developer (React, Azure, SQL, CI/CD, Github) Kolkata - For a UK B",
+      "company": "Starlight Hr Consulting",
+      "location": "Kolkata",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-25 19:25:39"
+    },
+    {
+      "jobId": "251226007000",
+      "title": "Junior Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-26 09:47:04"
+    },
     {
       "jobId": "031126929001",
       "title": "AI Data Engineer",
@@ -23,70 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-25 20:45:20"
-    },
-    {
-      "jobId": "031126929037",
-      "title": "Python - Data Processing",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 20:45:14"
-    },
-    {
-      "jobId": "251226010949",
-      "title": "Process Engineer @ Mumbai Location on contract",
-      "company": "MMK ",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 19:27:57"
-    },
-    {
-      "jobId": "251226010988",
-      "title": "Engineer",
-      "company": "Joyson Safety Systems",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 19:27:51"
-    },
-    {
-      "jobId": "251226011662",
-      "title": ".Net Developer (React, Azure, SQL, CI/CD, Github) Kolkata - For a UK B",
-      "company": "Starlight Hr Consulting",
-      "location": "Kolkata",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 19:25:39"
-    },
-    {
-      "jobId": "251226011402",
-      "title": "Software Engineer",
-      "company": "Onzestt Services",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 19:25:22"
-    },
-    {
-      "jobId": "251226011498",
-      "title": "Software Developer",
-      "company": "Onzestt Services",
-      "location": "Hyderabad, Ahmedabad, Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 19:25:15"
-    },
-    {
-      "jobId": "251226008836",
-      "title": "Front End Developer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-25 17:20:45"
-    },
-    {
-      "jobId": "251226008895",
-      "title": "Backend Developer",
-      "company": "Movate Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-25 17:21:50"
     }
   ]
 }
