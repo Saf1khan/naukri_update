@@ -19367,7 +19367,7 @@
     "company": "Anusha Bazaar Technologies",
     "url": "https://www.naukri.com/job-listings-software-developer-anusha-bazaar-technologies-russia-0-to-0-years-221226032380",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Contact Viewed",
     "location": "Russia"
   },
   {
@@ -20710,5 +20710,78 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Gurugram, Manesar"
+  },
+  {
+    "id": "281226019634",
+    "date": "2026-12-28",
+    "time": "7:14:31 pm",
+    "title": "Devops Engineer",
+    "company": "Movate Technologies",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-movate-technologies-chennai-bengaluru-1-to-6-years-281226019634",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Chennai"
+  },
+  {
+    "id": "281226019174",
+    "date": "2026-12-28",
+    "time": "7:14:39 pm",
+    "title": "Agentic AI - Developer/Presales/Consulting",
+    "company": "iOPEX",
+    "url": "https://www.naukri.com/job-listings-agentic-ai-developer-presales-consulting-iopex-technologies-chennai-bengaluru-2-to-7-years-281226019174",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Chennai"
+  },
+  {
+    "id": "281226018290",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226019933",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "270526935815",
+    "date": "2026-12-28",
+    "time": "7:14:59 pm",
+    "title": "Java Full Stack Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-3-to-5-years-270526935815",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "281226919322",
+    "date": "2026-12-28",
+    "time": "7:15:16 pm",
+    "title": "MS SQL Developer | SQL Server Specialist",
+    "company": "Jero Technologies",
+    "url": "https://www.naukri.com/job-listings-ms-sql-developer-sql-server-specialist-jero-technologies-pune-delhi-ncr-3-to-4-years-281226919322",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Delhi / NCR, Pune"
+  },
+  {
+    "id": "281226019050",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226918943",
+    "date": "2026-12-28",
+    "time": "7:15:29 pm",
+    "title": "AI Engineer",
+    "company": "Leading Client",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-codemind-staffing-solutions-chennai-2-to-6-years-281226918943",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
   }
 ]

@@ -1,13 +1,77 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-28 5:19:33 pm IST",
+  "lastSyncedAt": "2026-12-28 7:15:35 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 278,
-    "totalApplies90Days": 1650
+    "recruiterActionsOnApplies": 281,
+    "totalApplies90Days": 1644
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "281226918943",
+      "title": "AI Engineer",
+      "company": "Codemind Staffing Solutions",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 19:15:27"
+    },
+    {
+      "jobId": "281226919322",
+      "title": "MS SQL Developer | SQL Server Specialist",
+      "company": "Jero Technologies",
+      "location": "Delhi / NCR, Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 19:15:13"
+    },
+    {
+      "jobId": "270526935815",
+      "title": "Java Full Stack Developer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 19:14:57"
+    },
+    {
+      "jobId": "281226019174",
+      "title": "Agentic AI - Developer/Presales/Consulting",
+      "company": "iOPEX Technologies",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 19:14:36"
+    },
+    {
+      "jobId": "281226019634",
+      "title": "Devops Engineer",
+      "company": "Movate Technologies",
+      "location": "Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 19:14:28"
+    },
+    {
+      "jobId": "241226023579",
+      "title": "Python AI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-24 17:36:12"
+    },
+    {
+      "jobId": "241226023673",
+      "title": "Full Stack GenAI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-24 17:39:42"
+    },
+    {
+      "jobId": "221226032380",
+      "title": "Software Developer",
+      "company": "Anusha Bazaar Technologies",
+      "location": "Russia",
+      "recruiterStatus": "Contact Viewed",
+      "modifiedDate": "2026-12-22 20:51:39"
+    },
     {
       "jobId": "281226016640",
       "title": "Embedded Engineer",
@@ -23,70 +87,6 @@
       "location": "Hyderabad, Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-28 17:19:07"
-    },
-    {
-      "jobId": "281226013731",
-      "title": "Python Software Developer",
-      "company": "Simplify3x Software",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 17:19:00"
-    },
-    {
-      "jobId": "281226914447",
-      "title": "Full Stack Professional",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 17:18:52"
-    },
-    {
-      "jobId": "281226014472",
-      "title": "Automation Test Engineer",
-      "company": "SG Lottery India",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 17:18:46"
-    },
-    {
-      "jobId": "221226021140",
-      "title": "Software Development Engineer 1",
-      "company": "Myraid",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-26 17:53:03"
-    },
-    {
-      "jobId": "251226011662",
-      "title": ".Net Developer (React, Azure, SQL, CI/CD, Github) Kolkata - For a UK B",
-      "company": "Starlight Hr Consulting",
-      "location": "Kolkata",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-25 19:25:39"
-    },
-    {
-      "jobId": "251226007000",
-      "title": "Junior Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-26 09:47:04"
-    },
-    {
-      "jobId": "031126929001",
-      "title": "AI Data Engineer",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 20:48:10"
-    },
-    {
-      "jobId": "031126928997",
-      "title": "Python - Data Processing",
-      "company": "Infosys Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-25 20:45:20"
     }
   ]
 }
