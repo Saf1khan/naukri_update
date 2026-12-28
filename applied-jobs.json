@@ -20783,5 +20783,89 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Chennai"
+  },
+  {
+    "id": "281226020378",
+    "date": "2026-12-28",
+    "time": "10:17:33 pm",
+    "title": "Software Development Engineer at A FinTech Company",
+    "company": "Talentzo Delhi",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-281226020378",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "281226021065",
+    "date": "2026-12-28",
+    "time": "10:17:46 pm",
+    "title": "Front End Developer",
+    "company": "Sirigiri Software Solutions",
+    "url": "https://www.naukri.com/job-listings-front-end-developer-sirigiri-software-solutions-hyderabad-0-to-2-years-281226021065",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "281226021063",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226021026",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226021202",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226021094",
+    "date": "2026-12-28",
+    "time": "10:19:14 pm",
+    "title": "ML Intern",
+    "company": "Elvora Technologies",
+    "url": "https://www.naukri.com/job-listings-ml-intern-elvora-technologies-amravati-0-to-1-years-281226021094",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Amravati"
+  },
+  {
+    "id": "281226020816",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226020773",
+    "date": "2026-12-28",
+    "time": "10:19:24 pm",
+    "title": "Azure Cloud Engineer",
+    "company": "NTT DATA, Inc.",
+    "url": "https://www.naukri.com/job-listings-azure-cloud-engineer-ntt-data-inc-pune-2-to-4-years-281226020773",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "281226020751",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226020437",
+    "date": "2026-12-28",
+    "time": "10:19:42 pm",
+    "title": "AI Developer",
+    "company": "PCB Apps",
+    "url": "https://www.naukri.com/job-listings-ai-developer-pcb-apps-hyderabad-3-to-5-years-281226020437",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]

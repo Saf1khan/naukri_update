@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-28 7:15:35 pm IST",
+  "lastSyncedAt": "2026-12-28 10:19:48 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 281,
-    "totalApplies90Days": 1644
+    "recruiterActionsOnApplies": 279,
+    "totalApplies90Days": 1638
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "281226020773",
+      "title": "Azure Cloud Engineer",
+      "company": "NTT DATA, Inc.",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:19:22"
+    },
+    {
+      "jobId": "281226021094",
+      "title": "ML Intern",
+      "company": "Elvora Technologies",
+      "location": "Amravati",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:19:11"
+    },
+    {
+      "jobId": "281226021026",
+      "title": "Microsoft SQL Developer - Fresher",
+      "company": "Aarya Consulting",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:18:56"
+    },
+    {
+      "jobId": "281226021063",
+      "title": "Dot Net Developer - Fresher",
+      "company": "Aarya Consulting",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:18:22"
+    },
+    {
+      "jobId": "281226021065",
+      "title": "Front End Developer",
+      "company": "Sirigiri Software Solutions",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:17:44"
+    },
+    {
+      "jobId": "281226020378",
+      "title": "Software Development Engineer at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 22:17:29"
+    },
     {
       "jobId": "281226918943",
       "title": "AI Engineer",
@@ -39,54 +87,6 @@
       "location": "Bengaluru, Chennai",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-28 19:14:36"
-    },
-    {
-      "jobId": "281226019634",
-      "title": "Devops Engineer",
-      "company": "Movate Technologies",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 19:14:28"
-    },
-    {
-      "jobId": "241226023579",
-      "title": "Python AI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-24 17:36:12"
-    },
-    {
-      "jobId": "241226023673",
-      "title": "Full Stack GenAI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-24 17:39:42"
-    },
-    {
-      "jobId": "221226032380",
-      "title": "Software Developer",
-      "company": "Anusha Bazaar Technologies",
-      "location": "Russia",
-      "recruiterStatus": "Contact Viewed",
-      "modifiedDate": "2026-12-22 20:51:39"
-    },
-    {
-      "jobId": "281226016640",
-      "title": "Embedded Engineer",
-      "company": "Vvdn Technologies",
-      "location": "Gurugram, Manesar",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 17:19:24"
-    },
-    {
-      "jobId": "281226013198",
-      "title": "Test Engineer",
-      "company": "iOPEX",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 17:19:07"
     }
   ]
 }
