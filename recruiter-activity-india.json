@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-28 10:19:48 pm IST",
+  "lastSyncedAt": "2026-12-28 11:47:37 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 279,
-    "totalApplies90Days": 1638
+    "totalApplies90Days": 1643
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "261226003614",
+      "title": "Node Js Developer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 23:47:29"
+    },
+    {
+      "jobId": "281226020588",
+      "title": "Engineers & Technicians",
+      "company": "Rayhawks Technology",
+      "location": "Hyderabad, Vijayawada, Visakhapatnam",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 23:46:42"
+    },
+    {
+      "jobId": "281226019021",
+      "title": "Frontend Web Developer",
+      "company": "Myraid",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 23:45:47"
+    },
+    {
+      "jobId": "281226020554",
+      "title": "AI Software Developer",
+      "company": "Ravirajsinh Dhirajsinh Parmar",
+      "location": "Rajkot",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 23:44:57"
+    },
+    {
+      "jobId": "281226020368",
+      "title": "Quantitative Developer - Procing and Scoring",
+      "company": "Glynac",
+      "location": "United States (USA)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-28 23:44:18"
+    },
     {
       "jobId": "281226020773",
       "title": "Azure Cloud Engineer",
@@ -47,46 +87,6 @@
       "location": "Hyderabad",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-28 22:17:44"
-    },
-    {
-      "jobId": "281226020378",
-      "title": "Software Development Engineer at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 22:17:29"
-    },
-    {
-      "jobId": "281226918943",
-      "title": "AI Engineer",
-      "company": "Codemind Staffing Solutions",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 19:15:27"
-    },
-    {
-      "jobId": "281226919322",
-      "title": "MS SQL Developer | SQL Server Specialist",
-      "company": "Jero Technologies",
-      "location": "Delhi / NCR, Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 19:15:13"
-    },
-    {
-      "jobId": "270526935815",
-      "title": "Java Full Stack Developer",
-      "company": "Infosys",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 19:14:57"
-    },
-    {
-      "jobId": "281226019174",
-      "title": "Agentic AI - Developer/Presales/Consulting",
-      "company": "iOPEX Technologies",
-      "location": "Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 19:14:36"
     }
   ]
 }

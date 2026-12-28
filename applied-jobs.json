@@ -20867,5 +20867,72 @@
     "url": "https://www.naukri.com/job-listings-ai-developer-pcb-apps-hyderabad-3-to-5-years-281226020437",
     "status": "applied",
     "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "281226021494",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "300726022169",
+    "date": "2026-12-28",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226020368",
+    "date": "2026-12-28",
+    "time": "11:44:21 pm",
+    "title": "Quantitative Developer - Procing and Scoring",
+    "company": "Glynac",
+    "url": "https://www.naukri.com/job-listings-quantitative-developer-procing-and-scoring-glynac-united-states-usa-3-to-8-years-281226020368",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "United States (USA)"
+  },
+  {
+    "id": "281226020554",
+    "date": "2026-12-28",
+    "time": "11:44:59 pm",
+    "title": "AI Software Developer",
+    "company": "Ravirajsinh Dhirajsinh Parmar",
+    "url": "https://www.naukri.com/job-listings-ai-software-developer-ravirajsinh-dhirajsinh-parmar-rajkot-0-to-3-years-281226020554",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Rajkot"
+  },
+  {
+    "id": "281226019021",
+    "date": "2026-12-28",
+    "time": "11:45:50 pm",
+    "title": "Frontend Web Developer",
+    "company": "Myraid",
+    "url": "https://www.naukri.com/job-listings-frontend-web-developer-myraid-bengaluru-1-to-2-years-281226019021",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "281226020588",
+    "date": "2026-12-28",
+    "time": "11:46:45 pm",
+    "title": "Engineers & Technicians",
+    "company": "Rayhawks Technology",
+    "url": "https://www.naukri.com/job-listings-engineers-technicians-rayhawks-technology-vijayawada-visakhapatnam-hyderabad-0-to-2-years-281226020588",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Vijayawada, Visakhapatnam"
+  },
+  {
+    "id": "261226003614",
+    "date": "2026-12-28",
+    "time": "11:47:31 pm",
+    "title": "Node Js Developer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-node-js-developer-onzestt-services-hyderabad-chennai-bengaluru-3-to-8-years-261226003614",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
   }
 ]
