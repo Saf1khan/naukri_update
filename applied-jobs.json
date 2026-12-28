@@ -20934,5 +20934,162 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "281226021494",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "300726022169",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "141226021652",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "291226000022",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226021202",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226020816",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226020751",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226504053",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "281226501537",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226005437",
+    "date": "2026-12-29",
+    "time": "1:33:45 am",
+    "title": "Fullstack Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-281226005437",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "281226002208",
+    "date": "2026-12-29",
+    "time": "1:33:51 am",
+    "title": "Web Developer",
+    "company": "Creative Hands HR",
+    "url": "https://www.naukri.com/job-listings-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-281226002208",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "281226007160",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226502425",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "291226000115",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "291226000117",
+    "date": "2026-12-29",
+    "time": "1:34:52 am",
+    "title": "Software Developer",
+    "company": "Uniabroadly",
+    "url": "https://www.naukri.com/job-listings-software-developer-uniabroadly-india-0-to-1-years-291226000117",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "India"
+  },
+  {
+    "id": "281226020275",
+    "date": "2026-12-29",
+    "time": "1:36:05 am",
+    "title": "Quantitative Developer, Statistics and Research",
+    "company": "Glynac",
+    "url": "https://www.naukri.com/job-listings-quantitative-developer-statistics-and-research-glynac-united-states-usa-3-to-8-years-281226020275",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "United States (USA)"
+  },
+  {
+    "id": "161126001769",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226019218",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226019363",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226005772",
+    "date": "2026-12-29",
+    "time": "1:38:23 am",
+    "title": "Electrical Site Engineer",
+    "company": "Yamini Shailesh Pathak",
+    "url": "https://www.naukri.com/job-listings-electrical-site-engineer-yamini-shailesh-pathak-vadodara-0-to-2-years-281226005772",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Vadodara"
   }
 ]
