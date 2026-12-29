@@ -21523,5 +21523,11 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Bengaluru"
+  },
+  {
+    "id": "291226026037",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
