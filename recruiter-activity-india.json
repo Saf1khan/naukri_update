@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-29 6:49:49 pm IST",
+  "lastSyncedAt": "2026-12-29 8:45:33 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 282,
-    "totalApplies90Days": 1632
+    "totalApplies90Days": 1629
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "291226025404",
+      "title": "Etl Developer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 20:36:41"
+    },
+    {
+      "jobId": "291226024933",
+      "title": "AI-Native Full Stack Developer",
+      "company": "Cresc Datasoft",
+      "location": "Bengaluru, Coimbatore",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 20:36:28"
+    },
+    {
+      "jobId": "241226023673",
+      "title": "Full Stack GenAI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-24 17:39:42"
+    },
     {
       "jobId": "291226024072",
       "title": "Software Application Engineer",
@@ -63,30 +87,6 @@
       "location": "Pune",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-11-17 01:10:58"
-    },
-    {
-      "jobId": "281226020378",
-      "title": "Software Development Engineer at A FinTech Company",
-      "company": "Talentzo Delhi",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-29 12:49:37"
-    },
-    {
-      "jobId": "281226019021",
-      "title": "Frontend Web Developer",
-      "company": "Myraid",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-29 12:33:18"
-    },
-    {
-      "jobId": "281226020588",
-      "title": "Engineers & Technicians",
-      "company": "Rayhawks Technology",
-      "location": "Hyderabad, Vijayawada, Visakhapatnam",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-28 23:46:42"
     }
   ]
 }
