@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-29 4:33:05 am IST",
+  "lastSyncedAt": "2026-12-29 7:01:57 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,22 +9,28 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Full Stack Web Developer",
+      "company": "Dubai Medical University",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "Software Engineer",
       "company": "Valuelabs",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched"
+      "recruiterStatus": "System Matched Today"
     },
     {
       "title": "Technical Support Specialist ( Arabic/ English )",
       "company": "Confidential Company",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 3 hours ago"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Junior DevOps / Cloud Support",
       "company": "Meebx Technologies",
       "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "Application Submitted 3 hours ago"
+      "recruiterStatus": "Application Submitted Today"
     },
     {
       "title": "Web Application Developer (Laravel / .NET)",
@@ -37,6 +43,30 @@
       "company": "Meebx Technologies",
       "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Meebx Technologies",
+      "location": "Dubai - United Arab Emirates",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "Software Support and Implementation Engineer- Dubai, UAE",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted 1 day ago"
+    },
+    {
+      "title": "Lead Full-Stack & AI Integration Engineer",
+      "company": "Confidential Company",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted 3 days ago"
+    },
+    {
+      "title": "IT Desktop Support Engineer",
+      "company": "Dicetek LLC",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted 4 days ago"
     }
   ]
 }
