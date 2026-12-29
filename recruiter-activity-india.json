@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-29 8:45:33 pm IST",
+  "lastSyncedAt": "2026-12-29 9:36:07 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 282,
+    "recruiterActionsOnApplies": 281,
     "totalApplies90Days": 1629
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "101226934338",
+      "title": "Production and Support Engineer - Hyderabad",
+      "company": "F&F Consulting Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 21:35:58"
+    },
+    {
+      "jobId": "101226934345",
+      "title": "Production and Support Engineer - Hyderabad",
+      "company": "F&F Consulting Services",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 21:35:52"
+    },
+    {
+      "jobId": "101226934346",
+      "title": "Production and Support Engineer - Hyderabad",
+      "company": "F&F Consulting Services",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 21:35:45"
+    },
+    {
+      "jobId": "101226934354",
+      "title": "Production and Support Engineer - Hyderabad",
+      "company": "F&F Consulting Services",
+      "location": "Jaipur",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 21:35:39"
+    },
+    {
+      "jobId": "101226934359",
+      "title": "Production and Support Engineer - Hyderabad",
+      "company": "F&F Consulting Services",
+      "location": "Lucknow",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 21:35:33"
+    },
     {
       "jobId": "291226025404",
       "title": "Etl Developer",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-29 18:43:20"
-    },
-    {
-      "jobId": "291226023597",
-      "title": "ML Developer",
-      "company": "Agicent Technologies",
-      "location": "Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 18:40:39"
-    },
-    {
-      "jobId": "241226022918",
-      "title": "Mean stack developer",
-      "company": "HCLTech",
-      "location": "Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-29 17:44:46"
-    },
-    {
-      "jobId": "281226020275",
-      "title": "Quantitative Developer, Statistics and Research",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-12-29 01:36:02"
-    },
-    {
-      "jobId": "281226020368",
-      "title": "Quantitative Developer - Procing and Scoring",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-12-28 23:44:18"
-    },
-    {
-      "jobId": "161126025836",
-      "title": "Accountant - Electrical Contracting and Engineering Firm - Pune",
-      "company": "Talent Corner Hr Services",
-      "location": "Pune",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-11-17 01:10:58"
     }
   ]
 }

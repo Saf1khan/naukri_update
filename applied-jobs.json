@@ -21462,5 +21462,66 @@
     "date": "2026-12-29",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "181226028069",
+    "date": "2026-12-29",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "101226934359",
+    "date": "2026-12-29",
+    "time": "9:35:36 pm",
+    "title": "Production and Support Engineer - Hyderabad",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-and-support-engineer-hyderabad-f-f-consulting-services-lucknow-3-to-6-years-101226934359",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Lucknow"
+  },
+  {
+    "id": "101226934354",
+    "date": "2026-12-29",
+    "time": "9:35:42 pm",
+    "title": "Production and Support Engineer - Hyderabad",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-and-support-engineer-hyderabad-f-f-consulting-services-jaipur-3-to-6-years-101226934354",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Jaipur"
+  },
+  {
+    "id": "101226934346",
+    "date": "2026-12-29",
+    "time": "9:35:48 pm",
+    "title": "Production and Support Engineer - Hyderabad",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-and-support-engineer-hyderabad-f-f-consulting-services-chennai-3-to-6-years-101226934346",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "101226934345",
+    "date": "2026-12-29",
+    "time": "9:35:54 pm",
+    "title": "Production and Support Engineer - Hyderabad",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-and-support-engineer-hyderabad-f-f-consulting-services-pune-3-to-6-years-101226934345",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "101226934338",
+    "date": "2026-12-29",
+    "time": "9:36:01 pm",
+    "title": "Production and Support Engineer - Hyderabad",
+    "company": "IT Software Company",
+    "url": "https://www.naukri.com/job-listings-production-and-support-engineer-hyderabad-f-f-consulting-services-bengaluru-3-to-6-years-101226934338",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
   }
 ]
