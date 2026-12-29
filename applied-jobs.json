@@ -9381,7 +9381,9 @@
     "time": "1:11:01 am",
     "title": "Accountant / Accounts Executive - Leading Design Consultants - Pune",
     "company": "Talent Corner Hr Services",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Pune"
   },
   {
     "id": "161025030128",
@@ -19561,7 +19563,7 @@
     "company": "Frobin Technologies",
     "url": "https://www.naukri.com/job-listings-facets-developer-frobin-technologies-bengaluru-3-to-6-years-231226021242",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Bengaluru"
   },
   {
@@ -20792,7 +20794,7 @@
     "company": "Talentzo Delhi",
     "url": "https://www.naukri.com/job-listings-software-development-engineer-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-281226020378",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -20888,7 +20890,7 @@
     "company": "Glynac",
     "url": "https://www.naukri.com/job-listings-quantitative-developer-procing-and-scoring-glynac-united-states-usa-3-to-8-years-281226020368",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Contacted By Email",
     "location": "United States (USA)"
   },
   {
@@ -20910,7 +20912,7 @@
     "company": "Myraid",
     "url": "https://www.naukri.com/job-listings-frontend-web-developer-myraid-bengaluru-1-to-2-years-281226019021",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Bengaluru"
   },
   {
@@ -20921,7 +20923,7 @@
     "company": "Rayhawks Technology",
     "url": "https://www.naukri.com/job-listings-engineers-technicians-rayhawks-technology-vijayawada-visakhapatnam-hyderabad-0-to-2-years-281226020588",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Resume Viewed",
     "location": "Hyderabad, Vijayawada, Visakhapatnam"
   },
   {
@@ -21009,7 +21011,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-fullstack-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-281226005437",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -21020,7 +21022,7 @@
     "company": "Creative Hands HR",
     "url": "https://www.naukri.com/job-listings-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-281226002208",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Not Shortlisted",
     "location": "Hyderabad, Bengaluru, Chennai"
   },
   {
@@ -21060,7 +21062,7 @@
     "company": "Glynac",
     "url": "https://www.naukri.com/job-listings-quantitative-developer-statistics-and-research-glynac-united-states-usa-3-to-8-years-281226020275",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Contacted By Email",
     "location": "United States (USA)"
   },
   {

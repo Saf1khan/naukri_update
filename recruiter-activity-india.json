@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-29 1:38:29 am IST",
+  "lastSyncedAt": "2026-12-29 4:54:46 pm IST",
   "metrics": {
-    "searchAppearances": 0,
-    "profileViews": 0,
-    "recruiterActionsOnApplies": 279,
-    "totalApplies90Days": 1648
+    "searchAppearances": 702,
+    "profileViews": 14,
+    "recruiterActionsOnApplies": 284,
+    "totalApplies90Days": 1641
   },
   "recentApplicationStatuses": [
-    {
-      "jobId": "281226005772",
-      "title": "Electrical Site Engineer",
-      "company": "Yamini Shailesh Pathak",
-      "location": "Vadodara",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 01:38:20"
-    },
     {
       "jobId": "281226020275",
       "title": "Quantitative Developer, Statistics and Research",
       "company": "Glynac",
       "location": "United States (USA)",
-      "recruiterStatus": "Application Sent",
+      "recruiterStatus": "Contacted By Email",
       "modifiedDate": "2026-12-29 01:36:02"
-    },
-    {
-      "jobId": "291226000117",
-      "title": "Software Developer",
-      "company": "Uniabroadly",
-      "location": "India",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 01:34:50"
-    },
-    {
-      "jobId": "281226002208",
-      "title": "Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 01:33:49"
-    },
-    {
-      "jobId": "281226005437",
-      "title": "Fullstack Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 01:33:43"
-    },
-    {
-      "jobId": "261226003614",
-      "title": "Node Js Developer",
-      "company": "Onzestt Services",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 23:47:29"
-    },
-    {
-      "jobId": "281226020588",
-      "title": "Engineers & Technicians",
-      "company": "Rayhawks Technology",
-      "location": "Hyderabad, Vijayawada, Visakhapatnam",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 23:46:42"
-    },
-    {
-      "jobId": "281226019021",
-      "title": "Frontend Web Developer",
-      "company": "Myraid",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 23:45:47"
-    },
-    {
-      "jobId": "281226020554",
-      "title": "AI Software Developer",
-      "company": "Ravirajsinh Dhirajsinh Parmar",
-      "location": "Rajkot",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-28 23:44:57"
     },
     {
       "jobId": "281226020368",
       "title": "Quantitative Developer - Procing and Scoring",
       "company": "Glynac",
       "location": "United States (USA)",
-      "recruiterStatus": "Application Sent",
+      "recruiterStatus": "Contacted By Email",
       "modifiedDate": "2026-12-28 23:44:18"
+    },
+    {
+      "jobId": "161126025836",
+      "title": "Accountant - Electrical Contracting and Engineering Firm - Pune",
+      "company": "Talent Corner Hr Services",
+      "location": "Pune",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-11-17 01:10:58"
+    },
+    {
+      "jobId": "281226020378",
+      "title": "Software Development Engineer at A FinTech Company",
+      "company": "Talentzo Delhi",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-29 12:49:37"
+    },
+    {
+      "jobId": "281226019021",
+      "title": "Frontend Web Developer",
+      "company": "Myraid",
+      "location": "Bengaluru",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-29 12:33:18"
+    },
+    {
+      "jobId": "281226020588",
+      "title": "Engineers & Technicians",
+      "company": "Rayhawks Technology",
+      "location": "Hyderabad, Vijayawada, Visakhapatnam",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-28 23:46:42"
+    },
+    {
+      "jobId": "281226005437",
+      "title": "Fullstack Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-29 10:51:00"
+    },
+    {
+      "jobId": "281226002208",
+      "title": "Web Developer",
+      "company": "Creative Hands HR",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-29 10:47:51"
+    },
+    {
+      "jobId": "231226021242",
+      "title": "Facets Developer",
+      "company": "Frobin Technologies",
+      "location": "Bengaluru",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-29 10:29:47"
+    },
+    {
+      "jobId": "281026007354",
+      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
+      "company": "Gratitude India",
+      "location": "Bengaluru, Thane, Mumbai (All Areas)",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-11-13 20:11:28"
     }
   ]
 }
