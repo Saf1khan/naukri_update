@@ -1,13 +1,45 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-29 4:54:46 pm IST",
+  "lastSyncedAt": "2026-12-29 6:49:49 pm IST",
   "metrics": {
-    "searchAppearances": 702,
-    "profileViews": 14,
-    "recruiterActionsOnApplies": 284,
-    "totalApplies90Days": 1641
+    "searchAppearances": 0,
+    "profileViews": 0,
+    "recruiterActionsOnApplies": 282,
+    "totalApplies90Days": 1632
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "291226024072",
+      "title": "Software Application Engineer",
+      "company": "L&T Technology Services (LTTS)",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 18:43:38"
+    },
+    {
+      "jobId": "291226023879",
+      "title": "LRU Legacy Software Developer",
+      "company": "Capgemini",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 18:43:20"
+    },
+    {
+      "jobId": "291226023597",
+      "title": "ML Developer",
+      "company": "Agicent Technologies",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 18:40:39"
+    },
+    {
+      "jobId": "241226022918",
+      "title": "Mean stack developer",
+      "company": "HCLTech",
+      "location": "Chennai",
+      "recruiterStatus": "Not Shortlisted",
+      "modifiedDate": "2026-12-29 17:44:46"
+    },
     {
       "jobId": "281226020275",
       "title": "Quantitative Developer, Statistics and Research",
@@ -55,38 +87,6 @@
       "location": "Hyderabad, Vijayawada, Visakhapatnam",
       "recruiterStatus": "Resume Viewed",
       "modifiedDate": "2026-12-28 23:46:42"
-    },
-    {
-      "jobId": "281226005437",
-      "title": "Fullstack Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-29 10:51:00"
-    },
-    {
-      "jobId": "281226002208",
-      "title": "Web Developer",
-      "company": "Creative Hands HR",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-29 10:47:51"
-    },
-    {
-      "jobId": "231226021242",
-      "title": "Facets Developer",
-      "company": "Frobin Technologies",
-      "location": "Bengaluru",
-      "recruiterStatus": "Not Shortlisted",
-      "modifiedDate": "2026-12-29 10:29:47"
-    },
-    {
-      "jobId": "281026007354",
-      "title": "HR Helpdesk Agent International Voice Process upto 10LPA",
-      "company": "Gratitude India",
-      "location": "Bengaluru, Thane, Mumbai (All Areas)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-13 20:11:28"
     }
   ]
 }
