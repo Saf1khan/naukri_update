@@ -22231,5 +22231,39 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Chennai"
+  },
+  {
+    "id": "301226028682",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226028508",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226028435",
+    "date": "2026-12-30",
+    "time": "11:39:01 pm",
+    "title": "Software Engineer",
+    "company": "Kshetrapati Industries",
+    "url": "https://www.naukri.com/job-listings-software-engineer-kshetrapati-industries-navi-mumbai-pune-mumbai-all-areas-0-to-0-years-301226028435",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Navi Mumbai, Pune, Mumbai (All Areas)"
+  },
+  {
+    "id": "301226027901",
+    "date": "2026-12-30",
+    "time": "11:39:09 pm",
+    "title": "Frontend Developer / UI/UX Engineer",
+    "company": "Raygain Technologies",
+    "url": "https://www.naukri.com/job-listings-frontend-developer-ui-ux-engineer-raygain-technologies-new-delhi-3-to-5-years-301226027901",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "New Delhi"
   }
 ]

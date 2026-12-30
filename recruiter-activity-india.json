@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-30 10:30:11 pm IST",
+  "lastSyncedAt": "2026-12-30 11:39:15 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1654
+    "totalApplies90Days": 1656
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "301226027901",
+      "title": "Frontend Developer / UI/UX Engineer",
+      "company": "Raygain Technologies",
+      "location": "New Delhi",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 23:39:06"
+    },
+    {
+      "jobId": "301226028435",
+      "title": "Software Engineer",
+      "company": "Kshetrapati Industries",
+      "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 23:38:58"
+    },
     {
       "jobId": "080525916492",
       "title": "Software Engineer - Java",
@@ -71,22 +87,6 @@
       "location": "Bengaluru, Riga",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-30 21:06:32"
-    },
-    {
-      "jobId": "301226922335",
-      "title": "Data Engineer",
-      "company": "Moxieit Digital",
-      "location": "Bengaluru, Bangalore Rural",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 19:56:45"
-    },
-    {
-      "jobId": "301226922334",
-      "title": "Frontend engineer",
-      "company": "Moxieit Digital",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 19:56:39"
     }
   ]
 }
