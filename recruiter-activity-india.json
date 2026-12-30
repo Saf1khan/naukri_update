@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-30 9:06:57 pm IST",
+  "lastSyncedAt": "2026-12-30 10:30:11 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1649
+    "totalApplies90Days": 1654
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "080525916492",
+      "title": "Software Engineer - Java",
+      "company": "eG Innovations",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 22:30:03"
+    },
+    {
+      "jobId": "301226027956",
+      "title": "Trainee - Forward Deployed Engineer",
+      "company": "iOPEX",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 22:29:54"
+    },
+    {
+      "jobId": "301226027979",
+      "title": "Urgent Hiring Technical Engineer",
+      "company": "Learnforth Technology",
+      "location": "Pune, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 22:29:48"
+    },
+    {
+      "jobId": "301226926328",
+      "title": "Back End Engineer",
+      "company": "Moxieit Digital",
+      "location": "Bengaluru, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 22:28:37"
+    },
+    {
+      "jobId": "040426012339",
+      "title": "Java Developer - Fresher - Urgent Opening",
+      "company": "Fallyn Technologies",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 22:28:27"
+    },
     {
       "jobId": "301226027735",
       "title": "SDE Mentor",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-30 19:56:39"
-    },
-    {
-      "jobId": "301226922382",
-      "title": "Fullstack Developer",
-      "company": "Moxieit Digital",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 19:56:33"
-    },
-    {
-      "jobId": "301226923667",
-      "title": "DevOps Engineer",
-      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 19:56:24"
-    },
-    {
-      "jobId": "301226027102",
-      "title": "SAP HANA Database Developer",
-      "company": "Talentstream",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 19:56:11"
-    },
-    {
-      "jobId": "241226021734",
-      "title": "Java AI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-24 17:29:50"
-    },
-    {
-      "jobId": "281226011850",
-      "title": "Junior Web Developer",
-      "company": "Talent Corner Hr Services",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 17:53:58"
     }
   ]
 }

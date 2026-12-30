@@ -22152,5 +22152,84 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad"
+  },
+  {
+    "id": "040426012339",
+    "date": "2026-12-30",
+    "time": "10:28:30 pm",
+    "title": "Java Developer - Fresher - Urgent Opening",
+    "company": "Fallyn Technologies",
+    "url": "https://www.naukri.com/job-listings-java-developer-fresher-urgent-opening-fallyn-technologies-hyderabad-chennai-bengaluru-0-to-1-years-040426012339",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
+  },
+  {
+    "id": "301226926328",
+    "date": "2026-12-30",
+    "time": "10:28:40 pm",
+    "title": "Back End Engineer",
+    "company": "MoxieIT Digital",
+    "url": "https://www.naukri.com/job-listings-back-end-engineer-moxieit-digital-bengaluru-delhi-ncr-3-to-8-years-301226926328",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Delhi / NCR"
+  },
+  {
+    "id": "261226007550",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "301226028313",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226028298",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "301226028027",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226027979",
+    "date": "2026-12-30",
+    "time": "10:29:50 pm",
+    "title": "Urgent Hiring Technical Engineer",
+    "company": "Learnforth Technology",
+    "url": "https://www.naukri.com/job-listings-urgent-hiring-technical-engineer-learnforth-technology-pune-mumbai-all-areas-0-to-1-years-301226027979",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Mumbai (All Areas)"
+  },
+  {
+    "id": "301226027956",
+    "date": "2026-12-30",
+    "time": "10:29:56 pm",
+    "title": "Trainee - Forward Deployed Engineer",
+    "company": "iOPEX",
+    "url": "https://www.naukri.com/job-listings-trainee-forward-deployed-engineer-iopex-chennai-0-to-1-years-301226027956",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
+  },
+  {
+    "id": "080525916492",
+    "date": "2026-12-30",
+    "time": "10:30:05 pm",
+    "title": "Software Engineer - Java",
+    "company": "eG Innovations",
+    "url": "https://www.naukri.com/job-listings-software-engineer-java-eg-innovations-chennai-2-to-4-years-080525916492",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Chennai"
   }
 ]
