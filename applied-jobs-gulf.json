@@ -5293,7 +5293,7 @@
     "location": "Sharjah - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/it-desktop-support-engineer-jobs-in-sharjah-uae-in-dicetek-llc-2-to-5-years-m-cd-41691-jid-251226000078",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 4 days ago"
+    "recruiterStatus": "Application Submitted 5 days ago"
   },
   {
     "id": "101226000187",
@@ -5448,7 +5448,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/software-support-and-implementation-engineer-dubai-uae-jobs-in-dubai-uae-in-confidential-2-to-6-years-n-jid-271226000039",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "061226000018",
@@ -5591,7 +5591,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/devops-engineer-jobs-in-dubai-uae-in-meebx-technologies-1-to-5-years-n-cd-40005642-jid-170826501039",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "170826501038",
@@ -5602,7 +5602,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/cloud-solutions-engineer-jobs-in-dubai-uae-in-meebx-technologies-1-to-6-years-n-cd-40005642-jid-170826501038",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "170826501043",
@@ -5613,7 +5613,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/web-application-developer-jobs-in-dubai-uae-in-meebx-technologies-1-to-5-years-n-cd-40005642-jid-170826501043",
     "status": "applied",
-    "recruiterStatus": "Application Submitted 1 day ago"
+    "recruiterStatus": "Application Submitted 2 days ago"
   },
   {
     "id": "291126000029",
@@ -5696,7 +5696,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/junior-devops-cloud-support-jobs-in-dubai-uae-in-meebx-technologies-1-to-7-years-n-cd-40005642-jid-170826501052",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "281226000163",
@@ -5707,7 +5707,7 @@
     "location": "Dubai - United Arab Emirates (UAE)",
     "url": "https://www.naukrigulf.com/technical-support-specialist-jobs-in-dubai-uae-in-confidential-1-to-4-years-n-jid-281226000163",
     "status": "applied",
-    "recruiterStatus": "Application Submitted Today"
+    "recruiterStatus": "Application Submitted 1 day ago"
   },
   {
     "id": "151226000014",
@@ -5808,7 +5808,7 @@
     "location": "Dubai - United Arab Emirates",
     "url": "https://www.naukrigulf.com/software-engineer-jobs-in-dubai-uae-in-valuelabs-0-to-5-years-n-cd-20010126-jid-281226500231",
     "status": "applied",
-    "recruiterStatus": "System Matched Today"
+    "recruiterStatus": "System Matched 1 day ago"
   },
   {
     "id": "061226000018",
@@ -6046,6 +6046,30 @@
   },
   {
     "id": "221226000239",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "011126000033",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "151226500410",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "101226000187",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "301126000178",
     "date": "2026-12-30",
     "status": "skipped",
     "reason": "unconfirmed"
