@@ -22002,5 +22002,66 @@
     "date": "2026-12-30",
     "status": "skipped",
     "reason": "external_site"
+  },
+  {
+    "id": "301226027102",
+    "date": "2026-12-30",
+    "time": "7:56:14 pm",
+    "title": "SAP HANA Database Developer",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/job-listings-sap-hana-database-developer-talentstream-bengaluru-2-to-6-years-301226027102",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "291226023578",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226923667",
+    "date": "2026-12-30",
+    "time": "7:56:27 pm",
+    "title": "DevOps Engineer",
+    "company": "Dataart Technologies",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-dataart-technologies-india-private-limited-bengaluru-2-to-6-years-301226923667",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "301226922382",
+    "date": "2026-12-30",
+    "time": "7:56:35 pm",
+    "title": "Fullstack Developer",
+    "company": "MoxieIT Digital",
+    "url": "https://www.naukri.com/job-listings-fullstack-developer-moxieit-digital-bengaluru-3-to-4-years-301226922382",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "301226922334",
+    "date": "2026-12-30",
+    "time": "7:56:42 pm",
+    "title": "Frontend engineer",
+    "company": "MoxieIT Digital",
+    "url": "https://www.naukri.com/job-listings-frontend-engineer-moxieit-digital-bengaluru-2-to-5-years-301226922334",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "301226922335",
+    "date": "2026-12-30",
+    "time": "7:56:48 pm",
+    "title": "Data Engineer",
+    "company": "MoxieIT Digital",
+    "url": "https://www.naukri.com/job-listings-data-engineer-moxieit-digital-bangalore-rural-bengaluru-3-to-6-years-301226922335",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Bangalore Rural"
   }
 ]

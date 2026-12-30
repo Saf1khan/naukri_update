@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-30 6:01:57 pm IST",
+  "lastSyncedAt": "2026-12-30 7:56:55 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 282,
-    "totalApplies90Days": 1641
+    "recruiterActionsOnApplies": 283,
+    "totalApplies90Days": 1646
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "301226922335",
+      "title": "Data Engineer",
+      "company": "Moxieit Digital",
+      "location": "Bengaluru, Bangalore Rural",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 19:56:45"
+    },
+    {
+      "jobId": "301226922334",
+      "title": "Frontend engineer",
+      "company": "Moxieit Digital",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 19:56:39"
+    },
+    {
+      "jobId": "301226922382",
+      "title": "Fullstack Developer",
+      "company": "Moxieit Digital",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 19:56:33"
+    },
+    {
+      "jobId": "301226923667",
+      "title": "DevOps Engineer",
+      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 19:56:24"
+    },
+    {
+      "jobId": "301226027102",
+      "title": "SAP HANA Database Developer",
+      "company": "Talentstream",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 19:56:11"
+    },
+    {
+      "jobId": "241226021734",
+      "title": "Java AI Engineer",
+      "company": "LearnTube.ai (Backed by Google)",
+      "location": "Mumbai (All Areas)",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-24 17:29:50"
+    },
     {
       "jobId": "281226011850",
       "title": "Junior Web Developer",
@@ -39,54 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Contacted By Email",
       "modifiedDate": "2026-11-23 13:00:28"
-    },
-    {
-      "jobId": "261026029021",
-      "title": "Data Analyst 2",
-      "company": "Talentstream",
-      "location": "Bengaluru",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-30 16:30:39"
-    },
-    {
-      "jobId": "291226014691",
-      "title": "Ansible Developer",
-      "company": "HCLTech",
-      "location": "Hyderabad, Chennai, Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 16:25:53"
-    },
-    {
-      "jobId": "301226012441",
-      "title": "Python Fullstack Developer",
-      "company": "Infosys",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 16:25:48"
-    },
-    {
-      "jobId": "301226012663",
-      "title": "Java, Python. .NET (Fresher)",
-      "company": "Infosys",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 16:25:44"
-    },
-    {
-      "jobId": "200826029374",
-      "title": "Java + Springboot Developer",
-      "company": "Infosys",
-      "location": "Bengaluru, Pune, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 16:25:34"
-    },
-    {
-      "jobId": "301226016148",
-      "title": "Java Microservice Developer",
-      "company": "Onzestt Services",
-      "location": "Hyderabad, Ahmedabad, Bengaluru, Pune, Chennai, Coimbatore, Kolkata, Delhi / NCR, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 16:25:23"
     }
   ]
 }
