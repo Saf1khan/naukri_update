@@ -21529,5 +21529,95 @@
     "date": "2026-12-29",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226018404",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226017093",
+    "date": "2026-12-30",
+    "time": "4:25:07 pm",
+    "title": "Test Engineer",
+    "company": "Krazy Bee Services",
+    "url": "https://www.naukri.com/job-listings-test-engineer-krazy-bee-services-bengaluru-0-to-1-years-301226017093",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "301226017083",
+    "date": "2026-12-30",
+    "time": "4:25:13 pm",
+    "title": "Power Bi Developer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-power-bi-developer-onzestt-services-kolkata-hyderabad-pune-ahmedabad-chennai-bengaluru-1-to-5-years-301226017083",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Ahmedabad, Bengaluru, Pune, Chennai, Kolkata"
+  },
+  {
+    "id": "291226023900",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226016148",
+    "date": "2026-12-30",
+    "time": "4:25:26 pm",
+    "title": "Java Microservice Developer",
+    "company": "Onzestt Services",
+    "url": "https://www.naukri.com/job-listings-java-microservice-developer-onzestt-services-kolkata-hyderabad-pune-ahmedabad-chennai-coimbatore-bengaluru-delhi-ncr-mumbai-all-areas-3-to-6-years-301226016148",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Ahmedabad, Bengaluru, Pune, Chennai, Coimbatore, Kolkata, Delhi / NCR, Mumbai (All Areas)"
+  },
+  {
+    "id": "220726034184",
+    "date": "2026-12-30",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "200826029374",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226012283",
+    "date": "2026-12-30",
+    "time": "4:25:38 pm",
+    "title": "Java Fullstack",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-fullstack-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012283",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "301226012663",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226012441",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "291226014691",
+    "date": "2026-12-30",
+    "time": "4:25:56 pm",
+    "title": "Ansible Developer",
+    "company": "HCLTech",
+    "url": "https://www.naukri.com/job-listings-ansible-developer-hcltech-noida-hyderabad-chennai-3-to-8-years-291226014691",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Chennai, Noida"
   }
 ]

@@ -1,13 +1,85 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-29 10:50:27 pm IST",
+  "lastSyncedAt": "2026-12-30 4:26:02 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 281,
-    "totalApplies90Days": 1629
+    "totalApplies90Days": 1638
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "291226014691",
+      "title": "Ansible Developer",
+      "company": "HCLTech",
+      "location": "Hyderabad, Chennai, Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:53"
+    },
+    {
+      "jobId": "301226012441",
+      "title": "Python Fullstack Developer",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:48"
+    },
+    {
+      "jobId": "301226012663",
+      "title": "Java, Python. .NET (Fresher)",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:44"
+    },
+    {
+      "jobId": "200826029374",
+      "title": "Java + Springboot Developer",
+      "company": "Infosys",
+      "location": "Bengaluru, Pune, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:34"
+    },
+    {
+      "jobId": "301226016148",
+      "title": "Java Microservice Developer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad, Ahmedabad, Bengaluru, Pune, Chennai, Coimbatore, Kolkata, Delhi / NCR, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:23"
+    },
+    {
+      "jobId": "301226017083",
+      "title": "Power Bi Developer",
+      "company": "Onzestt Services",
+      "location": "Hyderabad, Ahmedabad, Bengaluru, Pune, Chennai, Kolkata",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:10"
+    },
+    {
+      "jobId": "301226017093",
+      "title": "Test Engineer",
+      "company": "Krazy Bee Services",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 16:25:05"
+    },
+    {
+      "jobId": "041226028964",
+      "title": "LIMS Engineer (LabWare / LabVantage)",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 23:52:17"
+    },
+    {
+      "jobId": "131226004766",
+      "title": "LIMS Engineer (LabWare / LabVantage)_Infosys",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-29 23:52:11"
+    },
     {
       "jobId": "101226934338",
       "title": "Production and Support Engineer - Hyderabad",
@@ -15,78 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-29 21:35:58"
-    },
-    {
-      "jobId": "101226934345",
-      "title": "Production and Support Engineer - Hyderabad",
-      "company": "F&F Consulting Services",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 21:35:52"
-    },
-    {
-      "jobId": "101226934346",
-      "title": "Production and Support Engineer - Hyderabad",
-      "company": "F&F Consulting Services",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 21:35:45"
-    },
-    {
-      "jobId": "101226934354",
-      "title": "Production and Support Engineer - Hyderabad",
-      "company": "F&F Consulting Services",
-      "location": "Jaipur",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 21:35:39"
-    },
-    {
-      "jobId": "101226934359",
-      "title": "Production and Support Engineer - Hyderabad",
-      "company": "F&F Consulting Services",
-      "location": "Lucknow",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 21:35:33"
-    },
-    {
-      "jobId": "291226025404",
-      "title": "Etl Developer",
-      "company": "Onzestt Services",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 20:36:41"
-    },
-    {
-      "jobId": "291226024933",
-      "title": "AI-Native Full Stack Developer",
-      "company": "Cresc Datasoft",
-      "location": "Bengaluru, Coimbatore",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 20:36:28"
-    },
-    {
-      "jobId": "241226023673",
-      "title": "Full Stack GenAI Engineer",
-      "company": "LearnTube.ai (Backed by Google)",
-      "location": "Mumbai (All Areas)",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-24 17:39:42"
-    },
-    {
-      "jobId": "291226024072",
-      "title": "Software Application Engineer",
-      "company": "L&T Technology Services (LTTS)",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 18:43:38"
-    },
-    {
-      "jobId": "291226023879",
-      "title": "LRU Legacy Software Developer",
-      "company": "Capgemini",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-29 18:43:20"
     }
   ]
 }
