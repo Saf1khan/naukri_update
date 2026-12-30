@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-30 8:22:11 pm IST",
+  "lastSyncedAt": "2026-12-30 9:31:07 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -9,10 +9,28 @@
   },
   "recentApplicationStatuses": [
     {
+      "title": "Integration Engineer",
+      "company": "CCCREATIONS",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "AI Lanaguage Quality Assurance Tester - Arabic",
+      "company": "Transguard Group LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "BMS Estimation and Design Engineer",
+      "company": "Kieback and Peter ME LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
       "title": "Full Stack Web Developer",
       "company": "Dubai Medical University",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted Today"
+      "recruiterStatus": "Application Submitted 1 day ago"
     },
     {
       "title": "Software Engineer",
@@ -49,24 +67,6 @@
       "company": "Meebx Technologies",
       "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Software Support and Implementation Engineer- Dubai, UAE",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Lead Full-Stack & AI Integration Engineer",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 4 days ago"
-    },
-    {
-      "title": "IT Desktop Support Engineer",
-      "company": "Dicetek LLC",
-      "location": "Sharjah - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 5 days ago"
     }
   ]
 }
