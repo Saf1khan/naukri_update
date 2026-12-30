@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-30 7:56:55 pm IST",
+  "lastSyncedAt": "2026-12-30 9:06:57 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1646
+    "totalApplies90Days": 1649
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "301226027735",
+      "title": "SDE Mentor",
+      "company": "Nxtwave Disruptive Technologies",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 21:06:47"
+    },
+    {
+      "jobId": "301226923646",
+      "title": "Generative AI Engineer",
+      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 21:06:38"
+    },
+    {
+      "jobId": "301226923680",
+      "title": "Shopify Engineer",
+      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
+      "location": "Bengaluru, Riga",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-30 21:06:32"
+    },
     {
       "jobId": "301226922335",
       "title": "Data Engineer",
@@ -63,30 +87,6 @@
       "location": "Mumbai (All Areas)",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-30 17:53:58"
-    },
-    {
-      "jobId": "301226021622",
-      "title": "Dot Net Developer",
-      "company": "Tech Mahindra",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 17:52:28"
-    },
-    {
-      "jobId": "301226022578",
-      "title": "Embedded Firmware Engineer",
-      "company": "Hops Healthcare",
-      "location": "Ahmedabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 17:52:13"
-    },
-    {
-      "jobId": "231126003030",
-      "title": "Freelance - AI Data Annotator (Transcriber)",
-      "company": "Zyno Ai",
-      "location": "Bengaluru",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-23 13:00:28"
     }
   ]
 }
