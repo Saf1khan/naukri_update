@@ -6443,7 +6443,9 @@
     "time": "8:06:26 pm",
     "title": "Data Analyst 2",
     "company": "Talentstream",
-    "status": "applied"
+    "status": "applied",
+    "recruiterStatus": "Resume Viewed",
+    "location": "Bengaluru"
   },
   {
     "id": "261026029252",
@@ -21619,5 +21621,386 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Hyderabad, Chennai, Noida"
+  },
+  {
+    "id": "301226920205",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919892",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919868",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919863",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919859",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919788",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919752",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919650",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919602",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919587",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919564",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919536",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919473",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919434",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920066",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919854",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919794",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226022578",
+    "date": "2026-12-30",
+    "time": "5:52:16 pm",
+    "title": "Embedded Firmware Engineer",
+    "company": "Hops Healthcare",
+    "url": "https://www.naukri.com/job-listings-embedded-firmware-engineer-hops-healthcare-ahmedabad-2-to-6-years-301226022578",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": "301226021800",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "160526011991",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226021622",
+    "date": "2026-12-30",
+    "time": "5:52:31 pm",
+    "title": "Dot Net Developer",
+    "company": "Tech Mahindra",
+    "url": "https://www.naukri.com/job-listings-dot-net-developer-tech-mahindra-pune-1-to-3-years-301226021622",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "301226021511",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226021396",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226920252",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920232",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920191",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920192",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919983",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919980",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919966",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919955",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919953",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919939",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919905",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919886",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919877",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920214",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920073",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226021681",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226011850",
+    "date": "2026-12-30",
+    "time": "5:54:01 pm",
+    "title": "Junior Web Developer",
+    "company": "client  of  Talent Corner HR Services",
+    "url": "https://www.naukri.com/job-listings-junior-web-developer-talent-corner-hr-services-mumbai-all-areas-0-to-2-years-281226011850",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai (All Areas)"
+  },
+  {
+    "id": "301226920146",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920126",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "291226018378",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "301226920203",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920012",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919984",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919971",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226919890",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920241",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920151",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920095",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226920249",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226010447",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226013148",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226502266",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "301226501316",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "281226007160",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226024054",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "301226919715",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "reason": "external_site"
   }
 ]
