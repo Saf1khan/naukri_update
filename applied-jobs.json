@@ -21053,7 +21053,7 @@
     "company": "Uniabroadly",
     "url": "https://www.naukri.com/job-listings-software-developer-uniabroadly-india-0-to-1-years-291226000117",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Contacted By Email",
     "location": "India"
   },
   {
@@ -22593,5 +22593,27 @@
     "date": "2026-12-31",
     "status": "skipped",
     "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226027562",
+    "date": "2026-12-31",
+    "time": "10:39:46 pm",
+    "title": "Agentic AI / Automation Developer",
+    "company": "Confidential Client",
+    "url": "https://www.naukri.com/job-listings-agentic-ai-automation-developer-alignment-ai-labs-hyderabad-3-to-5-years-311226027562",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad"
+  },
+  {
+    "id": "311226027602",
+    "date": "2026-12-31",
+    "time": "10:40:33 pm",
+    "title": "Software Developer",
+    "company": "Hoerbiger",
+    "url": "https://www.naukri.com/job-listings-software-developer-hoerbiger-pune-3-to-5-years-311226027602",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
   }
 ]

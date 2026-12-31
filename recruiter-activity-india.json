@@ -1,13 +1,37 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-31 9:28:18 pm IST",
+  "lastSyncedAt": "2026-12-31 10:47:38 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 285,
-    "totalApplies90Days": 1676
+    "totalApplies90Days": 1678
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "311226027602",
+      "title": "Software Developer",
+      "company": "Hoerbiger",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 22:40:30"
+    },
+    {
+      "jobId": "311226027562",
+      "title": "Agentic AI / Automation Developer",
+      "company": "Alignment Ai Labs",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 22:39:43"
+    },
+    {
+      "jobId": "291226000117",
+      "title": "Software Developer",
+      "company": "Uniabroadly",
+      "location": "India",
+      "recruiterStatus": "Contacted By Email",
+      "modifiedDate": "2026-12-29 01:34:50"
+    },
     {
       "jobId": "311226920147",
       "title": "Facilitator : Full Stack",
@@ -63,30 +87,6 @@
       "location": "Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-31 20:10:26"
-    },
-    {
-      "jobId": "130626015614",
-      "title": "Shopify & Web Developer",
-      "company": "Oxygent Consulting Services",
-      "location": "Noida",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 20:09:36"
-    },
-    {
-      "jobId": "311226919353",
-      "title": "AWS DevOps Engineer",
-      "company": "Ecobillz Private Limited",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 20:09:00"
-    },
-    {
-      "jobId": "311226920426",
-      "title": "Automation Engineer-Python",
-      "company": "Cambium Networks",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 20:08:52"
     }
   ]
 }
