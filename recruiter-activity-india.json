@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-31 4:45:16 pm IST",
+  "lastSyncedAt": "2026-12-31 6:19:06 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 285,
-    "totalApplies90Days": 1673
+    "totalApplies90Days": 1678
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "311226018093",
+      "title": "Delmia Quintiq Developer",
+      "company": "SPM Hr Solutions",
+      "location": "Bengaluru, Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 18:16:46"
+    },
+    {
+      "jobId": "311226025803",
+      "title": "Junior AI & Process Automation Associate",
+      "company": "Naaptol Online Shopping Pvt.Ltd.",
+      "location": "Navi Mumbai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 18:16:19"
+    },
+    {
+      "jobId": "311226917850",
+      "title": "Opentext Appwork Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 18:15:43"
+    },
+    {
+      "jobId": "311226917860",
+      "title": "Full Stack Developer - .Net / React.js",
+      "company": "Forward Eye Technologies",
+      "location": "Bengaluru, Mumbai, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 18:15:36"
+    },
+    {
+      "jobId": "311226917978",
+      "title": "Ml Engineer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 18:15:28"
+    },
     {
       "jobId": "311226023712",
       "title": "AI Engineer + Stock Market",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-31 16:44:21"
-    },
-    {
-      "jobId": "021226019362",
-      "title": "Software Engineer",
-      "company": "Healthcare Informatics",
-      "location": "Vadodara",
-      "recruiterStatus": "Resume Viewed",
-      "modifiedDate": "2026-12-02 13:53:05"
-    },
-    {
-      "jobId": "211226014743",
-      "title": "MERN Stack Developer Intern",
-      "company": "RAM Sagar Tiwari",
-      "location": "New Delhi",
-      "recruiterStatus": "Contact Viewed",
-      "modifiedDate": "2026-12-21 16:22:16"
-    },
-    {
-      "jobId": "291226021588",
-      "title": "Fullstack Developer",
-      "company": "Infosys",
-      "location": "Bengaluru, Chennai, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 01:30:18"
-    },
-    {
-      "jobId": "281226006409",
-      "title": "Fullstack Developer",
-      "company": "Becton Dickinson",
-      "location": "Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 01:29:23"
-    },
-    {
-      "jobId": "301226018752",
-      "title": "Fullstack Python Developer",
-      "company": "Hire Wings",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 01:29:08"
     }
   ]
 }

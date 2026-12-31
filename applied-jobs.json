@@ -22338,5 +22338,119 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Mumbai"
+  },
+  {
+    "id": "311226026381",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226917978",
+    "date": "2026-12-31",
+    "time": "6:15:31 pm",
+    "title": "Ml Engineer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-ml-engineer-srs-infoway-bengaluru-1-to-6-years-311226917978",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "311226917860",
+    "date": "2026-12-31",
+    "time": "6:15:39 pm",
+    "title": "Full Stack Developer - .Net / React.js",
+    "company": "Forward Eye Technologies",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-net-react-js-forward-eye-technologies-mumbai-bengaluru-delhi-ncr-2-to-4-years-311226917860",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Mumbai, Delhi / NCR"
+  },
+  {
+    "id": "311226917850",
+    "date": "2026-12-31",
+    "time": "6:15:45 pm",
+    "title": "Opentext Appwork Developer",
+    "company": "SRSInfoway",
+    "url": "https://www.naukri.com/job-listings-opentext-appwork-developer-srs-infoway-bengaluru-2-to-7-years-311226917850",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "261026007592",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226026181",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226026160",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226025986",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226025803",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "311226025535",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226018093",
+    "date": "2026-12-31",
+    "time": "6:16:49 pm",
+    "title": "Delmia Quintiq Developer",
+    "company": "Leuwint Technologies",
+    "url": "https://www.naukri.com/job-listings-delmia-quintiq-developer-spm-hr-solutions-pune-bengaluru-3-to-6-years-311226018093",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru, Pune"
+  },
+  {
+    "id": "311226025137",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "121225025572",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226025755",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226025495",
+    "date": "2026-12-31",
+    "time": "6:19:00 pm",
+    "title": "Bms Engineer",
+    "company": "CIEL HR Services",
+    "url": "https://www.naukri.com/job-listings-bms-engineer-ciel-hr-chennai-2-to-6-years-311226025495",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
   }
 ]
