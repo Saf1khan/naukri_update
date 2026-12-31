@@ -22543,5 +22543,55 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Chennai"
+  },
+  {
+    "id": "311226921344",
+    "date": "2026-12-31",
+    "time": "9:19:49 pm",
+    "title": "Backend Developer - AWS Cloud Platform",
+    "company": "BiteSpeed",
+    "url": "https://www.naukri.com/job-listings-311226921344",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "071026013638",
+    "date": "2026-12-31",
+    "time": "9:23:04 pm",
+    "title": "Java Angular/React Js Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-angular-react-js-developer-infosys-hyderabad-pune-bengaluru-2-to-5-years-071026013638",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "301226013148",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226920147",
+    "date": "2026-12-31",
+    "time": "9:23:49 pm",
+    "title": "Facilitator : Full Stack",
+    "company": "InUnity",
+    "url": "https://www.naukri.com/job-listings-facilitator-full-stack-inunity-mumbai-bengaluru-delhi-ncr-2-to-7-years-311226920147",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai, Bengaluru, Delhi / NCR"
+  },
+  {
+    "id": "061226003453",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226025720",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
   }
 ]
