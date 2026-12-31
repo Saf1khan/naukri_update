@@ -22615,5 +22615,23 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune"
+  },
+  {
+    "id": "311226923898",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "311226923893",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_apply_button"
+  },
+  {
+    "id": "311226027702",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_apply_button"
   }
 ]
