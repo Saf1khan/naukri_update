@@ -22265,5 +22265,78 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "New Delhi"
+  },
+  {
+    "id": "311226024800",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226916310",
+    "date": "2026-12-31",
+    "time": "4:44:24 pm",
+    "title": "AI Python",
+    "company": "SRS Infoway",
+    "url": "https://www.naukri.com/job-listings-ai-python-srs-infoway-bengaluru-3-to-6-years-311226916310",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "311226916053",
+    "date": "2026-12-31",
+    "time": "4:44:30 pm",
+    "title": "DevOps Engineer",
+    "company": "Appscrip",
+    "url": "https://www.naukri.com/job-listings-devops-engineer-appscrip-bengaluru-2-to-3-years-311226916053",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "191226008293",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226024925",
+    "date": "2026-12-31",
+    "time": "4:44:50 pm",
+    "title": "React JS Developer",
+    "company": "SAG Infotech",
+    "url": "https://www.naukri.com/job-listings-react-js-developer-sag-infotech-jaipur-2-to-5-years-311226024925",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Jaipur"
+  },
+  {
+    "id": "311226024896",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "311226024633",
+    "date": "2026-12-31",
+    "time": "4:45:04 pm",
+    "title": "Java Developer",
+    "company": "Clover Infotech",
+    "url": "https://www.naukri.com/job-listings-java-developer-clover-infotech-mumbai-suburban-navi-mumbai-mumbai-all-areas-3-to-8-years-311226024633",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai Suburban, Navi Mumbai, Mumbai (All Areas)"
+  },
+  {
+    "id": "311226023712",
+    "date": "2026-12-31",
+    "time": "4:45:10 pm",
+    "title": "AI Engineer + Stock Market",
+    "company": "Tradesmart Fintech",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-stock-market-tradesmart-fintech-mumbai-1-to-3-years-311226023712",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Mumbai"
   }
 ]

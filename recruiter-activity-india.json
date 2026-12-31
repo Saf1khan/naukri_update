@@ -1,92 +1,92 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-30 11:39:15 pm IST",
+  "lastSyncedAt": "2026-12-31 4:45:16 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 283,
-    "totalApplies90Days": 1656
+    "recruiterActionsOnApplies": 285,
+    "totalApplies90Days": 1673
   },
   "recentApplicationStatuses": [
     {
-      "jobId": "301226027901",
-      "title": "Frontend Developer / UI/UX Engineer",
-      "company": "Raygain Technologies",
-      "location": "New Delhi",
+      "jobId": "311226023712",
+      "title": "AI Engineer + Stock Market",
+      "company": "Tradesmart Fintech",
+      "location": "Mumbai",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 23:39:06"
+      "modifiedDate": "2026-12-31 16:45:07"
     },
     {
-      "jobId": "301226028435",
-      "title": "Software Engineer",
-      "company": "Kshetrapati Industries",
-      "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
+      "jobId": "311226024633",
+      "title": "Java Developer",
+      "company": "Clover Infotech",
+      "location": "Mumbai Suburban, Navi Mumbai, Mumbai (All Areas)",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 23:38:58"
+      "modifiedDate": "2026-12-31 16:45:02"
     },
     {
-      "jobId": "080525916492",
-      "title": "Software Engineer - Java",
-      "company": "eG Innovations",
-      "location": "Chennai",
+      "jobId": "311226024925",
+      "title": "React JS Developer",
+      "company": "SAG Infotech",
+      "location": "Jaipur",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 22:30:03"
+      "modifiedDate": "2026-12-31 16:44:47"
     },
     {
-      "jobId": "301226027956",
-      "title": "Trainee - Forward Deployed Engineer",
-      "company": "iOPEX",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 22:29:54"
-    },
-    {
-      "jobId": "301226027979",
-      "title": "Urgent Hiring Technical Engineer",
-      "company": "Learnforth Technology",
-      "location": "Pune, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 22:29:48"
-    },
-    {
-      "jobId": "301226926328",
-      "title": "Back End Engineer",
-      "company": "Moxieit Digital",
-      "location": "Bengaluru, Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 22:28:37"
-    },
-    {
-      "jobId": "040426012339",
-      "title": "Java Developer - Fresher - Urgent Opening",
-      "company": "Fallyn Technologies",
-      "location": "Hyderabad, Bengaluru, Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 22:28:27"
-    },
-    {
-      "jobId": "301226027735",
-      "title": "SDE Mentor",
-      "company": "Nxtwave Disruptive Technologies",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 21:06:47"
-    },
-    {
-      "jobId": "301226923646",
-      "title": "Generative AI Engineer",
-      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
+      "jobId": "311226916053",
+      "title": "DevOps Engineer",
+      "company": "Appscrip",
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 21:06:38"
+      "modifiedDate": "2026-12-31 16:44:28"
     },
     {
-      "jobId": "301226923680",
-      "title": "Shopify Engineer",
-      "company": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
-      "location": "Bengaluru, Riga",
+      "jobId": "311226916310",
+      "title": "AI Python",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-30 21:06:32"
+      "modifiedDate": "2026-12-31 16:44:21"
+    },
+    {
+      "jobId": "021226019362",
+      "title": "Software Engineer",
+      "company": "Healthcare Informatics",
+      "location": "Vadodara",
+      "recruiterStatus": "Resume Viewed",
+      "modifiedDate": "2026-12-02 13:53:05"
+    },
+    {
+      "jobId": "211226014743",
+      "title": "MERN Stack Developer Intern",
+      "company": "RAM Sagar Tiwari",
+      "location": "New Delhi",
+      "recruiterStatus": "Contact Viewed",
+      "modifiedDate": "2026-12-21 16:22:16"
+    },
+    {
+      "jobId": "291226021588",
+      "title": "Fullstack Developer",
+      "company": "Infosys",
+      "location": "Bengaluru, Chennai, Mumbai (All Areas)",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 01:30:18"
+    },
+    {
+      "jobId": "281226006409",
+      "title": "Fullstack Developer",
+      "company": "Becton Dickinson",
+      "location": "Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 01:29:23"
+    },
+    {
+      "jobId": "301226018752",
+      "title": "Fullstack Python Developer",
+      "company": "Hire Wings",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 01:29:08"
     }
   ]
 }
