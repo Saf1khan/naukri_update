@@ -1,13 +1,53 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-31 6:19:06 pm IST",
+  "lastSyncedAt": "2026-12-31 8:13:21 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 285,
-    "totalApplies90Days": 1678
+    "totalApplies90Days": 1675
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "311226913217",
+      "title": "EDM  Developer",
+      "company": "ILINK MULTITECH SOLUTIONS PRIVATE LIMITED",
+      "location": "Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 20:13:12"
+    },
+    {
+      "jobId": "231026932166",
+      "title": "Java Angular Developer",
+      "company": "Honeybee Tech Solutions",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 20:10:26"
+    },
+    {
+      "jobId": "130626015614",
+      "title": "Shopify & Web Developer",
+      "company": "Oxygent Consulting Services",
+      "location": "Noida",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 20:09:36"
+    },
+    {
+      "jobId": "311226919353",
+      "title": "AWS DevOps Engineer",
+      "company": "Ecobillz Private Limited",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 20:09:00"
+    },
+    {
+      "jobId": "311226920426",
+      "title": "Automation Engineer-Python",
+      "company": "Cambium Networks",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2026-12-31 20:08:52"
+    },
     {
       "jobId": "311226018093",
       "title": "Delmia Quintiq Developer",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-31 18:15:28"
-    },
-    {
-      "jobId": "311226023712",
-      "title": "AI Engineer + Stock Market",
-      "company": "Tradesmart Fintech",
-      "location": "Mumbai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 16:45:07"
-    },
-    {
-      "jobId": "311226024633",
-      "title": "Java Developer",
-      "company": "Clover Infotech",
-      "location": "Mumbai Suburban, Navi Mumbai, Mumbai (All Areas)",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 16:45:02"
-    },
-    {
-      "jobId": "311226024925",
-      "title": "React JS Developer",
-      "company": "SAG Infotech",
-      "location": "Jaipur",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 16:44:47"
-    },
-    {
-      "jobId": "311226916053",
-      "title": "DevOps Engineer",
-      "company": "Appscrip",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 16:44:28"
-    },
-    {
-      "jobId": "311226916310",
-      "title": "AI Python",
-      "company": "SRS Infoway",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 16:44:21"
     }
   ]
 }
