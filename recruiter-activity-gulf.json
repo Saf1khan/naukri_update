@@ -1,6 +1,6 @@
 {
   "platform": "naukrigulf",
-  "lastSyncedAt": "2026-12-31 6:38:48 pm IST",
+  "lastSyncedAt": "2026-12-31 8:31:02 pm IST",
   "metrics": {
     "searchAppearances": 1,
     "profileViews": 1,
@@ -8,6 +8,24 @@
     "contactedByEmail": 0
   },
   "recentApplicationStatuses": [
+    {
+      "title": "Database Developer",
+      "company": "MenaMoney",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Relay Protection Engineer",
+      "company": "Ameinar International",
+      "location": "Bahrain - Bahrain",
+      "recruiterStatus": "Application Submitted"
+    },
+    {
+      "title": "Microsoft 365 Copilot Developer",
+      "company": "Narayan Solutions",
+      "location": "Manama - Bahrain",
+      "recruiterStatus": "Application Submitted"
+    },
     {
       "title": "Deployment (ROS2) Engineer",
       "company": "FLO Mobility",
@@ -48,24 +66,6 @@
       "title": "Full Stack Web Developer",
       "company": "Dubai Medical University",
       "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 1 day ago"
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Valuelabs",
-      "location": "Dubai - United Arab Emirates",
-      "recruiterStatus": "System Matched 2 days ago"
-    },
-    {
-      "title": "Technical Support Specialist ( Arabic/ English )",
-      "company": "Confidential Company",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "recruiterStatus": "Application Submitted 2 days ago"
-    },
-    {
-      "title": "Junior DevOps / Cloud Support",
-      "company": "Meebx Technologies",
-      "location": "Dubai - United Arab Emirates",
       "recruiterStatus": "Application Submitted 2 days ago"
     }
   ]

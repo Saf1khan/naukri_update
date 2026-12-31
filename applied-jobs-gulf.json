@@ -6289,5 +6289,44 @@
     "date": "2026-12-31",
     "status": "skipped",
     "reason": "unconfirmed"
+  },
+  {
+    "id": "291226000320",
+    "date": "2026-12-31",
+    "status": "skipped",
+    "reason": "unconfirmed"
+  },
+  {
+    "id": "221226500313",
+    "date": "2026-12-31",
+    "time": "8:30:43 pm",
+    "title": "Microsoft 365 Copilot Developer",
+    "company": "Narayan Solutions",
+    "location": "Manama - Bahrain",
+    "url": "https://www.naukrigulf.com/microsoft-365-copilot-developer-jobs-in-manama-bahrain-in-narayan-solutions-0-to-5-years-n-cd-20010126-jid-221226500313",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "171226500421",
+    "date": "2026-12-31",
+    "time": "8:30:48 pm",
+    "title": "Relay Protection Engineer",
+    "company": "Ameinar International",
+    "location": "Bahrain - Bahrain",
+    "url": "https://www.naukrigulf.com/relay-protection-engineer-jobs-in-bahrain-in-ameinar-international-0-to-5-years-n-cd-20010126-jid-171226500421",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
+  },
+  {
+    "id": "151226500375",
+    "date": "2026-12-31",
+    "time": "8:30:54 pm",
+    "title": "Database Developer",
+    "company": "MenaMoney",
+    "location": "Manama - Bahrain",
+    "url": "https://www.naukrigulf.com/database-developer-jobs-in-manama-bahrain-in-menamoney-2-to-4-years-n-cd-40006274-jid-151226500375",
+    "status": "applied",
+    "recruiterStatus": "Application Submitted"
   }
 ]
