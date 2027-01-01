@@ -1,13 +1,61 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2026-12-31 11:55:07 pm IST",
+  "lastSyncedAt": "2027-01-01 4:52:54 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
-    "recruiterActionsOnApplies": 285,
-    "totalApplies90Days": 1678
+    "recruiterActionsOnApplies": 284,
+    "totalApplies90Days": 1653
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "221026035383",
+      "title": "Java Full stack - Hiring @ Infosys",
+      "company": "Infosys",
+      "location": "Pune, Kolkata, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 16:52:45"
+    },
+    {
+      "jobId": "010127007127",
+      "title": "Java Full Stack Developer",
+      "company": "Mindscape Technologies",
+      "location": "Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 16:52:32"
+    },
+    {
+      "jobId": "011226029462",
+      "title": "Virtual Assistant - AI & Automation Expert",
+      "company": "Wishup",
+      "location": "Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 16:52:14"
+    },
+    {
+      "jobId": "070826009036",
+      "title": "Java Full Stack Developer",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Pune",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 16:52:09"
+    },
+    {
+      "jobId": "010127006637",
+      "title": "Java Developer",
+      "company": "Siri Tech Solutions",
+      "location": "Hyderabad, Bengaluru",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 16:51:58"
+    },
+    {
+      "jobId": "311226027562",
+      "title": "Agentic AI / Automation Developer",
+      "company": "Alignment Ai Labs",
+      "location": "Hyderabad",
+      "recruiterStatus": "Application Viewed",
+      "modifiedDate": "2026-12-31 22:39:43"
+    },
     {
       "jobId": "311226027602",
       "title": "Software Developer",
@@ -15,14 +63,6 @@
       "location": "Pune",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-31 22:40:30"
-    },
-    {
-      "jobId": "311226027562",
-      "title": "Agentic AI / Automation Developer",
-      "company": "Alignment Ai Labs",
-      "location": "Hyderabad",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 22:39:43"
     },
     {
       "jobId": "291226000117",
@@ -47,46 +87,6 @@
       "location": "Bengaluru",
       "recruiterStatus": "Application Sent",
       "modifiedDate": "2026-12-31 21:19:46"
-    },
-    {
-      "jobId": "191126035869",
-      "title": "Back End Engineer",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-11-20 00:46:00"
-    },
-    {
-      "jobId": "281226020275",
-      "title": "Quantitative Developer, Statistics and Research",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-12-29 01:36:02"
-    },
-    {
-      "jobId": "281226020368",
-      "title": "Quantitative Developer - Procing and Scoring",
-      "company": "Glynac",
-      "location": "United States (USA)",
-      "recruiterStatus": "Contacted By Email",
-      "modifiedDate": "2026-12-28 23:44:18"
-    },
-    {
-      "jobId": "311226913217",
-      "title": "EDM  Developer",
-      "company": "ILINK MULTITECH SOLUTIONS PRIVATE LIMITED",
-      "location": "Chennai",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 20:13:12"
-    },
-    {
-      "jobId": "231026932166",
-      "title": "Java Angular Developer",
-      "company": "Honeybee Tech Solutions",
-      "location": "Pune",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 20:10:26"
     }
   ]
 }

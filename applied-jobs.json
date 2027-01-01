@@ -22602,7 +22602,7 @@
     "company": "Confidential Client",
     "url": "https://www.naukri.com/job-listings-agentic-ai-automation-developer-alignment-ai-labs-hyderabad-3-to-5-years-311226027562",
     "status": "applied",
-    "recruiterStatus": "Application Sent",
+    "recruiterStatus": "Application Viewed",
     "location": "Hyderabad"
   },
   {
@@ -22633,5 +22633,65 @@
     "date": "2026-12-31",
     "status": "skipped",
     "reason": "no_apply_button"
+  },
+  {
+    "id": "010127006637",
+    "date": "2027-01-01",
+    "time": "4:52:02 pm",
+    "title": "Java Developer",
+    "company": "MNC's",
+    "url": "https://www.naukri.com/job-listings-java-developer-siri-tech-solutions-hyderabad-bengaluru-0-to-1-years-010127006637",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru"
+  },
+  {
+    "id": "070826009036",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226029462",
+    "date": "2027-01-01",
+    "time": "4:52:17 pm",
+    "title": "Virtual Assistant - AI & Automation Expert",
+    "company": "Wishup",
+    "url": "https://www.naukri.com/job-listings-virtual-assistant-ai-automation-expert-wishup-bengaluru-3-to-8-years-011226029462",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Bengaluru"
+  },
+  {
+    "id": "010127007127",
+    "date": "2027-01-01",
+    "time": "4:52:35 pm",
+    "title": "Java Full Stack Developer",
+    "company": "Mindscape Technologies",
+    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-mindscape-technologies-pune-0-to-5-years-010127007127",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune"
+  },
+  {
+    "id": "010127006897",
+    "date": "2027-01-01",
+    "time": "4:52:42 pm",
+    "title": "Software Support Executive",
+    "company": "Diamtrade",
+    "url": "https://www.naukri.com/job-listings-software-support-executive-diamtrade-software-vadodara-0-to-5-years-010127006897",
+    "status": "applied",
+    "recruiterStatus": "Application Sent"
+  },
+  {
+    "id": "221026035383",
+    "date": "2027-01-01",
+    "time": "4:52:48 pm",
+    "title": "Java Full stack - Hiring @ Infosys",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-java-full-stack-hiring-infosys-infosys-kolkata-pune-delhi-ncr-3-to-8-years-221026035383",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Pune, Kolkata, Delhi / NCR"
   }
 ]
