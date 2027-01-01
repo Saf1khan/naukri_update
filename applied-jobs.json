@@ -22693,5 +22693,58 @@
     "status": "applied",
     "recruiterStatus": "Application Sent",
     "location": "Pune, Kolkata, Delhi / NCR"
+  },
+  {
+    "id": "010127006465",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "error_after_click"
+  },
+  {
+    "id": "010127007843",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "010127006909",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "011226024183",
+    "date": "2027-01-01",
+    "status": "already_applied",
+    "reason": "already_applied"
+  },
+  {
+    "id": "301226013148",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "061226003453",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "010127006304",
+    "date": "2027-01-01",
+    "status": "skipped",
+    "reason": "no_submit_btn"
+  },
+  {
+    "id": "041226027658",
+    "date": "2027-01-01",
+    "time": "6:51:44 pm",
+    "title": "Angular Developer",
+    "company": "Infosys",
+    "url": "https://www.naukri.com/job-listings-angular-developer-infosys-hyderabad-chennai-bengaluru-3-to-5-years-041226027658",
+    "status": "applied",
+    "recruiterStatus": "Application Sent",
+    "location": "Hyderabad, Bengaluru, Chennai"
   }
 ]

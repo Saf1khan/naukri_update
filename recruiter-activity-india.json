@@ -1,13 +1,29 @@
 {
   "platform": "naukri_india",
-  "lastSyncedAt": "2027-01-01 4:52:54 pm IST",
+  "lastSyncedAt": "2027-01-01 6:53:44 pm IST",
   "metrics": {
     "searchAppearances": 0,
     "profileViews": 0,
     "recruiterActionsOnApplies": 284,
-    "totalApplies90Days": 1653
+    "totalApplies90Days": 1655
   },
   "recentApplicationStatuses": [
+    {
+      "jobId": "041226027658",
+      "title": "Angular Developer",
+      "company": "Infosys",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 18:51:41"
+    },
+    {
+      "jobId": "010127006465",
+      "title": "Software Development Engineer",
+      "company": "Scout Incorporation",
+      "location": "Gurugram, Noida, Delhi / NCR",
+      "recruiterStatus": "Application Sent",
+      "modifiedDate": "2027-01-01 18:45:42"
+    },
     {
       "jobId": "221026035383",
       "title": "Java Full stack - Hiring @ Infosys",
@@ -71,22 +87,6 @@
       "location": "India",
       "recruiterStatus": "Contacted By Email",
       "modifiedDate": "2026-12-29 01:34:50"
-    },
-    {
-      "jobId": "311226920147",
-      "title": "Facilitator : Full Stack",
-      "company": "InUnity",
-      "location": "Mumbai, Bengaluru, Delhi / NCR",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 21:23:46"
-    },
-    {
-      "jobId": "311226921344",
-      "title": "Backend Developer - AWS Cloud Platform",
-      "company": "BiteSpeed",
-      "location": "Bengaluru",
-      "recruiterStatus": "Application Sent",
-      "modifiedDate": "2026-12-31 21:19:46"
     }
   ]
 }
