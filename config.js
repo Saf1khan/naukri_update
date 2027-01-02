@@ -45,15 +45,15 @@ const CV = {
   expectedSalary: g('EXPECTED_CTC') + ' LPA',
   dob: g('DOB'),
   gender: g('GENDER'),
-  workAuth: g('WORK_AUTH', 'Authorized to work in my country of residence.'),
+  workAuth: g('WORK_AUTH'),
   // links
   github: g('GITHUB_URL'),
   linkedin: g('LINKEDIN_URL'),
   portfolio: g('PORTFOLIO_URL'),
   links: `GitHub: ${g('GITHUB_URL')} | LinkedIn: ${g('LINKEDIN_URL')} | Portfolio: ${g('PORTFOLIO_URL')}`,
   // derived sentences
-  remoteOk: 'Yes, I am fully set up for remote work and also open to hybrid/onsite.',
-  relocate: `Yes, I am open to relocation. I am currently based in ${g('LOCATION')}.`,
+  remoteOk: g('REMOTE_OK'),
+  relocate: g('RELOCATION_STATEMENT'),
   startDate: `I can start within ${g('NOTICE_PERIOD')}.`,
 };
 

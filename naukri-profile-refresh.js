@@ -18,18 +18,6 @@ const PROFILE_URL = naukriProfileUrl;
 const LOGIN_URL = `https://www.naukri.com/nlogin/login?URL=${PROFILE_URL}`;
 
 const PROFILE_DIR = path.join(__dirname, '.naukri-chrome-profile');
-const ZIP_FILE = path.join(__dirname, 'naukri-profile.zip');
-
-if (!fs.existsSync(PROFILE_DIR) && fs.existsSync(ZIP_FILE)) {
-  console.log('[setup] Extracting saved browser session from naukri-profile.zip...');
-  const { execSync } = require('child_process');
-  if (process.platform === 'win32') {
-    execSync(`powershell -Command "Expand-Archive -Path '${ZIP_FILE}' -DestinationPath '${__dirname}' -Force"`);
-  } else {
-    execSync(`unzip -q "${ZIP_FILE}" -d "${__dirname}"`);
-  }
-}
-
 const LOG_FILE = path.join(__dirname, 'naukri-refresh.log');
 const ERROR_SHOT = path.join(__dirname, 'naukri-refresh-error.png');
 const LOGIN_MODE = process.argv[2] === 'login';
@@ -129,6 +117,10 @@ async function googleLogin(ctx, page) {
   );
 }
 
+if (process.argv.length > (LOGIN_MODE ? 3 : 2) || ['true','1'].includes(process.env.DRY_RUN)) {
+  throw new Error('Unsupported refresh mode. No profile update attempted.');
+}
+const release = require('./run-control').lock('india');
 (async () => {
   const launchOptions = {
     headless: false, // naukri's Akamai bot-check blocks headless; off-screen headed instead
@@ -185,29 +177,9 @@ async function googleLogin(ctx, page) {
       await page.goto(PROFILE_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
     }
 
-    const textarea = page.locator('#resumeHeadlineTxt, textarea[name="resumeHeadline"], textarea.resumeHeadlineTxt, textarea').first();
-
-    // If modal is not already open, click the edit icon
-    let isModalOpen = await textarea.isVisible().catch(() => false);
-    if (!isModalOpen) {
-      const editIcon = page.locator('#lazyResumeHead .edit, [data-ga-track*="resumeHeadline"] .edit, .resumeHeadline .edit, span.edit.icon, .widgetHead .edit, .resume-headline .edit').first();
-      await editIcon.waitFor({ state: 'visible', timeout: 30000 });
-      await editIcon.click();
-      await textarea.waitFor({ state: 'visible', timeout: 20000 });
-    }
-    const current = (await textarea.inputValue()).trimEnd();
-    const updated = current.endsWith('.') ? current.slice(0, -1) : current + '.';
-
-    await textarea.fill(updated);
-    const saveBtn = page.locator('.modal button, div[class*="modal"] button, button').filter({ hasText: /^save$/i }).first();
-    await saveBtn.waitFor({ state: 'visible', timeout: 15000 });
-    await saveBtn.click();
-
-    // Wait for modal to close / save to complete
-    await textarea.waitFor({ state: 'hidden', timeout: 15000 }).catch(() => {});
-    await page.waitForTimeout(2000);
-
-    log(`OK: headline ${current.endsWith('.') ? 'dot removed' : 'dot added'} (verified) → "${updated.slice(0, 60)}"`);
+    const { refreshHeadline } = require('./headline');
+    const current = await refreshHeadline(page, false);
+    log(`OK: headline ${current.endsWith('.') ? 'dot removed' : 'dot added'} (verified)`);
   } catch (err) {
     const pages = ctx.pages();
     for (let i = 0; i < pages.length; i++) {
@@ -218,4 +190,4 @@ async function googleLogin(ctx, page) {
   } finally {
     await ctx.close();
   }
-})();
+})().finally(release);
