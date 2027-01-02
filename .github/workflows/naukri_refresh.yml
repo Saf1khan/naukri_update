@@ -3,14 +3,19 @@ name: Hourly Naukri Profile Refresh
 on:
   schedule:
     - cron: '0 * * * *'
-  push:
-    branches: [ main ]
   workflow_dispatch:
+
+concurrency:
+  group: naukri-india-account
+  cancel-in-progress: false
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
@@ -19,25 +24,20 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm ci || npm install
+        run: npm ci
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium
 
       - name: Run Profile Refresh (Playwright with Cookies)
         env:
-          NAUK_AT: ${{ secrets.NAUK_AT }}
           NAUK_RT: ${{ secrets.NAUK_RT }}
           NAUK_SID: ${{ secrets.NAUK_SID }}
         run: xvfb-run --auto-servernum --server-args="-screen 0 1280x1024x24" node naukri-cookie-refresh.js
 
-      - name: Upload Debug Screenshot on Failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: error-screenshot
-          path: naukri-refresh-error*.png
-          if-no-files-found: ignore
+      - name: Report refresh outcome
+        if: always()
+        run: echo "### india refresh ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"

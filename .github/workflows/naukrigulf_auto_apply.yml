@@ -21,11 +21,24 @@ on:
     # 4:37 PM Dubai (3:37 PM Riyadh / 6:07 PM IST)   = 12:37 PM UTC — Late afternoon Gulf wrap-up postings
     - cron: '37 12 * * 0-5'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview matches without applying or changing state
+        type: boolean
+        default: true
+
+concurrency:
+  group: naukri-gulf-account
+  cancel-in-progress: false
 
 jobs:
   auto-apply-gulf:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+      RUN_MINUTES: '15'
 
     permissions:
       contents: write
@@ -34,52 +47,60 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm ci || npm install
+        run: npm ci
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium
 
-      - name: Run NaukriGulf Auto-Apply Script (batch of 3, daily cap 15)
+      - name: Evaluate jobs
+        id: evaluate
+        timeout-minutes: 21
         env:
           NAUKRIGULF_EMAIL: ${{ secrets.NAUKRIGULF_EMAIL }}
           NAUKRIGULF_PASSWORD: ${{ secrets.NAUKRIGULF_PASSWORD }}
+          YEARS_EXPERIENCE: ${{ secrets.YEARS_EXPERIENCE }}
+          SKILLS: ${{ secrets.SKILLS }}
+          GULF_JOB_KEYWORDS: ${{ vars.GULF_JOB_KEYWORDS }}
+          GULF_JOB_LOCATIONS: ${{ vars.GULF_JOB_LOCATIONS }}
           EXP_FILTER_MAX: "3"
-          MAX_APPLIES_PER_RUN: "15"
+          MAX_APPLIES_PER_DAY: "15"
           BATCH_SIZE_PER_RUN: "3"
-          NOTICE_PERIOD: "15 days"
-          EXPECTED_SALARY_AED: "6000"
+          NOTICE_PERIOD: ${{ secrets.NOTICE_PERIOD }}
+          LOCATION: ${{ secrets.LOCATION }}
+          COUNTRY_ANSWERS: ${{ secrets.COUNTRY_ANSWERS }}
         run: xvfb-run --auto-servernum --server-args="-screen 0 1280x1024x24" node naukrigulf-auto-apply.js
 
-      - name: Commit applied-jobs-gulf.json and recruiter-activity-gulf.json
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
-          git add applied-jobs-gulf.json recruiter-activity-gulf.json || true
-          git diff --staged --quiet || git commit -m "chore(gulf): update applied-jobs-gulf.json [skip ci]"
-          git push || true
+      - name: Persist state even after a partial run
+        id: persist
+        if: always() && env.DRY_RUN == 'false' && steps.evaluate.outcome != 'skipped'
+        timeout-minutes: 4
+        run: node persist-state.js gulf
 
-      - name: Upload Run Log
+      - name: Retain recovery data on persistence failure
+        if: always() && (steps.persist.outcome == 'failure' || steps.persist.outcome == 'cancelled')
+        uses: actions/upload-artifact@v4
+        with:
+          name: gulf-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            applied-jobs-gulf.json
+            recruiter-activity-gulf.json
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: Upload structured run log
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: gulf-apply-run-log-${{ github.run_id }}
+          name: gulf-log-${{ github.run_id }}-${{ github.run_attempt }}
           path: naukrigulf-apply.log
-          if-no-files-found: ignore
-
-      - name: Upload Debug Screenshot on Failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: gulf-apply-error-screenshot-${{ github.run_id }}
-          path: naukrigulf-apply-error*.png
-          if-no-files-found: ignore
+          retention-days: 7
+          if-no-files-found: warn

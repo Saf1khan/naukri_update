@@ -1,8 +1,16 @@
 # secrets & personal data
 .env
+.env.*
+!.env.example
+*-profile*.zip
+*.bak
+*.json.*.tmp
+storageState*.json
+playwright/.auth/
 
 # runtime output — logs and error shots are uploaded as artifacts, not committed
 *.log
+.*.run.lock
 applications*.csv
 apply-state-*.json
 *.png

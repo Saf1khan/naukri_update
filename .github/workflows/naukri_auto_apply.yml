@@ -25,12 +25,25 @@ on:
     - cron: '17 9 * * 1-5'
     # 4:17 PM IST  = 10:47 AM UTC — End-of-day sweep
     - cron: '47 10 * * 1-5'
-  workflow_dispatch:  # Allow manual trigger from GitHub Actions UI
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview matches without applying or changing state
+        type: boolean
+        default: true
+
+concurrency:
+  group: naukri-india-account
+  cancel-in-progress: false
 
 jobs:
   auto-apply:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25  # Batch of 5 takes ~5-8 min; 25 min gives safe headroom
+    timeout-minutes: 35
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+      RUN_MINUTES: '15'
 
     permissions:
       contents: write  # Needed to commit applied-jobs.json back to repo
@@ -39,60 +52,64 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm ci || npm install
+        run: npm ci
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium
 
-      - name: Run Auto-Apply Script (batch of 5)
+      - name: Evaluate jobs
+        id: evaluate
+        timeout-minutes: 21
         env:
           NAUK_RT: ${{ secrets.NAUK_RT }}
           NAUK_SID: ${{ secrets.NAUK_SID }}
-          # Keywords and Locations intentionally NOT set here so the script uses
-          # its own full priority-ordered list (Tier 1 preferred + Tier 2 broader tech roles,
-          # Bangalore > Hyderabad > Pan India > Remote).
-          # To override, set JOB_KEYWORDS / JOB_LOCATIONS as GitHub repo variables.
+          YEARS_EXPERIENCE: ${{ secrets.YEARS_EXPERIENCE }}
+          SKILLS: ${{ secrets.SKILLS }}
+          JOB_KEYWORDS: ${{ vars.JOB_KEYWORDS }}
+          JOB_LOCATIONS: ${{ vars.JOB_LOCATIONS }}
           JOB_EXPERIENCE_MIN: "1"
           JOB_EXPERIENCE_MAX: "3"
           EXP_FILTER_MAX: "3"
-          MAX_APPLIES_PER_RUN: "25"   # Hard daily cap — never exceeds this
+          MAX_APPLIES_PER_DAY: "25"   # Hard daily cap — never exceeds this
           BATCH_SIZE_PER_RUN: "5"     # Applications per hourly run (6 runs × 5 = 30, capped at 25)
-          NOTICE_PERIOD: "15 days"
-          CURRENT_CTC: "3"
-          EXPECTED_CTC: "6"
-          LOCATION: "Manipal, Udupi"
+          NOTICE_PERIOD: ${{ secrets.NOTICE_PERIOD }}
+          CURRENT_CTC: ${{ secrets.CURRENT_CTC }}
+          EXPECTED_CTC: ${{ secrets.EXPECTED_CTC }}
+          LOCATION: ${{ secrets.LOCATION }}
+          COUNTRY_ANSWERS: ${{ secrets.COUNTRY_ANSWERS }}
         run: xvfb-run --auto-servernum --server-args="-screen 0 1280x1024x24" node naukri-auto-apply.js
 
-      - name: Commit applied-jobs.json (persist state)
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
-          git add applied-jobs.json recruiter-activity-india.json || true
-          git diff --staged --quiet || git commit -m "chore: update applied-jobs.json [skip ci]"
-          git push || true
+      - name: Persist state even after a partial run
+        id: persist
+        if: always() && env.DRY_RUN == 'false' && steps.evaluate.outcome != 'skipped'
+        timeout-minutes: 4
+        run: node persist-state.js india
 
-      - name: Upload Run Log (visible in Actions UI)
+      - name: Retain recovery data on persistence failure
+        if: always() && (steps.persist.outcome == 'failure' || steps.persist.outcome == 'cancelled')
+        uses: actions/upload-artifact@v4
+        with:
+          name: india-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            applied-jobs.json
+            recruiter-activity-india.json
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: Upload structured run log
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: apply-run-log-${{ github.run_id }}
+          name: india-log-${{ github.run_id }}-${{ github.run_attempt }}
           path: naukri-apply.log
-          if-no-files-found: ignore
-
-      - name: Upload Debug Screenshot on Failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: apply-error-screenshot-${{ github.run_id }}
-          path: naukri-apply-error*.png
-          if-no-files-found: ignore
+          retention-days: 7
+          if-no-files-found: warn

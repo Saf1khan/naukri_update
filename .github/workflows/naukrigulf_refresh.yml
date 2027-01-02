@@ -6,10 +6,17 @@ on:
     - cron: '35 * * * *'
   workflow_dispatch:
 
+concurrency:
+  group: naukri-gulf-account
+  cancel-in-progress: false
+
 jobs:
   refresh-gulf:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
@@ -18,10 +25,10 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm ci || npm install
+        run: npm ci
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium
@@ -32,10 +39,6 @@ jobs:
           NAUKRIGULF_PASSWORD: ${{ secrets.NAUKRIGULF_PASSWORD }}
         run: xvfb-run --auto-servernum --server-args="-screen 0 1280x1024x24" node naukrigulf-profile-refresh.js
 
-      - name: Upload Debug Screenshot on Failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: naukrigulf-refresh-error-screenshot
-          path: naukrigulf-refresh-error*.png
-          if-no-files-found: ignore
+      - name: Report refresh outcome
+        if: always()
+        run: echo "### gulf refresh ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"

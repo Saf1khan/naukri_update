@@ -103,6 +103,10 @@ async function refreshToken() {
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
+if (process.argv.length > 2 || ['true','1'].includes(process.env.DRY_RUN)) {
+  throw new Error('Unsupported refresh mode. No profile update attempted.');
+}
+const release = require('./run-control').lock('india');
 (async () => {
   try {
     // Step 1: Fetch current profile & headline
@@ -120,7 +124,7 @@ async function refreshToken() {
     }
 
     if (profileRes.status !== 200) {
-      throw new Error(`Profile fetch failed (${profileRes.status}): ${profileRes.body.slice(0, 300)}`);
+      throw new Error(`Profile fetch failed (${profileRes.status})`);
     }
 
     const profile = JSON.parse(profileRes.body);
@@ -129,11 +133,10 @@ async function refreshToken() {
       PROFILE_ID = profObj.profileId || profObj.id || profObj.resId;
       log(`Auto-detected PROFILE_ID: ${PROFILE_ID}`);
     }
-    const current = (profObj.resumeHeadline || profile.resumeHeadline || '').trimEnd();
-    if (!current) throw new Error('resumeHeadline is empty in API response. Check NAUK_SID / NAUK_RT secrets.');
-    const updated = current.endsWith('.') ? current.slice(0, -1) : current + '.';
+    const { apiHeadline, nextHeadline } = require('./headline');
+    const current = apiHeadline(profile);
+    const updated = nextHeadline(current);
 
-    log(`Current headline: "${current.slice(0, 80)}"`);
 
     // Step 2: Push the toggled headline
     let updateRes = await request('POST',
@@ -143,7 +146,7 @@ async function refreshToken() {
     );
 
     if (updateRes.status !== 200) {
-      console.log(`Endpoint 1 returned ${updateRes.status}:`, updateRes.body.slice(0, 150));
+      console.log(`Endpoint 1 returned ${updateRes.status}`);
       updateRes = await request('POST',
         `https://www.naukri.com/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/${PROFILE_ID}/resumeHeadline`,
         { resumeHeadline: updated },
@@ -152,7 +155,7 @@ async function refreshToken() {
     }
 
     if (updateRes.status !== 200) {
-      console.log(`Endpoint 2 returned ${updateRes.status}:`, updateRes.body.slice(0, 150));
+      console.log(`Endpoint 2 returned ${updateRes.status}`);
       updateRes = await request('POST',
         'https://www.naukri.com/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/fullprofiles',
         { profile: { resumeHeadline: updated }, profileId: PROFILE_ID },
@@ -161,22 +164,22 @@ async function refreshToken() {
     }
 
     if (updateRes.status !== 200) {
-      throw new Error(`Headline update failed (${updateRes.status}): ${updateRes.body.slice(0, 300)}`);
+      throw new Error(`Headline update failed (${updateRes.status})`);
     }
 
     // Step 3: Verify the save stuck by re-fetching
     const verifyRes = await request('GET',
       'https://www.naukri.com/cloudgateway-mynaukri/resman-aggregator-services/v2/users/self?expand_level=4&skillsView=unified'
     );
-    const verified = JSON.parse(verifyRes.body);
-    const saved = (verified.resumeHeadline || '').trimEnd();
+    if (verifyRes.status !== 200) throw new Error('Profile verification request failed');
+    const saved = apiHeadline(JSON.parse(verifyRes.body));
     if (saved !== updated) {
-      throw new Error(`Save did not stick — server has "${saved.slice(0, 60)}", expected "${updated.slice(0, 60)}"`);
+      throw new Error(`Save did not stick`);
     }
 
-    log(`OK: headline ${current.endsWith('.') ? 'dot removed' : 'dot added'} (verified) → "${updated.slice(0, 80)}"`);
+    log(`OK: headline ${current.endsWith('.') ? 'dot removed' : 'dot added'} (verified)`);
   } catch (err) {
     log(`ERROR: ${err.message}`);
     process.exitCode = 1;
   }
-})();
+})().finally(release);
